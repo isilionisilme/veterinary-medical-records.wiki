@@ -30,7 +30,7 @@ Classification rule:
 
 ## Reading order (mandatory)
 ### Evaluator first-pass (recommended, 10-15 min)
-1. [[Project-README|`README.md`]] — Docker-first quickstart, smoke path, and repository overview.
+1. [Project-README|`README.md`] — Docker-first quickstart, smoke path, and repository overview.
 2. [[Project-PRODUCT-DESIGN|`docs/project/PRODUCT_DESIGN.md`]] — problem framing and intended outcomes.
 3. [[Project-TECHNICAL-DESIGN|`docs/project/TECHNICAL_DESIGN.md`]] — architecture, contracts, and invariants.
 4. [[Project-ADR-Index|`docs/project/adr/README.md`]] — architecture decision records and trade-off rationale.
