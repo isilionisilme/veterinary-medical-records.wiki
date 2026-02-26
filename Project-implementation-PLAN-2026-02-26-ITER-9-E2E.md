@@ -1,6 +1,6 @@
 # Plan: Iteration 9 — E2E testing + evaluator experience polish
 
-> **Operational rules:** See [[Project-production-EXECUTION-RULES|EXECUTION_RULES.md]] for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
+> **Operational rules:** See [[Project-implementation-EXECUTION-RULES|EXECUTION_RULES.md]] for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Rama:** `improvement/iteration-9-e2e`
 **PR:** TBD (single PR → `main`)

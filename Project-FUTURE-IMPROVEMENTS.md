@@ -7,11 +7,11 @@ This roadmap describes prioritized engineering improvements for the next 2, 4, a
 | # | Improvement | Source | Effort | Risk |
 | --- | --- | --- | --- | --- |
 | 1 | Enable SQLite WAL mode and busy timeout | [[Project-ADR-ADR-ARCH-0002-sqlite-database|ADR-ARCH-0002]], [[Project-refactor-codebase-audit|codebase_audit.md]] | S | Low |
-| 2 | Add CI coverage threshold gates | [[Project-refactor-codebase-audit|codebase_audit.md]], [[Project-production-IMPLEMENTATION-HISTORY|F4-A/F4-B in history]] | S | Low |
+| 2 | Add CI coverage threshold gates | [[Project-refactor-codebase-audit|codebase_audit.md]], [F4-A/F4-B in history](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/production/IMPLEMENTATION_HISTORY.md) | S | Low |
 | 3 | Centralize remaining debug env reads in settings | [[Project-refactor-12-FACTOR-AUDIT|12_FACTOR_AUDIT.md]], [[Project-ADR-ADR-ARCH-0001-modular-monolith|ADR-ARCH-0001]] | S | Low |
-| 4 | ~~Increase frontend coverage for `lib/utils.ts` error paths~~ **✅ Done (Iteration 8, F14-I)** | [[Project-production-IMPLEMENTATION-HISTORY|F4-A in history]] | S | Low |
-| 5 | Increase frontend coverage for AddFieldDialog + source panel hook | [[Project-production-IMPLEMENTATION-HISTORY|F4-A in history]] | S | Low |
-| 6 | Add known limitations section in technical design | [[Project-production-IMPLEMENTATION-HISTORY|F5-A in history]], [[Project-TECHNICAL-DESIGN|TECHNICAL_DESIGN.md]] | S | Low |
+| 4 | ~~Increase frontend coverage for `lib/utils.ts` error paths~~ **✅ Done (Iteration 8, F14-I)** | [F4-A in history](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/production/IMPLEMENTATION_HISTORY.md) | S | Low |
+| 5 | Increase frontend coverage for AddFieldDialog + source panel hook | [F4-A in history](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/production/IMPLEMENTATION_HISTORY.md) | S | Low |
+| 6 | Add known limitations section in technical design | [F5-A in history](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/production/IMPLEMENTATION_HISTORY.md), [[Project-TECHNICAL-DESIGN|TECHNICAL_DESIGN.md]] | S | Low |
 
 1. **SQLite WAL mode + busy timeout PRAGMA.** Update SQLite connection setup to apply `PRAGMA journal_mode=WAL` and `PRAGMA busy_timeout=5000`. This addresses concurrent read/write resilience noted in [[Project-ADR-ADR-ARCH-0002-sqlite-database|ADR-ARCH-0002]] and the maintainability audit. **Acceptance criteria:** startup initializes PRAGMAs and concurrent document operations show fewer lock contention failures.
 2. **CI coverage thresholds.** Enforce minimum coverage in backend and frontend quality jobs so regressions fail fast. This closes the audit gap where reporting exists without enforcement. **Acceptance criteria:** CI fails below threshold and passes when suite coverage remains above the configured gates.

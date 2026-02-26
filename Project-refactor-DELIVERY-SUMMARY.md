@@ -1,7 +1,7 @@
 # Delivery Summary — `improvement/refactor`
 
 > Quantitative record of what was delivered across 7 phases + Iterations 2 & 3.  
-> Source of truth for execution details: [[Project-production-IMPLEMENTATION-HISTORY|`IMPLEMENTATION_HISTORY.md`]].
+> Source of truth for execution details: [`IMPLEMENTATION_HISTORY.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/production/IMPLEMENTATION_HISTORY.md).
 
 ---
 

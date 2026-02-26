@@ -131,7 +131,7 @@ Shared UX principles referenced by project UX design.
 - **Delivery summary (start here):** [[Project-refactor-DELIVERY-SUMMARY|`docs/project/refactor/DELIVERY_SUMMARY.md`]]
 - 12-factor architecture audit: [[Project-refactor-12-FACTOR-AUDIT|`docs/project/refactor/12_FACTOR_AUDIT.md`]]
 - Maintainability/codebase audit: [[Project-refactor-codebase-audit|`docs/project/refactor/codebase_audit.md`]]
-- Iterative execution log and decisions: [[Project-production-IMPLEMENTATION-HISTORY|`docs/project/production/IMPLEMENTATION_HISTORY.md`]]
+- Iterative execution log and decisions: [[Project-implementation-IMPLEMENTATION-HISTORY|`docs/project/implementation/IMPLEMENTATION_HISTORY.md`]]
 - Future roadmap (2/4/8 weeks): [[Project-FUTURE-IMPROVEMENTS|`docs/project/FUTURE_IMPROVEMENTS.md`]]
 - Project ADR index: [[Project-ADR-Index|`docs/project/adr/README.md`]]
 

@@ -59,7 +59,7 @@ Classification rule:
 - [[Project-refactor-DELIVERY-SUMMARY|`docs/project/refactor/DELIVERY_SUMMARY.md`]] — quantitative summary of what was delivered (start here for the delta).
 - [[Project-refactor-12-FACTOR-AUDIT|`docs/project/refactor/12_FACTOR_AUDIT.md`]] — architecture and deployment-factor audit findings.
 - [[Project-refactor-codebase-audit|`docs/project/refactor/codebase_audit.md`]] — maintainability and structural quality audit findings.
-- [[Project-production-IMPLEMENTATION-HISTORY|`docs/project/production/IMPLEMENTATION_HISTORY.md`]] — iterative improvement timeline and execution log.
+- [[Project-implementation-IMPLEMENTATION-HISTORY|`docs/project/implementation/IMPLEMENTATION_HISTORY.md`]] — iterative improvement timeline and execution log.
 - [[Project-FUTURE-IMPROVEMENTS|`docs/project/FUTURE_IMPROVEMENTS.md`]] — forward roadmap derived from audits and ADRs.
 - [[Project-ADR-Index|`docs/project/adr/README.md`]] — architecture ADR index.
 
