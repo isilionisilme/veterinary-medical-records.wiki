@@ -46,7 +46,7 @@ This project explores an approach that assists veterinarians during document rev
 
 - `backend/` — FastAPI API + persistence (SQLite + filesystem) + tests
 - `frontend/` — React app for document upload/list/review flows
-- [`docs/`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs) — authoritative documentation (start at [[Home|`docs/README.md`]])
+- [`docs/`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs) — authoritative documentation (start at [[Home|`docs/README.md`]])
 
 ## Architecture at a glance
 
@@ -110,7 +110,7 @@ Frontend implementation details (“how”).
 
 ### Shared engineering rules
 
-📄 **[`AGENTS.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/AGENTS.md)**  
+📄 **[`AGENTS.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/AGENTS.md)**  
 Canonical AI assistant entrypoint for this repo.
 
 📄 **[[Shared-ENGINEERING-PLAYBOOK|`docs/shared/ENGINEERING_PLAYBOOK.md`]]**  

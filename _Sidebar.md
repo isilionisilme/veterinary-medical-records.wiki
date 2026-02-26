@@ -7,7 +7,6 @@
   - [[Project-FRONTEND-IMPLEMENTATION]]
   - [[Project-FUTURE-IMPROVEMENTS]]
   - [[Project-IMPLEMENTATION-PLAN]]
-  - [[Project-MANUAL-QA-REGRESSION-CHECKLIST]]
   - [[Project-PRODUCT-DESIGN]]
   - [[Project-TECHNICAL-DESIGN]]
   - [[Project-UX-DESIGN]]
@@ -16,7 +15,6 @@
   - [[Project-refactor-CTO-REVIEW-VERDICT]]
   - [[Project-refactor-DELIVERY-SUMMARY]]
   - [[Project-refactor-codebase-audit]]
-  - [[Project-refactor-documentation-refactor-DOCS-IMPROVEMENT-PLAN]]
   - ADR
     - [[Project-ADR-ADR-ARCH-0001-modular-monolith]]
     - [[Project-ADR-ADR-ARCH-0002-sqlite-database]]
