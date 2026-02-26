@@ -1,7 +1,7 @@
 # Delivery Summary — `improvement/refactor`
 
 > Quantitative record of what was delivered across 7 phases + Iterations 2 & 3.  
-> Source of truth for execution details: [[Project-refactor-AI-ITERATIVE-EXECUTION-PLAN|`AI_ITERATIVE_EXECUTION_PLAN.md`]].
+> Source of truth for execution details: [[Project-production-IMPLEMENTATION-HISTORY|`IMPLEMENTATION_HISTORY.md`]].
 
 ---
 
