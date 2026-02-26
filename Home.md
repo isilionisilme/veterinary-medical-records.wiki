@@ -9,8 +9,8 @@ This file is a human-oriented index for canonical documentation.
 # Folder structure
 
 Canonical documentation is organized into:
-- [`docs/shared/`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/shared): company-wide, project-agnostic standards and guidelines.
-- [`docs/project/`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project): documents specific to this initiative.
+- [`docs/shared/`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/shared): company-wide, project-agnostic standards and guidelines.
+- [`docs/project/`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/project): documents specific to this initiative.
 
 ## Documentation governance (normative)
 
@@ -43,7 +43,7 @@ Classification rule:
 - [[Shared-BRAND-GUIDELINES|`docs/shared/BRAND_GUIDELINES.md`]] — global brand rules.
 
 ### Tooling (optional)
-- [`metrics/llm_benchmarks/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/metrics/llm_benchmarks/README.md) — assistant usage benchmarks (opt-in; used only when requested, e.g. `#metrics`).
+- [`metrics/llm_benchmarks/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/metrics/llm_benchmarks/README.md) — assistant usage benchmarks (opt-in; used only when requested, e.g. `#metrics`).
 
 ### Documentation specific to the project
 - [[Project-PRODUCT-DESIGN|`docs/project/PRODUCT_DESIGN.md`]] — product meaning, scope, and governance.
