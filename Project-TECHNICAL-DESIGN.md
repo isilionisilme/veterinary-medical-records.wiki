@@ -424,7 +424,7 @@ The current architecture supports this evolution: the hexagonal design and expli
 
 | # | Limitation | Impact | Mitigation / Roadmap |
 |---|---|---|---|
-| 1 | Single-process model — API and scheduler share one event loop | No horizontal scaling for processing | [ADR-ARCH-0004](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/adr/ADR-ARCH-0004-in-process-async-processing.md); optional worker profile in [[Project-FUTURE-IMPROVEMENTS|FUTURE_IMPROVEMENTS.md]] #14 |
+| 1 | Single-process model — API and scheduler share one event loop | No horizontal scaling for processing | [ADR-ARCH-0004](https://github.com/isilionisilme/veterinary-medical-records/blob/improvement/iteration-9-e2e/docs/adr/ADR-ARCH-0004-in-process-async-processing.md); optional worker profile in [[Project-FUTURE-IMPROVEMENTS|FUTURE_IMPROVEMENTS.md]] #14 |
 | 2 | SQLite — single-writer constraint | Write contention under concurrent uploads | WAL mode + busy timeout applied (Iteration 2); PostgreSQL adapter in roadmap (#17) |
 | 3 | Minimal authentication boundary | Root endpoints remain open; token auth is optional and static | Optional bearer-token auth implemented (Iteration 3, §13); full authN/authZ is a production evolution |
 | 4 | `AppWorkspace.tsx` at ~3,800 LOC (down from ~5,800) | Maintainability debt partially addressed; further decomposition possible | Initial decomposition done (Iteration 3, [[Project-FUTURE-IMPROVEMENTS|FUTURE_IMPROVEMENTS.md]] #7b ✅); further extraction tracked in roadmap |

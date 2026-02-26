@@ -1,7 +1,7 @@
 # Delivery Summary — `improvement/refactor`
 
 > Quantitative record of what was delivered across 7 phases + Iterations 2 & 3.  
-> Source of truth for execution details: [`IMPLEMENTATION_HISTORY.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/production/IMPLEMENTATION_HISTORY.md).
+> Source of truth for execution details: [`IMPLEMENTATION_HISTORY.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/improvement/iteration-9-e2e/docs/project/production/IMPLEMENTATION_HISTORY.md).
 
 ---
 
@@ -120,7 +120,7 @@ Key improvements: removed duplicated suites, added `cli.py` tests (was 0%), impr
 
 ### Other documentation
 
-- [`FUTURE_IMPROVEMENTS.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/refactor/FUTURE_IMPROVEMENTS.md) — 2/4/8 week roadmap (18 items traced to audits and ADRs)
+- [`FUTURE_IMPROVEMENTS.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/improvement/iteration-9-e2e/docs/project/refactor/FUTURE_IMPROVEMENTS.md) — 2/4/8 week roadmap (18 items traced to audits and ADRs)
 - [[Project-ADR-Index|`docs/project/adr/README.md`]] — ADR index linking architecture decisions
 - Root `README.md` enriched: architecture overview, ADR links, evaluator quickstart, quality gates, delivery evidence
 - `docs/README.md` updated: evaluator-first reading order, audit trail section
