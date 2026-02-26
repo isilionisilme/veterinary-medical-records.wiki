@@ -46,7 +46,7 @@ This project explores an approach that assists veterinarians during document rev
 
 - `backend/` — FastAPI API + persistence (SQLite + filesystem) + tests
 - `frontend/` — React app for document upload/list/review flows
-- [`docs/`](https://github.com/isilionisilme/veterinary-medical-records/blob/improvement/iteration-9-e2e/docs) — authoritative documentation (start at [[Home|`docs/README.md`]])
+- [`docs/`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs) — authoritative documentation (start at [[Home|`docs/README.md`]])
 
 ## Architecture at a glance
 
@@ -110,7 +110,7 @@ Frontend implementation details (“how”).
 
 ### Shared engineering rules
 
-📄 **[`AGENTS.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/improvement/iteration-9-e2e/AGENTS.md)**  
+📄 **[`AGENTS.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/AGENTS.md)**  
 Canonical AI assistant entrypoint for this repo.
 
 📄 **[[Shared-ENGINEERING-PLAYBOOK|`docs/shared/ENGINEERING_PLAYBOOK.md`]]**  
@@ -195,6 +195,28 @@ Notes:
   - `docker compose --profile test run --rm backend-tests`
 - Frontend tests:
   - `docker compose --profile test run --rm frontend-tests`
+
+### End-to-end tests (Playwright)
+
+E2E tests run against the full Docker stack (frontend + backend + DB). They cover the 4 critical user flows: upload, review, field editing, and mark-reviewed.
+
+```bash
+# 1. Start the application stack
+docker compose up -d --build
+
+# 2. Run all E2E tests (headless Chromium)
+cd frontend && npx playwright test
+
+# 3. Run a specific spec
+npx playwright test e2e/upload-smoke.spec.ts
+
+# 4. Open interactive UI mode (useful for debugging)
+npx playwright test --ui
+```
+
+**CI:** E2E tests run automatically in the `e2e` GitHub Actions job on every PR. Failure artifacts (screenshots, traces) are uploaded for debugging.
+
+**Specs:** `app-loads`, `upload-smoke`, `review-flow`, `edit-flow`, `mark-reviewed` — see `frontend/e2e/`.
 
 ### Local quality gates (before pushing)
 

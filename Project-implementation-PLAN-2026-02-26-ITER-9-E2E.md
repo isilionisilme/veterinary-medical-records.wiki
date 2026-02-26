@@ -3,7 +3,7 @@
 > **Operational rules:** See [[Project-implementation-EXECUTION-RULES|EXECUTION_RULES.md]] for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Rama:** `improvement/iteration-9-e2e`
-**PR:** #163 (single PR → `main`)
+**PR:** TBD (single PR → `main`)
 **Prerequisito:** Playwright installed by Codex (setup on `improvement/playwright` branch, merged before this iteration starts).
 
 ## Context
@@ -29,12 +29,12 @@ Post-merge Iteration 8: all files >500 LOC are modularized, backend coverage 90%
 - [x] F15-C 🔄 — E2E: review flow — select document → verify PDF renders with toolbar → verify structured data panel loads (Codex)
 - [x] F15-D 🔄 — E2E: edit flow — edit a field → confirm edit → verify persistence (reload page) (Codex)
 - [x] F15-E 🔄 — E2E: mark reviewed — toggle reviewed status → verify banner/state change (Codex)
-- [ ] F15-F 🚧 — DELIVERY_SUMMARY.md refresh: update metrics for Iter 7-8, add E2E evidence (Claude)
-- [ ] F15-G 🚧 — TECHNICAL_DESIGN.md §14 refresh: verify/update Known Limitations post-Iter 8 (Claude)
-- [ ] F15-H 🚧 — README E2E section: add instructions to run E2E tests + CI badge (Claude)
+- [x] F15-F 🚧 — DELIVERY_SUMMARY.md refresh: update metrics for Iter 7-8, add E2E evidence (Claude) ✅ (Claude, 2026-02-27)
+- [x] F15-G 🚧 — TECHNICAL_DESIGN.md §14 refresh: verify/update Known Limitations post-Iter 8 (Claude) ✅ (Claude, 2026-02-27)
+- [x] F15-H 🚧 — README E2E section: add instructions to run E2E tests + CI badge (Claude) ✅ (Claude, 2026-02-27)
 - [ ] F15-I 🔄 — cli.py tests: coverage 0% → 80%+ (Codex)
 - [ ] F15-J 🔄 — Docker healthcheck: nginx serves `/index.html` (not just TCP) (Codex)
-- [ ] F15-K 🚧 — FUTURE_IMPROVEMENTS refresh + smoke test (Claude)
+- [x] F15-K 🚧 — FUTURE_IMPROVEMENTS refresh + smoke test (Claude) ✅ (Claude, 2026-02-27)
 
 ---
 
@@ -79,27 +79,6 @@ Post-merge Iteration 8: all files >500 LOC are modularized, backend coverage 90%
 - `cd frontend && npx tsc --noEmit` → no type errors.
 
 **Commit:** `feat(plan-f15a): add data-testid attributes for E2E test targets`
-
-**Post-push (STEP C rule):** This is the first push of the iteration — create a **draft PR**:
-```bash
-gh pr create --draft --base main \
-  --title "feat: iteration 9 — E2E testing + evaluator polish" \
-  --body "Tracking: PLAN_2026-02-26_ITER-9-E2E.md
-
-## Progress
-- [ ] F15-A — data-testid attributes
-- [ ] F15-B — E2E: upload flow
-- [ ] F15-C — E2E: review flow
-- [ ] F15-D — E2E: edit flow
-- [ ] F15-E — E2E: mark reviewed
-- [ ] F15-F — DELIVERY_SUMMARY refresh
-- [ ] F15-G — TECHNICAL_DESIGN refresh
-- [ ] F15-H — README E2E section
-- [ ] F15-I — cli.py tests
-- [ ] F15-J — Docker healthcheck
-- [ ] F15-K — FUTURE_IMPROVEMENTS + smoke"
-```
-Record the PR number: update `**PR:** TBD` in the plan header to `**PR:** #<number>` (plan-update commit).
 
 ⚠️ AUTO-CHAIN → F15-B
 

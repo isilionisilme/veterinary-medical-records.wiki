@@ -29,3 +29,7 @@
 ## Active iteration
 
 See [[Project-implementation-PLAN-2026-02-26-ITER-9-E2E|PLAN_2026-02-26_ITER-9-E2E.md]] — Iteration 9: E2E testing + evaluator experience polish.
+
+## Next iteration (pending Iter 9 completion)
+
+See [[Project-implementation-PLAN-2026-02-26-ITER-10-HARDENING|PLAN_2026-02-26_ITER-10-HARDENING.md]] — Iteration 10: Security, resilience & performance hardening.

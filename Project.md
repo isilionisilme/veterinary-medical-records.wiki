@@ -15,6 +15,7 @@ Human-facing, project-specific documentation. This section also includes ADR pag
 - [[Project-implementation-DRAFT-ITER-10]]
 - [[Project-implementation-EXECUTION-RULES]]
 - [[Project-implementation-IMPLEMENTATION-HISTORY]]
+- [[Project-implementation-PLAN-2026-02-26-ITER-10-HARDENING]]
 - [[Project-implementation-PLAN-2026-02-26-ITER-9-E2E]]
 - [[Project-implementation-completed-COMPLETED-2026-02-26-INSTALL-PLAYWRIGHT]]
 - [[Project-implementation-completed-COMPLETED-ITER-1-2]]
