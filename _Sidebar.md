@@ -26,6 +26,7 @@
   - [[Project-refactor-CTO-REVIEW-VERDICT]]
   - [[Project-refactor-DELIVERY-SUMMARY]]
   - [[Project-refactor-codebase-audit]]
+  - [[Project-testing-PLAN-E2E-TEST-COVERAGE]]
   - ADR
     - [[Project-ADR-ADR-ARCH-0001-modular-monolith]]
     - [[Project-ADR-ADR-ARCH-0002-sqlite-database]]

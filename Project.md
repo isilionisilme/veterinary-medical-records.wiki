@@ -28,6 +28,7 @@ Human-facing, project-specific documentation. This section also includes ADR pag
 - [[Project-refactor-CTO-REVIEW-VERDICT]]
 - [[Project-refactor-DELIVERY-SUMMARY]]
 - [[Project-refactor-codebase-audit]]
+- [[Project-testing-PLAN-E2E-TEST-COVERAGE]]
 - [[Project-ADR-ADR-ARCH-0001-modular-monolith]]
 - [[Project-ADR-ADR-ARCH-0002-sqlite-database]]
 - [[Project-ADR-ADR-ARCH-0003-raw-sql-repository-pattern]]
