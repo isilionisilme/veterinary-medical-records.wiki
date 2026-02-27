@@ -1,6 +1,6 @@
 # Plan: Iteration 11 — E2E expansion + Error UX + testing depth + DX hardening
 
-> **Operational rules:** See [[Project-implementation-EXECUTION-RULES|EXECUTION_RULES.md]] for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
+> **Operational rules:** See [EXECUTION_RULES.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/implementation/completed/EXECUTION_RULES.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Rama:** `improvement/iteration-11`
 **PR:** #167 (single PR → `main`)
