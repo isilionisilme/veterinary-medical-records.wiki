@@ -4,7 +4,9 @@
 
 ## Active iteration
 
-No active iteration. Next iteration TBD.
+**Iteration 11** — E2E expansion + Error UX + testing depth + DX hardening → [[Project-implementation-PLAN-2026-02-27-ITER-11-FULLSTACK-HARDENING|PLAN_2026-02-27_ITER-11-FULLSTACK-HARDENING.md]]
+
+**Iteration 12 (Final)** — E2E Phase 3-4 + WCAG + README polish + ARCHITECTURE.md + close-out → [[Project-implementation-PLAN-2026-02-27-ITER-12-FINAL|PLAN_2026-02-27_ITER-12-FINAL.md]]
 
 ## Timeline
 
