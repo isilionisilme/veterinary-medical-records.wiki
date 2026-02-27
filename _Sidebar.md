@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Project]]
+  - [[Project-ARCHITECTURE]]
   - [[Project-BACKEND-IMPLEMENTATION]]
   - [[Project-DESIGN-SYSTEM]]
   - [[Project-FRONTEND-IMPLEMENTATION]]

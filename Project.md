@@ -4,6 +4,7 @@ Human-facing, project-specific documentation. This section also includes ADR pag
 
 ## Pages
 
+- [[Project-ARCHITECTURE]]
 - [[Project-BACKEND-IMPLEMENTATION]]
 - [[Project-DESIGN-SYSTEM]]
 - [[Project-FRONTEND-IMPLEMENTATION]]
