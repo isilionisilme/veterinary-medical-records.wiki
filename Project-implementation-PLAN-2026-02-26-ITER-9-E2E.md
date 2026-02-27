@@ -32,9 +32,11 @@ Post-merge Iteration 8: all files >500 LOC are modularized, backend coverage 90%
 - [x] F15-F 🚧 — DELIVERY_SUMMARY.md refresh: update metrics for Iter 7-8, add E2E evidence (Claude) ✅ (Claude, 2026-02-27)
 - [x] F15-G 🚧 — TECHNICAL_DESIGN.md §14 refresh: verify/update Known Limitations post-Iter 8 (Claude) ✅ (Claude, 2026-02-27)
 - [x] F15-H 🚧 — README E2E section: add instructions to run E2E tests + CI badge (Claude) ✅ (Claude, 2026-02-27)
-- [ ] F15-I 🔄 — cli.py tests: coverage 0% → 80%+ (Codex)
-- [ ] F15-J 🔄 — Docker healthcheck: nginx serves `/index.html` (not just TCP) (Codex)
+- [ ] F15-I 🔄 — cli.py tests: coverage 0% → 80%+ (Codex) ⏭️ DEFERRED to Iter 10 (F16-H)
+- [ ] F15-J 🔄 — Docker healthcheck: nginx serves `/index.html` (not just TCP) (Codex) ⏭️ DEFERRED to Iter 10 (F16-I)
 - [x] F15-K 🚧 — FUTURE_IMPROVEMENTS refresh + smoke test (Claude) ✅ (Claude, 2026-02-27)
+
+**Iteration closed:** 2026-02-27. PR #163 merged (squash). Archived to [[Project-implementation-completed-COMPLETED-ITER-9|COMPLETED_ITER-9.md]].
 
 ---
 
