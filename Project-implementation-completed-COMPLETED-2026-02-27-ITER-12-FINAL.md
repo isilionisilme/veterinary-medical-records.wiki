@@ -1,6 +1,6 @@
 # Plan: Iteration 12 (Final) — E2E Phase 3-4 + WCAG + final polish
 
-> **Operational rules:** See [[Project-implementation-EXECUTION-RULES|EXECUTION_RULES.md]] for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
+> **Operational rules:** See [EXECUTION_RULES.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/implementation/completed/EXECUTION_RULES.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Rama:** `improvement/iteration-12-final`
 **PR:** #169
@@ -484,7 +484,7 @@ Components currently **without** adequate aria/role/tabIndex coverage:
 ```markdown
 # Architecture Overview
 
-> One-page summary for evaluators. For full detail, see [TECHNICAL_DESIGN.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/implementation/TECHNICAL_DESIGN.md).
+> One-page summary for evaluators. For full detail, see [TECHNICAL_DESIGN.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/implementation/completed/TECHNICAL_DESIGN.md).
 
 ## Tech stack
 
@@ -522,10 +522,10 @@ graph TB
 
 | Decision | Record |
 |----------|--------|
-| Hexagonal architecture | [ADR-ARCH-0001](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/implementation/adr/ADR-ARCH-0001-modular-monolith.md) |
-| SQLite as primary DB | [ADR-ARCH-0002](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/implementation/adr/ADR-ARCH-0002-sqlite-database.md) |
-| Raw SQL over ORM | [ADR-ARCH-0003](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/implementation/adr/ADR-ARCH-0003-raw-sql-repository-pattern.md) |
-| In-process async processing | [ADR-ARCH-0004](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/implementation/adr/ADR-ARCH-0004-in-process-async-processing.md) |
+| Hexagonal architecture | [ADR-ARCH-0001](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/implementation/completed/adr/ADR-ARCH-0001-modular-monolith.md) |
+| SQLite as primary DB | [ADR-ARCH-0002](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/implementation/completed/adr/ADR-ARCH-0002-sqlite-database.md) |
+| Raw SQL over ORM | [ADR-ARCH-0003](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/implementation/completed/adr/ADR-ARCH-0003-raw-sql-repository-pattern.md) |
+| In-process async processing | [ADR-ARCH-0004](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/implementation/completed/adr/ADR-ARCH-0004-in-process-async-processing.md) |
 
 ## Data flow
 
@@ -583,7 +583,7 @@ graph TB
 
 4. **Add link to `ARCHITECTURE.md`** in the "Architecture at a glance" section:
    ```markdown
-   For a visual overview, see [ARCHITECTURE.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/implementation/docs/project/ARCHITECTURE.md).
+   For a visual overview, see [ARCHITECTURE.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/implementation/completed/docs/project/ARCHITECTURE.md).
    ```
 
 5. **Verify existing links** — All relative links in README must still resolve.
