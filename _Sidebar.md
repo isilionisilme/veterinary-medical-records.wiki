@@ -10,7 +10,6 @@
   - [[Project-PRODUCT-DESIGN]]
   - [[Project-TECHNICAL-DESIGN]]
   - [[Project-UX-DESIGN]]
-  - [[Project-implementation-DRAFT-ITER-10]]
   - [[Project-implementation-EXECUTION-RULES]]
   - [[Project-implementation-IMPLEMENTATION-HISTORY]]
   - [[Project-implementation-PLAN-2026-02-26-ITER-10-HARDENING]]
