@@ -1,6 +1,6 @@
 # Plan: Iteration 9 — E2E testing + evaluator experience polish
 
-> **Operational rules:** See [[Project-implementation-EXECUTION-RULES|EXECUTION_RULES.md]] for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
+> **Operational rules:** See [EXECUTION_RULES.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/implementation/completed/EXECUTION_RULES.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Rama:** `improvement/iteration-9-e2e`
 **PR:** #163 (single PR → `main`)
@@ -36,7 +36,7 @@ Post-merge Iteration 8: all files >500 LOC are modularized, backend coverage 90%
 - [ ] F15-J 🔄 — Docker healthcheck: nginx serves `/index.html` (not just TCP) (Codex) ⏭️ DEFERRED to Iter 10 (F16-I)
 - [x] F15-K 🚧 — FUTURE_IMPROVEMENTS refresh + smoke test (Claude) ✅ (Claude, 2026-02-27)
 
-**Iteration closed:** 2026-02-27. PR #163 merged (squash). Archived to [[Project-implementation-completed-COMPLETED-ITER-9|COMPLETED_ITER-9.md]].
+**Iteration closed:** 2026-02-27. PR #163 merged (squash). Archived to [COMPLETED_ITER-9.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/implementation/completed/completed/COMPLETED_ITER-9.md).
 
 ---
 
