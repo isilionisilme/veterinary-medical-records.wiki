@@ -14,4 +14,4 @@ This directory stores architecture decisions that shape the current system desig
 ## Usage
 
 - Read architecture ADRs first for high-level technical trade-offs.
-- Use [`docs/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/project/README.md) for full documentation reading order.
+- Use [`docs/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/README.md) for full documentation reading order.
