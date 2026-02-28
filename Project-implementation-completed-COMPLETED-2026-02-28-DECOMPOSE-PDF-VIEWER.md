@@ -4,7 +4,7 @@
 
 **Iteración:** 14
 **Rama:** `refactor/decompose-pdf-viewer`
-**PR:** _pendiente de creación_
+**PR:** #174
 **Prerequisito:** Iteration 13 merged to `main`.
 
 ## Context
