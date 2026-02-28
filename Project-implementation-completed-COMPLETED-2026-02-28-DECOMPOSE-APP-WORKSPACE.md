@@ -1,6 +1,6 @@
 # Plan: Iteration 13 — Decompose AppWorkspace.tsx (custom hook extraction)
 
-> **Operational rules:** See [[Project-implementation-EXECUTION-RULES|EXECUTION_RULES.md]] for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
+> **Operational rules:** See [EXECUTION_RULES.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/project/implementation/completed/EXECUTION_RULES.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Iteración:** 13
 **Rama:** `refactor/decompose-app-workspace`
