@@ -30,7 +30,7 @@ Stop:
 - `docker compose down`
 
 Scope and sequencing source of truth:
-- [[Project-IMPLEMENTATION-PLAN|`docs/project/IMPLEMENTATION_PLAN.md`]]
+- [`docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_PLAN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_PLAN.md)
 
 ---
 
@@ -60,11 +60,11 @@ This project explores an approach that assists veterinarians during document rev
 
 - `backend/` — FastAPI API + persistence (SQLite + filesystem) + tests
 - `frontend/` — React app for document upload/list/review flows
-- [`docs/`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs) — authoritative documentation (start at [[Home|`docs/README.md`]])
+- [`docs/`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs) — authoritative documentation (start at [[Home|`docs/README.md`]])
 
 ## Architecture at a glance
 
-For a visual overview with Mermaid diagram, see [[Project-ARCHITECTURE|**ARCHITECTURE.md**]].
+For a visual overview with Mermaid diagram, see [**ARCHITECTURE.md**](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/ARCHITECTURE.md).
 
 - Architectural style: modular monolith with clear application/domain/infrastructure boundaries.
 - Backend pattern: ports-and-adapters with explicit use cases and append-only review/processing artifacts.
@@ -72,16 +72,16 @@ For a visual overview with Mermaid diagram, see [[Project-ARCHITECTURE|**ARCHITE
 - Runtime model: Docker-first local environment with deterministic evaluation mode and optional dev overlay.
 
 Key design references:
-- [[Project-TECHNICAL-DESIGN|`docs/project/TECHNICAL_DESIGN.md`]]
-- [[Project-PRODUCT-DESIGN|`docs/project/PRODUCT_DESIGN.md`]]
-- [[Project-UX-DESIGN|`docs/project/UX_DESIGN.md`]]
+- [`docs/projects/veterinary-medical-records/tech/TECHNICAL_DESIGN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/TECHNICAL_DESIGN.md)
+- [`docs/projects/veterinary-medical-records/design/PRODUCT_DESIGN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/design/PRODUCT_DESIGN.md)
+- [`docs/projects/veterinary-medical-records/design/UX_DESIGN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/design/UX_DESIGN.md)
 
 Key technical decisions (ADRs):
-- [[Project-ADR-ADR-ARCH-0001-modular-monolith|`docs/project/adr/ADR-ARCH-0001-modular-monolith.md`]] — modular monolith over microservices.
-- [[Project-ADR-ADR-ARCH-0002-sqlite-database|`docs/project/adr/ADR-ARCH-0002-sqlite-database.md`]] — SQLite trade-offs and PostgreSQL migration path.
-- [[Project-ADR-ADR-ARCH-0003-raw-sql-repository-pattern|`docs/project/adr/ADR-ARCH-0003-raw-sql-repository-pattern.md`]] — raw SQL + repository pattern, no ORM.
-- [[Project-ADR-ADR-ARCH-0004-in-process-async-processing|`docs/project/adr/ADR-ARCH-0004-in-process-async-processing.md`]] — in-process async scheduler over external queue.
-- ADR index: [[Project-ADR-Index|`docs/project/adr/README.md`]]
+- [`docs/projects/veterinary-medical-records/tech/adr/ADR-ARCH-0001-modular-monolith.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/adr/ADR-ARCH-0001-modular-monolith.md) — modular monolith over microservices.
+- [`docs/projects/veterinary-medical-records/tech/adr/ADR-ARCH-0002-sqlite-database.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/adr/ADR-ARCH-0002-sqlite-database.md) — SQLite trade-offs and PostgreSQL migration path.
+- [`docs/projects/veterinary-medical-records/tech/adr/ADR-ARCH-0003-raw-sql-repository-pattern.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/adr/ADR-ARCH-0003-raw-sql-repository-pattern.md) — raw SQL + repository pattern, no ORM.
+- [`docs/projects/veterinary-medical-records/tech/adr/ADR-ARCH-0004-in-process-async-processing.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/adr/ADR-ARCH-0004-in-process-async-processing.md) — in-process async scheduler over external queue.
+- ADR index: [`docs/projects/veterinary-medical-records/tech/adr/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/adr/README.md)
 
 ---
 
@@ -97,36 +97,36 @@ Start here:
 
 ### Project documentation (authoritative)
 
-📄 **[[Project-PRODUCT-DESIGN|`docs/project/PRODUCT_DESIGN.md`]]**  
+📄 **[`docs/projects/veterinary-medical-records/design/PRODUCT_DESIGN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/design/PRODUCT_DESIGN.md)**  
 Product intent + semantics summary (with canonical Google Doc link).
 
 ---
 
-📄 **[[Project-UX-DESIGN|`docs/project/UX_DESIGN.md`]]**  
+📄 **[`docs/projects/veterinary-medical-records/design/UX_DESIGN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/design/UX_DESIGN.md)**  
 UX interaction contract (roles, workflow guarantees, confidence UX rules).
 
 📄 **[[Shared-BRAND-GUIDELINES|`docs/shared/BRAND_GUIDELINES.md`]]**  
 Visual identity and tone of user-facing copy.
 
-📄 **[[Project-TECHNICAL-DESIGN|`docs/project/TECHNICAL_DESIGN.md`]]**  
+📄 **[`docs/projects/veterinary-medical-records/tech/TECHNICAL_DESIGN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/TECHNICAL_DESIGN.md)**  
 Architecture + invariants + authoritative contracts (endpoint map, error semantics, state rules, schemas).
 
 ---
 
-📄 **[[Project-IMPLEMENTATION-PLAN|`docs/project/IMPLEMENTATION_PLAN.md`]]**  
+📄 **[`docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_PLAN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_PLAN.md)**  
 Scope + story order + acceptance criteria.
 
-📄 **[[Project-BACKEND-IMPLEMENTATION|`docs/project/BACKEND_IMPLEMENTATION.md`]]**  
+📄 **[`docs/projects/veterinary-medical-records/tech/BACKEND_IMPLEMENTATION.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/BACKEND_IMPLEMENTATION.md)**  
 Backend implementation details (“how”).
 
-📄 **[[Project-FRONTEND-IMPLEMENTATION|`docs/project/FRONTEND_IMPLEMENTATION.md`]]**  
+📄 **[`docs/projects/veterinary-medical-records/tech/FRONTEND_IMPLEMENTATION.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/FRONTEND_IMPLEMENTATION.md)**  
 Frontend implementation details (“how”).
 
 ---
 
 ### Shared engineering rules
 
-📄 **[`AGENTS.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/AGENTS.md)**  
+📄 **[`AGENTS.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/AGENTS.md)**  
 Canonical AI assistant entrypoint for this repo.
 
 📄 **[[Shared-ENGINEERING-PLAYBOOK|`docs/shared/ENGINEERING_PLAYBOOK.md`]]**  
@@ -144,12 +144,12 @@ Shared UX principles referenced by project UX design.
 
 ### Delivery evidence and audit trail
 
-- **Delivery summary (start here):** [[Project-refactor-DELIVERY-SUMMARY|`docs/project/refactor/DELIVERY_SUMMARY.md`]]
-- 12-factor architecture audit: [[Project-refactor-12-FACTOR-AUDIT|`docs/project/refactor/12_FACTOR_AUDIT.md`]]
-- Maintainability/codebase audit: [[Project-refactor-codebase-audit|`docs/project/refactor/codebase_audit.md`]]
-- Iterative execution log and decisions: [[Project-implementation-IMPLEMENTATION-HISTORY|`docs/project/implementation/IMPLEMENTATION_HISTORY.md`]]
-- Future roadmap (2/4/8 weeks): [[Project-FUTURE-IMPROVEMENTS|`docs/project/FUTURE_IMPROVEMENTS.md`]]
-- Project ADR index: [[Project-ADR-Index|`docs/project/adr/README.md`]]
+- **Delivery summary (start here):** [`docs/projects/veterinary-medical-records/delivery/DELIVERY_SUMMARY.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/delivery/DELIVERY_SUMMARY.md)
+- 12-factor architecture audit: [`docs/projects/veterinary-medical-records/archive/12_FACTOR_AUDIT.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/archive/12_FACTOR_AUDIT.md)
+- Maintainability/codebase audit: [`docs/projects/veterinary-medical-records/archive/codebase_audit.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/archive/codebase_audit.md)
+- Iterative execution log and decisions: [`docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_HISTORY.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_HISTORY.md)
+- Future roadmap (2/4/8 weeks): [`docs/projects/veterinary-medical-records/delivery/FUTURE_IMPROVEMENTS.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/delivery/FUTURE_IMPROVEMENTS.md)
+- Project ADR index: [`docs/projects/veterinary-medical-records/tech/adr/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/adr/README.md)
 
 ---
 
@@ -309,7 +309,7 @@ Confidence policy:
 - `VET_RECORDS_CONFIDENCE_LOW_MAX`
 - `VET_RECORDS_CONFIDENCE_MID_MAX`
 
-For backend configuration and local runtime details, see [[Project-BACKEND-IMPLEMENTATION|`docs/project/BACKEND_IMPLEMENTATION.md`]].
+For backend configuration and local runtime details, see [`docs/projects/veterinary-medical-records/tech/BACKEND_IMPLEMENTATION.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/BACKEND_IMPLEMENTATION.md).
 
 ---
 

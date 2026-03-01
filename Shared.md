@@ -6,4 +6,5 @@ Human-facing, cross-project standards and guidelines.
 
 - [[Shared-BRAND-GUIDELINES]]
 - [[Shared-ENGINEERING-PLAYBOOK]]
+- [[Shared-LLM-BENCHMARKS]]
 - [[Shared-UX-GUIDELINES]]
