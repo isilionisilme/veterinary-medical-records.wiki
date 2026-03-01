@@ -29,18 +29,18 @@ Standards that apply across all initiatives:
 
 ## Projects
 
-- [veterinary-medical-records](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/README.md) — AI-assisted veterinary clinical records processing.
+- [[Project-README|veterinary-medical-records]] — AI-assisted veterinary clinical records processing.
 
 See [projects/README.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/README.md) for the full initiative listing.
 
 ## Evaluator first-pass (recommended, 10-15 min)
 
 1. [[Project-README|README.md]] — Docker-first quickstart, smoke path, and repository overview.
-2. [PRODUCT_DESIGN.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/design/PRODUCT_DESIGN.md) — problem framing and intended outcomes.
-3. [TECHNICAL_DESIGN.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/TECHNICAL_DESIGN.md) — architecture, contracts, and invariants.
-4. [ADR index](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/adr/README.md) — architecture decision records and trade-off rationale.
-5. [UX_DESIGN.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/design/UX_DESIGN.md) — review workflow and UX interaction guarantees.
-6. [BACKEND_IMPLEMENTATION.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/BACKEND_IMPLEMENTATION.md) and [FRONTEND_IMPLEMENTATION.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/FRONTEND_IMPLEMENTATION.md) — implementation details.
+2. [[Project-design-PRODUCT-DESIGN|PRODUCT_DESIGN.md]] — problem framing and intended outcomes.
+3. [[Project-tech-TECHNICAL-DESIGN|TECHNICAL_DESIGN.md]] — architecture, contracts, and invariants.
+4. [[Project-ADR-Index|ADR index]] — architecture decision records and trade-off rationale.
+5. [[Project-design-UX-DESIGN|UX_DESIGN.md]] — review workflow and UX interaction guarantees.
+6. [[Project-tech-BACKEND-IMPLEMENTATION|BACKEND_IMPLEMENTATION.md]] and [[Project-tech-FRONTEND-IMPLEMENTATION|FRONTEND_IMPLEMENTATION.md]] — implementation details.
 
 ## Tooling (optional)
 
@@ -50,11 +50,11 @@ See [projects/README.md](https://github.com/isilionisilme/veterinary-medical-rec
 
 If documents conflict, resolve in this order:
 
-1. [TECHNICAL_DESIGN.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/TECHNICAL_DESIGN.md) — contracts and invariants
-2. [UX_DESIGN.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/design/UX_DESIGN.md) — interaction contract
-3. [PRODUCT_DESIGN.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/design/PRODUCT_DESIGN.md) — system meaning and governance boundary
-4. [IMPLEMENTATION_PLAN.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_PLAN.md) — sequencing and acceptance criteria
-5. [BACKEND_IMPLEMENTATION.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/BACKEND_IMPLEMENTATION.md) and [FRONTEND_IMPLEMENTATION.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/FRONTEND_IMPLEMENTATION.md) — implementation notes
+1. [[Project-tech-TECHNICAL-DESIGN|TECHNICAL_DESIGN.md]] — contracts and invariants
+2. [[Project-design-UX-DESIGN|UX_DESIGN.md]] — interaction contract
+3. [[Project-design-PRODUCT-DESIGN|PRODUCT_DESIGN.md]] — system meaning and governance boundary
+4. [[Project-delivery-IMPLEMENTATION-PLAN|IMPLEMENTATION_PLAN.md]] — sequencing and acceptance criteria
+5. [[Project-tech-BACKEND-IMPLEMENTATION|BACKEND_IMPLEMENTATION.md]] and [[Project-tech-FRONTEND-IMPLEMENTATION|FRONTEND_IMPLEMENTATION.md]] — implementation notes
 
 Shared docs (`docs/shared/*`) apply globally within their scope.
 

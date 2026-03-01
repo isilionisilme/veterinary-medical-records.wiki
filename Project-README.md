@@ -1,331 +1,49 @@
-# Veterinary Medical Records Processing — Technical Exercise
-
-![CI](https://github.com/isilfrith/veterinary-medical-records/actions/workflows/ci.yml/badge.svg?branch=main)
-![Python](https://img.shields.io/badge/python-3.11-blue)
-![React](https://img.shields.io/badge/react-18-61dafb)
-![License](https://img.shields.io/badge/license-MIT-blue)
-
-> **Stack:** Python 3.11 · FastAPI · React 18 · TypeScript · SQLite · Docker · Playwright · GitHub Actions
-
-This repository contains the implementation and supporting materials for a technical exercise focused on **interpreting and processing veterinary medical records**.
-
-The purpose of the exercise is to demonstrate **product thinking, architectural judgment, and a scalable approach to document interpretation in a regulated domain**, rather than to deliver a fully automated system.
-
----
-
-## TL;DR / Evaluator Quickstart
-
-Prerequisites:
-- Docker Desktop with Docker Compose v2 (`docker compose`)
-
-Run evaluation mode:
-- `docker compose up --build`
-
-Open:
-- Frontend: `http://localhost:5173`
-- Backend API: `http://localhost:8000`
-- OpenAPI docs: `http://localhost:8000/docs`
-
-Stop:
-- `docker compose down`
-
-Scope and sequencing source of truth:
-- [`docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_PLAN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_PLAN.md)
-
----
-
-## Demo
-
-<!-- Replace with actual screenshot or GIF -->
-> 📸 _Screenshot placeholder — run `docker compose up --build` and visit `http://localhost:5173` to see the app._
-
----
-
-## Problem context
-
-Barkibu processes veterinary insurance claims based on **heterogeneous, unstructured medical documents**, typically PDFs originating from different clinics, countries, and formats.
-
-The core operational challenge is not claim decision logic, but:
-
-- interpreting documents consistently,
-- extracting relevant medical and financial information,
-- and reducing repetitive manual work for veterinarians,
-while preserving safety, traceability, and trust.
-
-This project explores an approach that assists veterinarians during document review and improves incrementally over time without disrupting existing workflows.
-
----
-
-## Repository structure
-
-- `backend/` — FastAPI API + persistence (SQLite + filesystem) + tests
-- `frontend/` — React app for document upload/list/review flows
-- [`docs/`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs) — authoritative documentation (start at [[Home|`docs/README.md`]])
-
-## Architecture at a glance
-
-For a visual overview with Mermaid diagram, see [**ARCHITECTURE.md**](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/ARCHITECTURE.md).
-
-- Architectural style: modular monolith with clear application/domain/infrastructure boundaries.
-- Backend pattern: ports-and-adapters with explicit use cases and append-only review/processing artifacts.
-- Frontend pattern: feature-oriented React modules centered on upload, review workspace, and structured data editing.
-- Runtime model: Docker-first local environment with deterministic evaluation mode and optional dev overlay.
-
-Key design references:
-- [`docs/projects/veterinary-medical-records/tech/TECHNICAL_DESIGN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/TECHNICAL_DESIGN.md)
-- [`docs/projects/veterinary-medical-records/design/PRODUCT_DESIGN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/design/PRODUCT_DESIGN.md)
-- [`docs/projects/veterinary-medical-records/design/UX_DESIGN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/design/UX_DESIGN.md)
-
-Key technical decisions (ADRs):
-- [`docs/projects/veterinary-medical-records/tech/adr/ADR-ARCH-0001-modular-monolith.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/adr/ADR-ARCH-0001-modular-monolith.md) — modular monolith over microservices.
-- [`docs/projects/veterinary-medical-records/tech/adr/ADR-ARCH-0002-sqlite-database.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/adr/ADR-ARCH-0002-sqlite-database.md) — SQLite trade-offs and PostgreSQL migration path.
-- [`docs/projects/veterinary-medical-records/tech/adr/ADR-ARCH-0003-raw-sql-repository-pattern.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/adr/ADR-ARCH-0003-raw-sql-repository-pattern.md) — raw SQL + repository pattern, no ORM.
-- [`docs/projects/veterinary-medical-records/tech/adr/ADR-ARCH-0004-in-process-async-processing.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/adr/ADR-ARCH-0004-in-process-async-processing.md) — in-process async scheduler over external queue.
-- ADR index: [`docs/projects/veterinary-medical-records/tech/adr/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/adr/README.md)
-
----
-
-## Documentation overview
-
-The repository documentation is intentionally split by audience and purpose.
-
-Start here:
-
-📄 **[[Home|`docs/README.md`]]** — reading order + document authority.
-
----
-
-### Project documentation (authoritative)
-
-📄 **[`docs/projects/veterinary-medical-records/design/PRODUCT_DESIGN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/design/PRODUCT_DESIGN.md)**  
-Product intent + semantics summary (with canonical Google Doc link).
-
----
-
-📄 **[`docs/projects/veterinary-medical-records/design/UX_DESIGN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/design/UX_DESIGN.md)**  
-UX interaction contract (roles, workflow guarantees, confidence UX rules).
-
-📄 **[[Shared-BRAND-GUIDELINES|`docs/shared/BRAND_GUIDELINES.md`]]**  
-Visual identity and tone of user-facing copy.
-
-📄 **[`docs/projects/veterinary-medical-records/tech/TECHNICAL_DESIGN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/TECHNICAL_DESIGN.md)**  
-Architecture + invariants + authoritative contracts (endpoint map, error semantics, state rules, schemas).
-
----
-
-📄 **[`docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_PLAN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_PLAN.md)**  
-Scope + story order + acceptance criteria.
-
-📄 **[`docs/projects/veterinary-medical-records/tech/BACKEND_IMPLEMENTATION.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/BACKEND_IMPLEMENTATION.md)**  
-Backend implementation details (“how”).
-
-📄 **[`docs/projects/veterinary-medical-records/tech/FRONTEND_IMPLEMENTATION.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/FRONTEND_IMPLEMENTATION.md)**  
-Frontend implementation details (“how”).
-
----
-
-### Shared engineering rules
-
-📄 **[`AGENTS.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/AGENTS.md)**  
-Canonical AI assistant entrypoint for this repo.
-
-📄 **[[Shared-ENGINEERING-PLAYBOOK|`docs/shared/ENGINEERING_PLAYBOOK.md`]]**  
-Engineering standards for implementation and changes.
-
-📄 **[[Shared-UX-GUIDELINES|`docs/shared/UX_GUIDELINES.md`]]**  
-Shared UX principles referenced by project UX design.
-
----
-
-### Optional / Repo internals
-
-- Operational router (AI assistants): `docs/agent_router/00_AUTHORITY.md`
-- Token optimization benchmarks: `metrics/llm_benchmarks/`
-
-### Delivery evidence and audit trail
-
-- **Delivery summary (start here):** [`docs/projects/veterinary-medical-records/delivery/DELIVERY_SUMMARY.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/delivery/DELIVERY_SUMMARY.md)
-- 12-factor architecture audit: [`docs/projects/veterinary-medical-records/archive/12_FACTOR_AUDIT.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/archive/12_FACTOR_AUDIT.md)
-- Maintainability/codebase audit: [`docs/projects/veterinary-medical-records/archive/codebase_audit.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/archive/codebase_audit.md)
-- Iterative execution log and decisions: [`docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_HISTORY.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_HISTORY.md)
-- Future roadmap (2/4/8 weeks): [`docs/projects/veterinary-medical-records/delivery/FUTURE_IMPROVEMENTS.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/delivery/FUTURE_IMPROVEMENTS.md)
-- Project ADR index: [`docs/projects/veterinary-medical-records/tech/adr/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/adr/README.md)
-
----
-
-## Evaluation & Dev details
-
-Preferred target: Docker Compose (evaluation mode by default).
-
-### Evaluation mode (default, stable)
-
-Evaluation mode is production-like for local validation:
-- no source-code bind mounts,
-- deterministic image builds,
-- local persistence for SQLite/files via mounted data/storage paths.
-
-### Reset / persistence
-
-By default, evaluation mode persists local state in:
-- `backend/data`
-- `backend/storage`
-
-To fully reset local persisted state:
-- stop services: `docker compose down`
-- delete those directories (`backend/data` and `backend/storage`)
-
-### Windows / WSL2 notes (minimal)
-
-- On Windows, prefer running this repo from WSL2 for more reliable local filesystem behavior.
-- Dev-mode file watcher polling is enabled in `docker-compose.dev.yml` (`CHOKIDAR_USEPOLLING=true`, `WATCHPACK_POLLING=true`).
-- If ports are busy, change `.env` values for `FRONTEND_PORT` and `BACKEND_PORT`.
-
-### Minimal manual smoke test
-
-1. Open `http://localhost:5173`.
-2. Upload a PDF document.
-3. Verify the document appears in list/status views.
-4. Open review view and preview/download the source PDF.
-5. Open structured data and edit at least one field.
-6. If available in your current MVP build, toggle "mark reviewed" and verify state updates.
-
-### Dev mode (hot reload, no local toolchain install)
-
-Dev mode is explicit and keeps evaluation mode untouched.
-It mounts `backend/`, `frontend/`, and `shared/` into containers for live code reload.
-
-Commands:
-- Start dev mode:
-  - `docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build`
-- Stop dev mode:
-  - `docker compose -f docker-compose.yml -f docker-compose.dev.yml down`
-
-Notes:
-- Backend runs with `uvicorn --reload`.
-- Frontend runs with Vite dev server and polling watchers for Windows/WSL2 friendliness.
-- Code changes do not require image rebuild in dev mode (except dependency or Dockerfile changes).
-
-### Automated tests (Compose profile)
-
-- Backend tests:
-  - `docker compose --profile test run --rm backend-tests`
-- Frontend tests:
-  - `docker compose --profile test run --rm frontend-tests`
-
-### End-to-end tests (Playwright)
-
-E2E tests run against the full Docker stack (frontend + backend + DB). They cover the 4 critical user flows: upload, review, field editing, and mark-reviewed.
-
-```bash
-# 1. Start the application stack
-docker compose up -d --build
-
-# 2. Run all E2E tests (headless Chromium)
-cd frontend && npx playwright test
-
-# 3. Run a specific spec
-npx playwright test e2e/upload-smoke.spec.ts
-
-# 4. Open interactive UI mode (useful for debugging)
-npx playwright test --ui
-```
-
-**CI:** E2E tests run automatically in the `e2e` GitHub Actions job on every PR. Failure artifacts (screenshots, traces) are uploaded for debugging.
-
-**Specs:** `app-loads`, `upload-smoke`, `review-flow`, `edit-flow`, `mark-reviewed` — see `frontend/e2e/`.
-
-### Local quality gates (before pushing)
-
-> **Prerequisite:** install dev tooling once per venv:
-> `pip install -r requirements-dev.txt`
-
-- Backend lint: `ruff check .`
-- Backend format check: `ruff format --check .`
-- Backend tests: `python -m pytest --tb=short -q`
-- Frontend tests: `cd frontend && npm test`
-- Frontend lint/types: `cd frontend && npm run lint`
-- Frontend format check: `cd frontend && npm run format:check`
-- Optional pre-commit hook run: `pre-commit run --all-files`
-
-### Administrative commands
-
-- Ensure DB schema: `python -m backend.app.cli db-schema`
-- Check DB readability and table count: `python -m backend.app.cli db-check`
-- Print resolved runtime config: `python -m backend.app.cli config-check`
-- Commands are idempotent and intended for one-off local maintenance/diagnostics.
-
-### Rebuild guidance after changes
-
-- If you changed code only and are in dev mode: no rebuild needed.
-- If you changed code and are in evaluation mode:
-  - `docker compose up --build`
-- If you changed dependencies or Dockerfiles:
-  - `docker compose build --no-cache`
-  - `docker compose up`
-
-### Troubleshooting
-
-- `Global Schema contract file not found` or frontend import errors for `global_schema_contract.json`:
-  - Both images now copy `shared/` to `/app/shared` during build.
-  - Rebuild without cache to rule out stale images:
-    - `docker compose build --no-cache backend frontend`
-    - `docker compose up`
-
-- Docker Desktop starts but containers fail unexpectedly:
-  - Confirm daemon health: `docker info`
-  - Validate compose config: `docker compose config`
-  - Tail logs: `docker compose logs -f backend frontend`
-
-### Global Schema migration note
-
-- API payloads now expose canonical `active_interpretation.data.global_schema` only.
-- Versioned schema keys are not supported.
-- Consumers must read `global_schema` only.
-
-## Backend implementation
-
-The backend is implemented using:
-
-- **Python**
-- **FastAPI**
-- **SQLite** (metadata and structured artifacts)
-- **Filesystem storage** (original documents and large artifacts)
-
-The system follows a **modular monolith architecture** with clear separation of concerns and explicit state transitions.
-
-Key characteristics include:
-- append-only persistence for extracted and structured data,
-- explicit processing runs and failure modes,
-- and full traceability from document upload to review.
-
-### Backend configuration
-
-Environment variables:
-- `VET_RECORDS_DB_PATH`: override the SQLite database location.
-- `VET_RECORDS_STORAGE_PATH`: override the filesystem root for stored documents.
-- `VET_RECORDS_CORS_ORIGINS`: comma-separated list of allowed frontend origins.
-Confidence policy:
-- `VET_RECORDS_CONFIDENCE_POLICY_VERSION`
-- `VET_RECORDS_CONFIDENCE_LOW_MAX`
-- `VET_RECORDS_CONFIDENCE_MID_MAX`
-
-For backend configuration and local runtime details, see [`docs/projects/veterinary-medical-records/tech/BACKEND_IMPLEMENTATION.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/BACKEND_IMPLEMENTATION.md).
-
----
-
-## Notes for evaluators
-
-This exercise is intentionally structured to show:
-
-- how product and technical design inform each other,
-- how scope and risk are actively controlled,
-- and how a system can scale safely in a sensitive, regulated context.
-
-The focus is on **clarity, judgment, and maintainability**, rather than feature completeness.
-
-## How to contribute
-
-1. Create a branch from `main` (or continue work in the designated delivery branch).
-2. Keep changes scoped and update docs when behavior/contracts change.
-3. Run local quality gates listed above before opening/updating PR.
-4. Prefer Docker Compose commands in examples to preserve evaluator parity.
+# Veterinary Medical Records
+
+AI-assisted processing of veterinary clinical records — extracting, structuring, and presenting medical data from PDF documents.
+
+## Documentation by category
+
+| Folder | Question it answers | Contents |
+|---|---|---|
+| [design/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/design) | ¿Qué construimos y para quién? | Product design, UX design, design system |
+| [tech/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech) | ¿Cómo está construido? | Architecture, technical design, backend/frontend implementation, ADRs |
+| [ops/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/ops) | ¿Cómo trabajamos? | Execution rules, QA checklist, E2E test plan |
+| [delivery/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/delivery) | ¿Qué hicimos y cómo fue? | Plans, implementation history, delivery summary, future improvements |
+| [metrics/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/metrics) | ¿Cuánto costó? | Copilot usage and cost analysis |
+| [archive/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/archive) | Material histórico | 12-Factor audit, CTO review, codebase audit |
+
+## Quick links
+
+### Design
+- [[Project-design-PRODUCT-DESIGN|PRODUCT_DESIGN.md]] — problem framing, scope, and governance.
+- [[Project-design-UX-DESIGN|UX_DESIGN.md]] — review workflow and UX interaction guarantees.
+- [[Project-design-DESIGN-SYSTEM|DESIGN_SYSTEM.md]] — design tokens, primitives, and wrappers.
+
+### Tech
+- [[Project-tech-ARCHITECTURE|ARCHITECTURE.md]] — system architecture and module boundaries.
+- [[Project-tech-TECHNICAL-DESIGN|TECHNICAL_DESIGN.md]] — contracts, invariants, and technical decisions.
+- [[Project-tech-BACKEND-IMPLEMENTATION|BACKEND_IMPLEMENTATION.md]] — backend implementation notes.
+- [[Project-tech-FRONTEND-IMPLEMENTATION|FRONTEND_IMPLEMENTATION.md]] — frontend implementation notes.
+- [[Project-ADR-Index|ADR index]] — architecture decision records.
+
+### Ops
+- [[Project-ops-EXECUTION-RULES|EXECUTION_RULES.md]] — plan execution protocol and step integrity rules.
+- [[Project-ops-MANUAL-QA-REGRESSION-CHECKLIST|MANUAL_QA_REGRESSION_CHECKLIST.md]] — manual QA regression checklist.
+- [[Project-ops-PLAN-E2E-TEST-COVERAGE|PLAN_E2E_TEST_COVERAGE.md]] — E2E test coverage plan.
+
+### Delivery
+- [[Project-delivery-IMPLEMENTATION-PLAN|IMPLEMENTATION_PLAN.md]] — scope, story ordering, and acceptance criteria.
+- [[Project-delivery-IMPLEMENTATION-HISTORY|IMPLEMENTATION_HISTORY.md]] — iterative improvement timeline.
+- [[Project-delivery-DELIVERY-SUMMARY|DELIVERY_SUMMARY.md]] — quantitative delivery evidence.
+- [[Project-delivery-FUTURE-IMPROVEMENTS|FUTURE_IMPROVEMENTS.md]] — roadmap with prioritized next steps.
+- [Active plans](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/delivery/plans) — current implementation plans.
+- [Completed plans](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/delivery/plans/completed) — closed iteration plans.
+
+### Metrics
+- [[Project-metrics-COPILOT-USAGE|COPILOT_USAGE.md]] — GitHub Copilot usage and cost analysis.
+
+### Archive
+- [[Project-archive-12-FACTOR-AUDIT|12_FACTOR_AUDIT.md]] — 12-Factor compliance audit.
+- [[Project-archive-CTO-REVIEW-VERDICT|CTO_REVIEW_VERDICT.md]] — CTO review findings.
+- [[Project-archive-codebase-audit|codebase_audit.md]] — structural quality audit.
