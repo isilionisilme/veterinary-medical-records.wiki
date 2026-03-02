@@ -1,6 +1,6 @@
 # Plan: Documentation Improvement — Wiki audit, restructure & standardization
 
-> **Operational rules:** See [EXECUTION_RULES.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/04-delivery/plans/EXECUTION_RULES.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
+> **Operational rules:** See [EXECUTION_RULES.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/EXECUTION_RULES.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Rama:** `docs/documentation-refactor`
 **PR:** [#154](https://github.com/isilionisilme/veterinary-medical-records/pull/154)

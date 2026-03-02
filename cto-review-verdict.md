@@ -1,10 +1,10 @@
 # CTO Review Verdict — `veterinary-medical-records`
 
-> **⚠️ Historical snapshot (2026-02-24).** All gaps and improvements identified here were resolved in Iterations 2–12. Current state: 682 tests, 10 CI jobs, auth boundary present, AppWorkspace at 2,221 LOC. See [DELIVERY_SUMMARY](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/99-archive/delivery-summary.md) and [IMPLEMENTATION_HISTORY](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/implementation/implementation-history.md) for current metrics.
+> **⚠️ Historical snapshot (2026-02-24).** All gaps and improvements identified here were resolved in Iterations 2–12. Current state: 682 tests, 10 CI jobs, auth boundary present, AppWorkspace at 2,221 LOC. See [DELIVERY_SUMMARY](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/99-archive/delivery-summary.md) and [IMPLEMENTATION_HISTORY](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/implementation/implementation-history.md) for current metrics.
 
 > Late-stage evaluator-perspective review.
 > Date: 2026-02-24
-> Context: All 7 initial phases completed (see [`implementation-history.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/implementation/implementation-history.md)). Goal: maximize evaluator outcome with minimal additional risk.
+> Context: All 7 initial phases completed (see [`implementation-history.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/implementation/implementation-history.md)). Goal: maximize evaluator outcome with minimal additional risk.
 
 ---
 

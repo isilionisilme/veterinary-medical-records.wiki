@@ -99,7 +99,7 @@ frontend/src/
 ## Related documentation
 
 - [[technical-design|technical-design.md]] — Full architecture, contracts, state machines (~2K lines)
-- [product-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech/product-design.md) — Product intent and semantics
-- [ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech/ux-design.md) — Interaction contract and confidence UX rules
-- [delivery-summary.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech/refactor/delivery-summary.md) — Quantitative delivery evidence
+- [product-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/product-design.md) — Product intent and semantics
+- [ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/ux-design.md) — Interaction contract and confidence UX rules
+- [delivery-summary.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/refactor/delivery-summary.md) — Quantitative delivery evidence
 - [[index|ADR index]] — All architecture decision records

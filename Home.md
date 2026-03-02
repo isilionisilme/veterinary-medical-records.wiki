@@ -29,9 +29,9 @@ Standards that apply across all initiatives:
 
 ## Projects
 
-- [veterinary-medical-records](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records) — AI-assisted veterinary clinical records processing.
+- [veterinary-medical-records](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records) — AI-assisted veterinary clinical records processing.
 
-See [projects/README.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/README.md) for the full initiative listing.
+See [projects/README.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/README.md) for the full initiative listing.
 
 ## Evaluator first-pass (recommended, 10-15 min)
 
@@ -44,7 +44,7 @@ See [projects/README.md](https://github.com/isilionisilme/veterinary-medical-rec
 
 ## Tooling (optional)
 
-- [metrics/llm_benchmarks/README.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/metrics/llm_benchmarks/README.md) — assistant usage benchmarks.
+- [metrics/llm_benchmarks/README.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/metrics/llm_benchmarks/README.md) — assistant usage benchmarks.
 
 ## Authority & precedence
 
