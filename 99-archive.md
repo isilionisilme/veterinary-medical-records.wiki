@@ -1,10 +1,16 @@
 # 99 Archive
 
-## Documentation in this category
+## Documentation by category
 
-Stores historical or non-canonical material.
+| Category | Purpose |
+|---|---|
+| general | Stores historical or non-canonical material. |
 
 ## Pages
+
+### General
+
+Stores historical or non-canonical material.
 
 - [[12-factor-audit|12-factor-audit]]
 - [[codebase-audit|codebase-audit]]

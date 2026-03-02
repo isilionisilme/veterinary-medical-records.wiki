@@ -1,10 +1,16 @@
 # Completed
 
-## Documentation in this category
+## Documentation by category
 
-Stores completed plan records.
+| Category | Purpose |
+|---|---|
+| general | Stores completed plan records. |
 
 ## Pages
+
+### General
+
+Stores completed plan records.
 
 - [[completed-2026-02-26-install-playwright|completed-2026-02-26-install-playwright]]
 - [[completed-2026-02-26-iter-10-hardening|completed-2026-02-26-iter-10-hardening]]

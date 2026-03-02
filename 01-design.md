@@ -1,10 +1,16 @@
 # 01 Design
 
-## Documentation in this category
+## Documentation by category
 
-Defines what we build and for whom.
+| Category | Purpose |
+|---|---|
+| general | Defines what we build and for whom. |
 
 ## Pages
+
+### General
+
+Defines what we build and for whom.
 
 - [[design-system|design-system]]
 - [[product-design|product-design]]

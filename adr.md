@@ -1,10 +1,16 @@
 # ADR
 
-## Documentation in this category
+## Documentation by category
 
-Stores architecture decision records.
+| Category | Purpose |
+|---|---|
+| general | Stores architecture decision records. |
 
 ## Pages
+
+### General
+
+Stores architecture decision records.
 
 - [[ADR-ARCH-0001-modular-monolith|ADR-ARCH-0001-modular-monolith]]
 - [[ADR-ARCH-0002-sqlite-database|ADR-ARCH-0002-sqlite-database]]
