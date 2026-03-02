@@ -29,7 +29,7 @@ Standards that apply across all initiatives:
 
 ## Projects
 
-- [[00-overview|veterinary-medical-records]] — AI-assisted veterinary clinical records processing.
+- [[veterinary-medical-records|veterinary-medical-records]] — AI-assisted veterinary clinical records processing.
 
 See [projects/README.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/README.md) for the full initiative listing.
 

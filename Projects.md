@@ -4,7 +4,6 @@ Human-facing, project-specific documentation. This section also includes ADR pag
 
 ## Pages
 
-- [[00-overview]]
 - [[12-factor-audit]]
 - [[architecture]]
 - [[backend-implementation]]
@@ -38,6 +37,7 @@ Human-facing, project-specific documentation. This section also includes ADR pag
 - [[product-design]]
 - [[technical-design]]
 - [[ux-design]]
+- [[veterinary-medical-records]]
 - [[ADR-ARCH-0001-modular-monolith]]
 - [[ADR-ARCH-0002-sqlite-database]]
 - [[ADR-ARCH-0003-raw-sql-repository-pattern]]
