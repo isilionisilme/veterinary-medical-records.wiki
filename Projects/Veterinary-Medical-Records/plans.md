@@ -5,7 +5,7 @@
 | Category | Purpose |
 |---|---|
 | general | Documents in this section without a sub-category. |
-| [completed](project-completed) | Stores completed plan records. |
+| [completed](Projects/Veterinary-Medical-Records/completed) | Stores completed plan records. |
 
 ## Pages
 
