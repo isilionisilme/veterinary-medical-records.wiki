@@ -1,61 +1,57 @@
-# Veterinary Medical Records
-
-AI-assisted processing of veterinary clinical records — extracting, structuring, and presenting medical data from PDF documents.
+# 2026-03-02 Veterinary Medical Records
 
 ## Documentation by category
 
 | Category | Purpose |
 |---|---|
-| [product/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/01-product) | ¿Qué construimos, para quién, y cómo se ve? |
-| [tech/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech) | ¿Cómo está construido? |
-| [ops/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/03-ops) | ¿Cómo trabajamos? |
-| [delivery/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/04-delivery) | ¿Qué hicimos y cómo fue? |
-| [metrics/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/04-delivery) | ¿Cuánto costó? |
-| [archive/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/99-archive) | Material histórico |
+| [01-product](01-product) | Defines what we build, for whom, and how it looks. |
+| [02-tech](02-tech) | Defines how the system is built. |
+| [03-ops](03-ops) | Defines how we operate and validate quality. |
+| [04-delivery](04-delivery) | Defines what was delivered and how it evolved. |
+| [99-archive](99-archive) | Stores historical or non-canonical material. |
 
 ## Pages
 
-### Product
-¿Qué construimos, para quién, y cómo se ve?
+### 01-product
 
-- [[product-design|product-design.md]] — problem framing, scope, and governance.
-- [[ux-design|ux-design.md]] — review workflow and UX interaction guarantees.
-- [[design-system|design-system.md]] — design tokens, primitives, and wrappers.
+Defines what we build, for whom, and how it looks.
 
-### Tech
-¿Cómo está construido?
+- [[design-system|design-system]]
+- [[product-design|product-design]]
+- [[ux-design|ux-design]]
 
-- [[architecture|architecture.md]] — system architecture and module boundaries.
-- [[technical-design|technical-design.md]] — contracts, invariants, and technical decisions.
-- [[backend-implementation|backend-implementation.md]] — backend implementation notes.
-- [[frontend-implementation|frontend-implementation.md]] — frontend implementation notes.
-- [[index|ADR index]] — architecture decision records.
+### 02-tech
 
-### Ops
-¿Cómo trabajamos?
+Defines how the system is built.
 
-- [[execution-rules|execution-rules.md]] — plan execution protocol and step integrity rules.
-- [[manual-qa-regression-checklist|manual-qa-regression-checklist.md]] — manual QA regression checklist.
-- [[plan-e2e-test-coverage|plan-e2e-test-coverage.md]] — E2E test coverage plan.
+- [[architecture|architecture]]
+- [[backend-implementation|backend-implementation]]
+- [[frontend-implementation|frontend-implementation]]
+- [[technical-design|technical-design]]
 
-### Delivery
-¿Qué hicimos y cómo fue?
+### 03-ops
 
-- [[implementation-plan|implementation-plan.md]] — scope, story ordering, and acceptance criteria.
-- [[implementation-history|implementation-history.md]] — iterative improvement timeline.
-- [[delivery-summary|delivery-summary.md]] — quantitative delivery evidence.
-- [[future-improvements|future-improvements.md]] — roadmap with prioritized next steps.
-- [Active plans](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/04-delivery/plans) — current implementation plans.
-- [Completed plans](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/04-delivery/plans/completed) — closed iteration plans.
+Defines how we operate and validate quality.
 
-### Metrics
-¿Cuánto costó?
+- [[execution-rules|execution-rules]]
+- [[manual-qa-regression-checklist|manual-qa-regression-checklist]]
+- [[plan-e2e-test-coverage|plan-e2e-test-coverage]]
 
-- [[copilot-usage|copilot-usage.md]] — GitHub Copilot usage and cost analysis.
+### 04-delivery
 
-### Archive
-Material histórico.
+Defines what was delivered and how it evolved.
 
-- [[12-factor-audit|12-factor-audit.md]] — 12-Factor compliance audit.
-- [[cto-review-verdict|cto-review-verdict.md]] — CTO review findings.
-- [[codebase-audit|codebase-audit.md]] — structural quality audit.
+- [[copilot-usage|copilot-usage]]
+- [[delivery-summary|delivery-summary]]
+- [[future-improvements|future-improvements]]
+- [[implementation-history|implementation-history]]
+- [[implementation-plan|implementation-plan]]
+
+### 99-archive
+
+Stores historical or non-canonical material.
+
+- [[12-factor-audit|12-factor-audit]]
+- [[codebase-audit|codebase-audit]]
+- [[cto-review-verdict|cto-review-verdict]]
+

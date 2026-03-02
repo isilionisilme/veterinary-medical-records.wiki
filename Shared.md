@@ -6,9 +6,9 @@ Human-facing, cross-project standards and guidelines.
 
 | Category | Purpose |
 |---|---|
-| [01-product](01-product) | Defines what we build, for whom, and how it looks. |
-| [02-tech](02-tech) | Defines how the system is built. |
-| [03-ops](03-ops) | Defines how we operate and validate quality. |
+| 01-product | Defines what we build, for whom, and how it looks. |
+| 02-tech | Defines how the system is built. |
+| 03-ops | Defines how we operate and validate quality. |
 
 ## Pages
 
