@@ -5,7 +5,7 @@
 | Category | Purpose |
 |---|---|
 | general | Documents in this section without a sub-category. |
-| [adr](Projects/Veterinary-Medical-Records/adr) | Stores architecture decision records. |
+| [[Projects/Veterinary-Medical-Records/adr|adr]] | Stores architecture decision records. |
 
 ## Pages
 

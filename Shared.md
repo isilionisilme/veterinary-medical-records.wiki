@@ -6,11 +6,11 @@ Human-facing, cross-project standards and guidelines.
 
 | Category | Purpose |
 |---|---|
-| [01-product](Shared/01-product) | Defines what we build, for whom, and how it looks. |
-| [02-tech](Shared/02-tech) | Defines how the system is built. |
-| [03-ops](Shared/03-ops) | Defines how we operate and validate quality. |
-| [04-delivery](Shared/04-delivery) | Defines what was delivered and how it evolved. |
-| [99-archive](Shared/99-archive) | Stores historical or non-canonical material. |
+| [[Shared/01-product|01-product]] | Defines what we build, for whom, and how it looks. |
+| [[Shared/02-tech|02-tech]] | Defines how the system is built. |
+| [[Shared/03-ops|03-ops]] | Defines how we operate and validate quality. |
+| [[Shared/04-delivery|04-delivery]] | Defines what was delivered and how it evolved. |
+| [[Shared/99-archive|99-archive]] | Stores historical or non-canonical material. |
 
 ## Pages
 

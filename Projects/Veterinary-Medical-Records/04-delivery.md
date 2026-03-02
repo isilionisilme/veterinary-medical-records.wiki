@@ -5,7 +5,7 @@
 | Category | Purpose |
 |---|---|
 | general | Documents in this section without a sub-category. |
-| [plans](Projects/Veterinary-Medical-Records/plans) | Stores active implementation plans. |
+| [[Projects/Veterinary-Medical-Records/plans|plans]] | Stores active implementation plans. |
 
 ## Pages
 
