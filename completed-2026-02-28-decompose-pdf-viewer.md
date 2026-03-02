@@ -1,6 +1,6 @@
 # Plan: Iteration 14 — Decompose PdfViewer.tsx & extract debug/rendering modules
 
-> **Operational rules:** See [execution-rules.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/execution-rules.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
+> **Operational rules:** See [execution-rules.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/04-delivery/plans/execution-rules.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Iteración:** 14
 **Rama:** `refactor/decompose-pdf-viewer`

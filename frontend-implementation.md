@@ -1,10 +1,50 @@
+---
+title: "Frontend Implementation Notes"
+type: reference
+status: active
+audience: contributor
+last-updated: 2026-03-02
+---
+
 # Frontend Implementation Notes
+
+
+**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/README.md) / veterinary-medical-records / 02-tech
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Purpose](#purpose)
+- [Frontend Stack](#frontend-stack)
+- [Project Structure](#project-structure)
+- [Frontend Architecture](#frontend-architecture)
+- [PDF Review and Evidence Rendering](#pdf-review-and-evidence-rendering)
+- [Review Rendering Backbone (Global Schema)](#review-rendering-backbone-global-schema)
+- [Continuous Scroll Preview](#continuous-scroll-preview)
+  - [PDF.js wiring (Vite)](#pdfjs-wiring-vite)
+  - [Paging and navigation rules](#paging-and-navigation-rules)
+- [File-Type Support](#file-type-support)
+- [Additional File Types](#additional-file-types)
+- [Highlight Strategy (Progressive Enhancement)](#highlight-strategy-progressive-enhancement)
+- [Confidence Rendering](#confidence-rendering)
+  - [Confidence rendering rules (UX contract)](#confidence-rendering-rules-ux-contract)
+  - [Confidence tooltip breakdown rendering (MVP)](#confidence-tooltip-breakdown-rendering-mvp)
+  - [Reviewed toggle UI behavior](#reviewed-toggle-ui-behavior)
+- [API Integration](#api-integration)
+  - [Contract authority (backend)](#contract-authority-backend)
+  - [Error handling (authoritative rule)](#error-handling-authoritative-rule)
+- [Sequencing (Authority)](#sequencing-authority)
+- [Testing Strategy](#testing-strategy)
+- [Implementation note](#implementation-note)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## Purpose
 
 This document describes **how the frontend should be implemented** to satisfy the UX and backend contracts
 defined elsewhere in the repository documentation.
-Reading order, document authority, and cross-document precedence are defined in [`docs/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/README.md).
+Reading order, document authority, and cross-document precedence are defined in [`docs/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/README.md).
 If anything here appears to conflict with other documentation, **STOP and ask**.
  
 It must remain **implementation-only**:
@@ -38,7 +78,7 @@ The frontend is implemented using:
   and justify any new dependency.
 
 - **Lean design system contract**
-  Follow [`docs/projects/veterinary-medical-records/01-product/design-system.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/design-system.md) for tokens, primitives, wrappers, and guard rules.
+  Follow [`docs/projects/veterinary-medical-records/01-product/design-system.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/02-tech/design-system.md) for tokens, primitives, wrappers, and guard rules.
 
 - **TanStack Query**  
   Used for server state management (loading, error, invalidation) without introducing global client state complexity.
@@ -60,7 +100,7 @@ The repository uses a single repo with explicit separation:
 
 - `/frontend` contains all React code.
 - `/backend` remains the FastAPI application.
-- `/docs` contains repository documentation (see [`docs/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/README.md) for structure and reading order).
+- `/docs` contains repository documentation (see [`docs/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/README.md) for structure and reading order).
 
 The frontend is built and served independently but lives in the same repository.
 
@@ -93,7 +133,7 @@ State rules:
 Document review is implemented using **evidence-based navigation**, not precise spatial annotation.
 
 The frontend must consume the "evidence" fields exactly as defined by backend contracts
-in the authoritative documentation (see [`docs/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/README.md)) (do not invent fields or semantics here).
+in the authoritative documentation (see [`docs/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/README.md)) (do not invent fields or semantics here).
 
 Frontend behavior:
 - when a field is selected, the PDF viewer navigates to the referenced page,
@@ -110,7 +150,7 @@ This ensures:
 ## Review Rendering Backbone (Global Schema)
 
 Rendering authority for the full key universe, ordering, section grouping, repeatability, and fallback rules is
-[`docs/projects/veterinary-medical-records/01-product/product-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/product-design.md) (Global Schema).
+[`docs/projects/veterinary-medical-records/01-product/product-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/02-tech/product-design.md) (Global Schema).
 
 Frontend implementation guidance:
 - Use Global Schema as the review rendering backbone.
@@ -166,7 +206,7 @@ Frontend implications:
 
 ## Additional File Types
 
-Format expansion is handled by dedicated user stories in [`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/implementation-plan.md) (US-19 and US-20).
+Format expansion is handled by dedicated user stories in [`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/02-tech/implementation-plan.md) (US-19 and US-20).
 
 ---
 
@@ -189,7 +229,7 @@ If matching fails:
 ## Confidence Rendering
 
 Confidence values are rendered as **visual attention signals**, not as control mechanisms.
-Confidence semantics are owned by [`docs/projects/veterinary-medical-records/01-product/product-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/product-design.md), and interaction behavior is owned by [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/ux-design.md).
+Confidence semantics are owned by [`docs/projects/veterinary-medical-records/01-product/product-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/02-tech/product-design.md), and interaction behavior is owned by [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/02-tech/ux-design.md).
 
 Frontend representation:
 - qualitative signal first (e.g. color or emphasis),
@@ -262,7 +302,7 @@ No custom caching or duplication of server state logic is introduced.
 
 ## Sequencing (Authority)
 
-Implementation sequencing and scope are owned by [`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/implementation-plan.md).
+Implementation sequencing and scope are owned by [`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/02-tech/implementation-plan.md).
 This document must not introduce or reorder stories; it only provides implementation notes within each story.
 
 ---
@@ -286,4 +326,3 @@ Keep the review experience explainable and non-blocking; introduce additional to
 For deterministic CI and local builds, keep test/setup files out of the production TypeScript compilation scope and validate them through Vitest in the test job.
 
 Repository operations recommendation: protect `main` and require both `quality` and `frontend_test_build` checks before merge.
-

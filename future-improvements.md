@@ -1,4 +1,32 @@
+---
+title: "Known Limitations & Future Directions"
+type: explanation
+status: active
+audience: staff-engineer
+last-updated: 2026-03-02
+---
+
 # Known Limitations & Future Directions
+
+
+**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/README.md) / veterinary-medical-records / 04-delivery
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Completed improvements (summary)](#completed-improvements-summary)
+- [Known limitations — conscious trade-offs](#known-limitations--conscious-trade-offs)
+  - [14 — Optional Compose worker profile](#14--optional-compose-worker-profile)
+  - [16 — Persistent event tracing and metrics](#16--persistent-event-tracing-and-metrics)
+  - [17 — PostgreSQL adapter](#17--postgresql-adapter)
+  - [18 — Schema migration tooling](#18--schema-migration-tooling)
+  - [21 — WCAG 2.1 AA full audit](#21--wcag-21-aa-full-audit)
+  - [23 — Structured logging + Prometheus endpoint](#23--structured-logging--prometheus-endpoint)
+  - [24 (remaining) — Python version matrix + deploy previews](#24-remaining--python-version-matrix--deploy-previews)
+- [If this were production](#if-this-were-production)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 > After 12 iterations, this project has reached its target quality bar. The items
 > below represent conscious scope decisions — not gaps. Each was evaluated and
@@ -8,7 +36,7 @@
 
 ## Completed improvements (summary)
 
-Across 12 iterations, **15 planned improvements** were fully resolved. For the complete timeline with metrics, see [implementation-history.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/implementation/implementation-history.md).
+Across 12 iterations, **15 planned improvements** were fully resolved. For the complete timeline with metrics, see [implementation-history.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/04-delivery/implementation/implementation-history.md).
 
 <details>
 <summary>Completed items (click to expand)</summary>
@@ -48,7 +76,7 @@ These items were evaluated and intentionally deferred. They do not represent ove
 
 ### 14 — Optional Compose worker profile
 
-**We chose not to** add a dedicated worker service for background processing. The in-process async model ([ADR-ARCH-0004](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/adr/ADR-ARCH-0004-in-process-async-processing.md)) is sufficient for single-evaluator load, and a worker profile adds operational complexity without demonstrated need at this scale.
+**We chose not to** add a dedicated worker service for background processing. The in-process async model ([ADR-ARCH-0004](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/04-delivery/adr/ADR-ARCH-0004-in-process-async-processing.md)) is sufficient for single-evaluator load, and a worker profile adds operational complexity without demonstrated need at this scale.
 
 ### 16 — Persistent event tracing and metrics
 
@@ -56,7 +84,7 @@ These items were evaluated and intentionally deferred. They do not represent ove
 
 ### 17 — PostgreSQL adapter
 
-**We chose not to** implement a second database adapter. SQLite with WAL mode handles the target workload. The repository protocol ([ADR-ARCH-0003](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/adr/ADR-ARCH-0003-raw-sql-repository-pattern.md)) is designed for adapter swapping — adding PostgreSQL would follow the existing interface without architectural changes.
+**We chose not to** implement a second database adapter. SQLite with WAL mode handles the target workload. The repository protocol ([ADR-ARCH-0003](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/04-delivery/adr/ADR-ARCH-0003-raw-sql-repository-pattern.md)) is designed for adapter swapping — adding PostgreSQL would follow the existing interface without architectural changes.
 
 ### 18 — Schema migration tooling
 

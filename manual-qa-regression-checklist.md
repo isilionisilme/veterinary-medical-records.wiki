@@ -1,6 +1,30 @@
+---
+title: "Manual QA Regression Checklist"
+type: how-to
+status: active
+audience: all
+last-updated: 2026-03-02
+---
+
 # Manual QA Regression Checklist
 
-Purpose: user-centered manual regression checklist grouped by shared environment to minimize context switching between test cases.
+
+**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/README.md) / veterinary-medical-records / 03-ops
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Goal](#goal)
+- [Environment Blocks](#environment-blocks)
+- [QA Template (recommended execution order)](#qa-template-recommended-execution-order)
+- [Run Header Template](#run-header-template)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## Goal
+
+Use a user-centered manual regression checklist grouped by shared environment to minimize context switching between test cases.
 
 ## Environment Blocks
 
@@ -54,4 +78,3 @@ Purpose: user-centered manual regression checklist grouped by shared environment
 | Environment | Local / Docker / Staging |
 | Tester |  |
 | Dataset |  |
-

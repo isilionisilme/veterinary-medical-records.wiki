@@ -1,4 +1,29 @@
+---
+title: "Architecture Overview"
+type: reference
+status: active
+audience: all
+last-updated: 2026-03-02
+---
+
 # Architecture Overview
+
+
+**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/README.md) / veterinary-medical-records / 02-tech
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Tech stack](#tech-stack)
+- [System diagram](#system-diagram)
+- [Key architectural decisions](#key-architectural-decisions)
+- [Data flow](#data-flow)
+- [Project structure](#project-structure)
+- [Quality metrics (post-Iteration 12)](#quality-metrics-post-iteration-12)
+- [Related documentation](#related-documentation)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 > One-page summary for evaluators. For full detail, see [[technical-design|technical-design.md]].
 
@@ -99,7 +124,7 @@ frontend/src/
 ## Related documentation
 
 - [[technical-design|technical-design.md]] — Full architecture, contracts, state machines (~2K lines)
-- [product-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/product-design.md) — Product intent and semantics
-- [ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/ux-design.md) — Interaction contract and confidence UX rules
-- [delivery-summary.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/refactor/delivery-summary.md) — Quantitative delivery evidence
+- [product-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/02-tech/product-design.md) — Product intent and semantics
+- [ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/02-tech/ux-design.md) — Interaction contract and confidence UX rules
+- [delivery-summary.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/02-tech/refactor/delivery-summary.md) — Quantitative delivery evidence
 - [[index|ADR index]] — All architecture decision records
