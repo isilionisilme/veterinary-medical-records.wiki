@@ -4,7 +4,7 @@
 
 This document describes **how the frontend should be implemented** to satisfy the UX and backend contracts
 defined elsewhere in the repository documentation.
-Reading order, document authority, and cross-document precedence are defined in [[Project-Overview|`docs/README.md`]].
+Reading order, document authority, and cross-document precedence are defined in [`docs/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/README.md).
 If anything here appears to conflict with other documentation, **STOP and ask**.
  
 It must remain **implementation-only**:
@@ -38,7 +38,7 @@ The frontend is implemented using:
   and justify any new dependency.
 
 - **Lean design system contract**
-  Follow [`docs/projects/veterinary-medical-records/design/DESIGN_SYSTEM.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/tech/DESIGN_SYSTEM.md) for tokens, primitives, wrappers, and guard rules.
+  Follow [`docs/projects/veterinary-medical-records/01-design/design-system.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech/design-system.md) for tokens, primitives, wrappers, and guard rules.
 
 - **TanStack Query**  
   Used for server state management (loading, error, invalidation) without introducing global client state complexity.
@@ -60,7 +60,7 @@ The repository uses a single repo with explicit separation:
 
 - `/frontend` contains all React code.
 - `/backend` remains the FastAPI application.
-- `/docs` contains repository documentation (see [[Project-Overview|`docs/README.md`]] for structure and reading order).
+- `/docs` contains repository documentation (see [`docs/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/README.md) for structure and reading order).
 
 The frontend is built and served independently but lives in the same repository.
 
@@ -93,7 +93,7 @@ State rules:
 Document review is implemented using **evidence-based navigation**, not precise spatial annotation.
 
 The frontend must consume the "evidence" fields exactly as defined by backend contracts
-in the authoritative documentation (see [[Project-Overview|`docs/README.md`]]) (do not invent fields or semantics here).
+in the authoritative documentation (see [`docs/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/README.md)) (do not invent fields or semantics here).
 
 Frontend behavior:
 - when a field is selected, the PDF viewer navigates to the referenced page,
@@ -110,7 +110,7 @@ This ensures:
 ## Review Rendering Backbone (Global Schema)
 
 Rendering authority for the full key universe, ordering, section grouping, repeatability, and fallback rules is
-[`docs/projects/veterinary-medical-records/design/PRODUCT_DESIGN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/tech/PRODUCT_DESIGN.md) (Global Schema).
+[`docs/projects/veterinary-medical-records/01-design/product-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech/product-design.md) (Global Schema).
 
 Frontend implementation guidance:
 - Use Global Schema as the review rendering backbone.
@@ -143,7 +143,7 @@ PDF.js must be configured with an explicit worker (required for production build
 In Vite, use a worker URL import and assign it to `GlobalWorkerOptions.workerSrc`.
 
 ### Paging and navigation rules
-- Evidence `page` values are **1-based** (as defined in [[TECHNICAL-DESIGN|`docs/projects/veterinary-medical-records/tech/TECHNICAL_DESIGN.md`]]). Keep viewer navigation 1-based.
+- Evidence `page` values are **1-based** (as defined in [[technical-design|`docs/projects/veterinary-medical-records/02-tech/technical-design.md`]]). Keep viewer navigation 1-based.
 - "Next" / "Previous" scroll within the viewer's scroll container only (no global page scroll hijacking).
 - Track active page based on scroll position (IntersectionObserver), keeping the page index in sync with what is visible.
 - Show placeholders while a page is loading/rendering; empty/blank content must be treated as a normal transient state.
@@ -166,7 +166,7 @@ Frontend implications:
 
 ## Additional File Types
 
-Format expansion is handled by dedicated user stories in [`docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_PLAN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/tech/IMPLEMENTATION_PLAN.md) (US-19 and US-20).
+Format expansion is handled by dedicated user stories in [`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech/implementation-plan.md) (US-19 and US-20).
 
 ---
 
@@ -189,7 +189,7 @@ If matching fails:
 ## Confidence Rendering
 
 Confidence values are rendered as **visual attention signals**, not as control mechanisms.
-Confidence semantics are owned by [`docs/projects/veterinary-medical-records/design/PRODUCT_DESIGN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/tech/PRODUCT_DESIGN.md), and interaction behavior is owned by [`docs/projects/veterinary-medical-records/design/UX_DESIGN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/tech/UX_DESIGN.md).
+Confidence semantics are owned by [`docs/projects/veterinary-medical-records/01-design/product-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech/product-design.md), and interaction behavior is owned by [`docs/projects/veterinary-medical-records/01-design/ux-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech/ux-design.md).
 
 Frontend representation:
 - qualitative signal first (e.g. color or emphasis),
@@ -235,8 +235,8 @@ No frontend logic may interpret confidence as correctness or validation.
 Server state is managed exclusively via **TanStack Query**.
 
 ### Contract authority (backend)
-- Endpoint paths, payload shapes, and error semantics are owned by [[TECHNICAL-DESIGN|`docs/projects/veterinary-medical-records/tech/TECHNICAL_DESIGN.md`]] (Appendix B3/B3.2).
-- This document references contracts for implementation convenience only; if any conflict exists, [[TECHNICAL-DESIGN|`TECHNICAL_DESIGN.md`]] wins.
+- Endpoint paths, payload shapes, and error semantics are owned by [[technical-design|`docs/projects/veterinary-medical-records/02-tech/technical-design.md`]] (Appendix B3/B3.2).
+- This document references contracts for implementation convenience only; if any conflict exists, [[technical-design|`technical-design.md`]] wins.
 
 ### Error handling (authoritative rule)
 The frontend MUST branch on `error_code` (and optional `details.reason`) only.
@@ -262,7 +262,7 @@ No custom caching or duplication of server state logic is introduced.
 
 ## Sequencing (Authority)
 
-Implementation sequencing and scope are owned by [`docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_PLAN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/tech/IMPLEMENTATION_PLAN.md).
+Implementation sequencing and scope are owned by [`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech/implementation-plan.md).
 This document must not introduce or reorder stories; it only provides implementation notes within each story.
 
 ---

@@ -22,39 +22,39 @@ docs/
 
 Standards that apply across all initiatives:
 
-- [[ENGINEERING-PLAYBOOK|ENGINEERING_PLAYBOOK.md]] — engineering standards and working agreements.
-- [[UX-GUIDELINES|UX_GUIDELINES.md]] — global UX principles.
-- [[BRAND-GUIDELINES|BRAND_GUIDELINES.md]] — global brand rules.
-- [[LLM-BENCHMARKS|LLM_BENCHMARKS.md]] — LLM benchmarks system explanation.
+- [[engineering-playbook|engineering-playbook.md]] — engineering standards and working agreements.
+- [[ux-guidelines|ux-guidelines.md]] — global UX principles.
+- [[brand-guidelines|brand-guidelines.md]] — global brand rules.
+- [[llm-benchmarks|llm-benchmarks.md]] — LLM benchmarks system explanation.
 
 ## Projects
 
-- [[Project-Overview|veterinary-medical-records]] — AI-assisted veterinary clinical records processing.
+- [[00-overview|veterinary-medical-records]] — AI-assisted veterinary clinical records processing.
 
-See [projects/README.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/README.md) for the full initiative listing.
+See [projects/README.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/README.md) for the full initiative listing.
 
 ## Evaluator first-pass (recommended, 10-15 min)
 
 1. [[README|README.md]] — Docker-first quickstart, smoke path, and repository overview.
-2. [[PRODUCT-DESIGN|PRODUCT_DESIGN.md]] — problem framing and intended outcomes.
-3. [[TECHNICAL-DESIGN|TECHNICAL_DESIGN.md]] — architecture, contracts, and invariants.
-4. [[ADR-Index|ADR index]] — architecture decision records and trade-off rationale.
-5. [[UX-DESIGN|UX_DESIGN.md]] — review workflow and UX interaction guarantees.
-6. [[BACKEND-IMPLEMENTATION|BACKEND_IMPLEMENTATION.md]] and [[FRONTEND-IMPLEMENTATION|FRONTEND_IMPLEMENTATION.md]] — implementation details.
+2. [[product-design|product-design.md]] — problem framing and intended outcomes.
+3. [[technical-design|technical-design.md]] — architecture, contracts, and invariants.
+4. [[index|ADR index]] — architecture decision records and trade-off rationale.
+5. [[ux-design|ux-design.md]] — review workflow and UX interaction guarantees.
+6. [[backend-implementation|backend-implementation.md]] and [[frontend-implementation|frontend-implementation.md]] — implementation details.
 
 ## Tooling (optional)
 
-- [metrics/llm_benchmarks/README.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/metrics/llm_benchmarks/README.md) — assistant usage benchmarks.
+- [metrics/llm_benchmarks/README.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/metrics/llm_benchmarks/README.md) — assistant usage benchmarks.
 
 ## Authority & precedence
 
 If documents conflict, resolve in this order:
 
-1. [[TECHNICAL-DESIGN|TECHNICAL_DESIGN.md]] — contracts and invariants
-2. [[UX-DESIGN|UX_DESIGN.md]] — interaction contract
-3. [[PRODUCT-DESIGN|PRODUCT_DESIGN.md]] — system meaning and governance boundary
-4. [[IMPLEMENTATION-PLAN|IMPLEMENTATION_PLAN.md]] — sequencing and acceptance criteria
-5. [[BACKEND-IMPLEMENTATION|BACKEND_IMPLEMENTATION.md]] and [[FRONTEND-IMPLEMENTATION|FRONTEND_IMPLEMENTATION.md]] — implementation notes
+1. [[technical-design|technical-design.md]] — contracts and invariants
+2. [[ux-design|ux-design.md]] — interaction contract
+3. [[product-design|product-design.md]] — system meaning and governance boundary
+4. [[implementation-plan|implementation-plan.md]] — sequencing and acceptance criteria
+5. [[backend-implementation|backend-implementation.md]] and [[frontend-implementation|frontend-implementation.md]] — implementation notes
 
 Shared docs (`docs/shared/*`) apply globally within their scope.
 

@@ -6,7 +6,7 @@ This document summarizes the **real GitHub Copilot usage** for this project duri
 the February 2026 development period, consolidated from 11 personal accounts.
 
 For a general explanation of the benchmarks system, see
-[docs/shared/LLM_BENCHMARKS.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/shared/LLM_BENCHMARKS.md).
+[docs/shared/llm-benchmarks.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/shared/llm-benchmarks.md).
 
 ---
 

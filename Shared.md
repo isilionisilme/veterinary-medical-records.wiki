@@ -4,7 +4,7 @@ Human-facing, cross-project standards and guidelines.
 
 ## Pages
 
-- [[BRAND-GUIDELINES]]
-- [[ENGINEERING-PLAYBOOK]]
-- [[LLM-BENCHMARKS]]
-- [[UX-GUIDELINES]]
+- [[brand-guidelines]]
+- [[engineering-playbook]]
+- [[llm-benchmarks]]
+- [[ux-guidelines]]

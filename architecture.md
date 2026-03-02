@@ -1,6 +1,6 @@
 # Architecture Overview
 
-> One-page summary for evaluators. For full detail, see [[TECHNICAL-DESIGN|TECHNICAL_DESIGN.md]].
+> One-page summary for evaluators. For full detail, see [[technical-design|technical-design.md]].
 
 ## Tech stack
 
@@ -98,8 +98,8 @@ frontend/src/
 
 ## Related documentation
 
-- [[TECHNICAL-DESIGN|TECHNICAL_DESIGN.md]] — Full architecture, contracts, state machines (~2K lines)
-- [PRODUCT_DESIGN.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/tech/PRODUCT_DESIGN.md) — Product intent and semantics
-- [UX_DESIGN.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/tech/UX_DESIGN.md) — Interaction contract and confidence UX rules
-- [DELIVERY_SUMMARY.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/tech/refactor/DELIVERY_SUMMARY.md) — Quantitative delivery evidence
-- [[ADR-Index|ADR index]] — All architecture decision records
+- [[technical-design|technical-design.md]] — Full architecture, contracts, state machines (~2K lines)
+- [product-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech/product-design.md) — Product intent and semantics
+- [ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech/ux-design.md) — Interaction contract and confidence UX rules
+- [delivery-summary.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech/refactor/delivery-summary.md) — Quantitative delivery evidence
+- [[index|ADR index]] — All architecture decision records

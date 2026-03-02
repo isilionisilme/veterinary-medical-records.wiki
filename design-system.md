@@ -25,7 +25,7 @@ All new user-visible UI must use tokens instead of scattered hard-coded values.
 ### Color tokens
 
 > Brand-level color decisions (accent, page bg, text hierarchy, semantic status) are defined in
-> [BRAND_GUIDELINES.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/shared/BRAND_GUIDELINES.md). This table reflects **actual implementation values**
+> [brand-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/shared/brand-guidelines.md). This table reflects **actual implementation values**
 > from `frontend/src/index.css`. When brand and implementation diverge, this table tracks the code.
 
 | Token | Value | Usage |
@@ -81,7 +81,7 @@ Rule:
 | `--status-error-bg` | `#f9eceb` | error background fill |
 
 Brand constraint:
-- Barkibu Orange (see [BRAND_GUIDELINES](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/shared/BRAND_GUIDELINES.md)) is used as accent/CTA only.
+- Barkibu Orange (see [BRAND_GUIDELINES](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/shared/brand-guidelines.md)) is used as accent/CTA only.
 - Semantic status colors stay muted and never use orange.
 
 ### Spacing scale
