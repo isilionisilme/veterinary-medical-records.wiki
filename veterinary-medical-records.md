@@ -4,11 +4,11 @@
 
 | Category | Purpose |
 |---|---|
-| [01-product](01-product) | Defines what we build, for whom, and how it looks. |
-| [02-tech](02-tech) | Defines how the system is built. |
-| [03-ops](03-ops) | Defines how we operate and validate quality. |
-| [04-delivery](04-delivery) | Defines what was delivered and how it evolved. |
-| [99-archive](99-archive) | Stores historical or non-canonical material. |
+| [01-product](project-01-product) | Defines what we build, for whom, and how it looks. |
+| [02-tech](project-02-tech) | Defines how the system is built. |
+| [03-ops](project-03-ops) | Defines how we operate and validate quality. |
+| [04-delivery](project-04-delivery) | Defines what was delivered and how it evolved. |
+| [99-archive](project-99-archive) | Stores historical or non-canonical material. |
 
 ## Pages
 

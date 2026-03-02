@@ -5,7 +5,7 @@
 | Category | Purpose |
 |---|---|
 | general | Documents in this section without a sub-category. |
-| [plans](plans) | Stores active implementation plans. |
+| [plans](project-plans) | Stores active implementation plans. |
 
 ## Pages
 

@@ -5,7 +5,7 @@
 | Category | Purpose |
 |---|---|
 | general | Documents in this section without a sub-category. |
-| [completed](completed) | Stores completed plan records. |
+| [completed](project-completed) | Stores completed plan records. |
 
 ## Pages
 
