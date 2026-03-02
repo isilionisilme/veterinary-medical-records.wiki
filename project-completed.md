@@ -19,6 +19,7 @@ Stores completed plan records.
 - [[completed-2026-02-27-iter-12-final|completed-2026-02-27-iter-12-final]]
 - [[completed-2026-02-28-decompose-app-workspace|completed-2026-02-28-decompose-app-workspace]]
 - [[completed-2026-02-28-decompose-pdf-viewer|completed-2026-02-28-decompose-pdf-viewer]]
+- [[completed-2026-03-02-golden-loop-pet-name|completed-2026-03-02-golden-loop-pet-name]]
 - [[completed-iter-1-2|completed-iter-1-2]]
 - [[completed-iter-3|completed-iter-3]]
 - [[completed-iter-4|completed-iter-4]]
