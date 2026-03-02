@@ -1,6 +1,10 @@
-# Archive
+# 99 Archive
 
-## Documents
+## Documentation in this category
+
+Stores historical or non-canonical material.
+
+## Pages
 
 - [[12-factor-audit|12-factor-audit]]
 - [[codebase-audit|codebase-audit]]

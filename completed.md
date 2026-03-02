@@ -1,6 +1,10 @@
 # Completed
 
-## Documents
+## Documentation in this category
+
+Stores completed plan records.
+
+## Pages
 
 - [[completed-2026-02-26-install-playwright|completed-2026-02-26-install-playwright]]
 - [[completed-2026-02-26-iter-10-hardening|completed-2026-02-26-iter-10-hardening]]

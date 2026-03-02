@@ -1,6 +1,10 @@
-# Ops
+# 03 Ops
 
-## Documents
+## Documentation in this category
+
+Defines how we operate and validate quality.
+
+## Pages
 
 - [[execution-rules|execution-rules]]
 - [[manual-qa-regression-checklist|manual-qa-regression-checklist]]
