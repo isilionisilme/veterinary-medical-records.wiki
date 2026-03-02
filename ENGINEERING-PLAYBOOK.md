@@ -247,7 +247,7 @@ A change is not complete if implementation and documentation diverge.
 
 ### How to add a new User Story
 
-When asked to add a new User Story, update [[Project-delivery-IMPLEMENTATION-PLAN|`docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_PLAN.md`]] in two places:
+When asked to add a new User Story, update [[IMPLEMENTATION-PLAN|`docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_PLAN.md`]] in two places:
 
 1) Add the story in the relevant **User Stories (in order)** list for its release.
 2) Add or update the full **User Story Details** section for that story.
@@ -280,7 +280,7 @@ Completion checklist before finishing:
 - No unrelated documentation edits are bundled.
 
 Workflow reference:
-- For this operation, use this section together with the canonical implementation plan in [[Project-delivery-IMPLEMENTATION-PLAN|`docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_PLAN.md`]].
+- For this operation, use this section together with the canonical implementation plan in [[IMPLEMENTATION-PLAN|`docs/projects/veterinary-medical-records/delivery/IMPLEMENTATION_PLAN.md`]].
 
 ---
 
@@ -466,7 +466,7 @@ When an AI coding assistant or automation tool is used to create or update a Pul
    - **Non-code, non-doc PR**: the diff contains files that are neither docs nor code (examples: `*.json`, `*.yaml`, `*.yml`, `*.toml`, `*.ini`, `*.env`).
 
 5) For PRs that change `frontend/**` or user-visible behavior/copy:
-  - Review canonical UX/brand sources before implementation/review: [[Shared-UX-GUIDELINES|`docs/shared/UX_GUIDELINES.md`]], [[Project-design-UX-DESIGN|`docs/projects/veterinary-medical-records/design/UX_DESIGN.md`]], and [[Shared-BRAND-GUIDELINES|`docs/shared/BRAND_GUIDELINES.md`]].
+  - Review canonical UX/brand sources before implementation/review: [[UX-GUIDELINES|`docs/shared/UX_GUIDELINES.md`]], [[UX-DESIGN|`docs/projects/veterinary-medical-records/design/UX_DESIGN.md`]], and [[BRAND-GUIDELINES|`docs/shared/BRAND_GUIDELINES.md`]].
    - Add a `UX/Brand compliance` section to the PR description with concrete evidence.
 
 6) Ask the user whether they want a code review:

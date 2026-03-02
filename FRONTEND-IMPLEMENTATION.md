@@ -4,7 +4,7 @@
 
 This document describes **how the frontend should be implemented** to satisfy the UX and backend contracts
 defined elsewhere in the repository documentation.
-Reading order, document authority, and cross-document precedence are defined in [[Project-README|`docs/README.md`]].
+Reading order, document authority, and cross-document precedence are defined in [[Project-Overview|`docs/README.md`]].
 If anything here appears to conflict with other documentation, **STOP and ask**.
  
 It must remain **implementation-only**:
@@ -60,7 +60,7 @@ The repository uses a single repo with explicit separation:
 
 - `/frontend` contains all React code.
 - `/backend` remains the FastAPI application.
-- `/docs` contains repository documentation (see [[Project-README|`docs/README.md`]] for structure and reading order).
+- `/docs` contains repository documentation (see [[Project-Overview|`docs/README.md`]] for structure and reading order).
 
 The frontend is built and served independently but lives in the same repository.
 
@@ -93,7 +93,7 @@ State rules:
 Document review is implemented using **evidence-based navigation**, not precise spatial annotation.
 
 The frontend must consume the "evidence" fields exactly as defined by backend contracts
-in the authoritative documentation (see [[Project-README|`docs/README.md`]]) (do not invent fields or semantics here).
+in the authoritative documentation (see [[Project-Overview|`docs/README.md`]]) (do not invent fields or semantics here).
 
 Frontend behavior:
 - when a field is selected, the PDF viewer navigates to the referenced page,
@@ -143,7 +143,7 @@ PDF.js must be configured with an explicit worker (required for production build
 In Vite, use a worker URL import and assign it to `GlobalWorkerOptions.workerSrc`.
 
 ### Paging and navigation rules
-- Evidence `page` values are **1-based** (as defined in [[Project-tech-TECHNICAL-DESIGN|`docs/projects/veterinary-medical-records/tech/TECHNICAL_DESIGN.md`]]). Keep viewer navigation 1-based.
+- Evidence `page` values are **1-based** (as defined in [[TECHNICAL-DESIGN|`docs/projects/veterinary-medical-records/tech/TECHNICAL_DESIGN.md`]]). Keep viewer navigation 1-based.
 - "Next" / "Previous" scroll within the viewer's scroll container only (no global page scroll hijacking).
 - Track active page based on scroll position (IntersectionObserver), keeping the page index in sync with what is visible.
 - Show placeholders while a page is loading/rendering; empty/blank content must be treated as a normal transient state.
@@ -235,8 +235,8 @@ No frontend logic may interpret confidence as correctness or validation.
 Server state is managed exclusively via **TanStack Query**.
 
 ### Contract authority (backend)
-- Endpoint paths, payload shapes, and error semantics are owned by [[Project-tech-TECHNICAL-DESIGN|`docs/projects/veterinary-medical-records/tech/TECHNICAL_DESIGN.md`]] (Appendix B3/B3.2).
-- This document references contracts for implementation convenience only; if any conflict exists, [[Project-tech-TECHNICAL-DESIGN|`TECHNICAL_DESIGN.md`]] wins.
+- Endpoint paths, payload shapes, and error semantics are owned by [[TECHNICAL-DESIGN|`docs/projects/veterinary-medical-records/tech/TECHNICAL_DESIGN.md`]] (Appendix B3/B3.2).
+- This document references contracts for implementation convenience only; if any conflict exists, [[TECHNICAL-DESIGN|`TECHNICAL_DESIGN.md`]] wins.
 
 ### Error handling (authoritative rule)
 The frontend MUST branch on `error_code` (and optional `details.reason`) only.

@@ -71,6 +71,6 @@ Adopt **Option A: Raw SQL in infrastructure repositories implementing port inter
 - `backend/app/infra/database.py`
 
 ## Related Decisions
-- [[Project-ADR-ADR-ARCH-0001-modular-monolith|ADR-ARCH-0001: Modular Monolith over Microservices]]
-- [[Project-ADR-ADR-ARCH-0002-sqlite-database|ADR-ARCH-0002: SQLite as Primary Database]]
-- [[Project-ADR-ADR-ARCH-0004-in-process-async-processing|ADR-ARCH-0004: In-Process Async Processing]]
+- [[ADR-ARCH-0001-modular-monolith|ADR-ARCH-0001: Modular Monolith over Microservices]]
+- [[ADR-ARCH-0002-sqlite-database|ADR-ARCH-0002: SQLite as Primary Database]]
+- [[ADR-ARCH-0004-in-process-async-processing|ADR-ARCH-0004: In-Process Async Processing]]

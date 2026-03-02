@@ -1,6 +1,6 @@
 # Architecture Overview
 
-> One-page summary for evaluators. For full detail, see [[Project-tech-TECHNICAL-DESIGN|TECHNICAL_DESIGN.md]].
+> One-page summary for evaluators. For full detail, see [[TECHNICAL-DESIGN|TECHNICAL_DESIGN.md]].
 
 ## Tech stack
 
@@ -8,7 +8,7 @@
 |-------|-----------|-----|
 | Frontend | React 18 + TypeScript 5 + Tailwind CSS 3 | Type-safe SPA with utility-first styling |
 | Backend | Python 3.11 + FastAPI 0.115 | Async-first framework, auto-generated OpenAPI |
-| Database | SQLite (WAL mode) | Zero-config, ACID, portable — see [[Project-ADR-ADR-ARCH-0002-sqlite-database|ADR-ARCH-0002]] |
+| Database | SQLite (WAL mode) | Zero-config, ACID, portable — see [[ADR-ARCH-0002-sqlite-database|ADR-ARCH-0002]] |
 | PDF parsing | PyMuPDF 1.24 | High-fidelity text extraction with built-in fallback |
 | Unit testing | Vitest 4 + Pytest | Fast, parallel test runners for both stacks |
 | E2E testing | Playwright 1.58 | Cross-browser automation with trace/video on failure |
@@ -53,10 +53,10 @@ graph TB
 
 | Decision | Rationale | Record |
 |----------|-----------|--------|
-| Modular monolith | Single deploy, clear boundaries, Docker-first | [[Project-ADR-ADR-ARCH-0001-modular-monolith|ADR-ARCH-0001]] |
-| SQLite as primary DB | Zero-config, ACID, portable; PostgreSQL migration path documented | [[Project-ADR-ADR-ARCH-0002-sqlite-database|ADR-ARCH-0002]] |
-| Raw SQL + repository pattern | Explicit queries, no ORM abstraction leaks | [[Project-ADR-ADR-ARCH-0003-raw-sql-repository-pattern|ADR-ARCH-0003]] |
-| In-process async processing | No external queue for MVP; worker profile path documented | [[Project-ADR-ADR-ARCH-0004-in-process-async-processing|ADR-ARCH-0004]] |
+| Modular monolith | Single deploy, clear boundaries, Docker-first | [[ADR-ARCH-0001-modular-monolith|ADR-ARCH-0001]] |
+| SQLite as primary DB | Zero-config, ACID, portable; PostgreSQL migration path documented | [[ADR-ARCH-0002-sqlite-database|ADR-ARCH-0002]] |
+| Raw SQL + repository pattern | Explicit queries, no ORM abstraction leaks | [[ADR-ARCH-0003-raw-sql-repository-pattern|ADR-ARCH-0003]] |
+| In-process async processing | No external queue for MVP; worker profile path documented | [[ADR-ARCH-0004-in-process-async-processing|ADR-ARCH-0004]] |
 
 ## Data flow
 
@@ -98,8 +98,8 @@ frontend/src/
 
 ## Related documentation
 
-- [[Project-tech-TECHNICAL-DESIGN|TECHNICAL_DESIGN.md]] — Full architecture, contracts, state machines (~2K lines)
+- [[TECHNICAL-DESIGN|TECHNICAL_DESIGN.md]] — Full architecture, contracts, state machines (~2K lines)
 - [PRODUCT_DESIGN.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/PRODUCT_DESIGN.md) — Product intent and semantics
 - [UX_DESIGN.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/UX_DESIGN.md) — Interaction contract and confidence UX rules
 - [DELIVERY_SUMMARY.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/tech/refactor/DELIVERY_SUMMARY.md) — Quantitative delivery evidence
-- [[Project-ADR-Index|ADR index]] — All architecture decision records
+- [[ADR-Index|ADR index]] — All architecture decision records

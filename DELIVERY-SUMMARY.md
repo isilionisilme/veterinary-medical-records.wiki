@@ -120,7 +120,7 @@ Key improvements: removed duplicated suites, added `cli.py` tests (was 0%), impr
 
 ### Other documentation
 
-- [[Project-delivery-FUTURE-IMPROVEMENTS|`FUTURE_IMPROVEMENTS.md`]] — 2/4/8 week roadmap (18 items traced to audits and ADRs)
+- [[FUTURE-IMPROVEMENTS|`FUTURE_IMPROVEMENTS.md`]] — 2/4/8 week roadmap (18 items traced to audits and ADRs)
 - [`docs/projects/veterinary-medical-records/tech/adr/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/adr/README.md) — ADR index linking architecture decisions
 - Root `README.md` enriched: architecture overview, ADR links, evaluator quickstart, quality gates, delivery evidence
 - `docs/README.md` updated: evaluator-first reading order, audit trail section

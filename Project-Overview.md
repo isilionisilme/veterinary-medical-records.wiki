@@ -16,34 +16,34 @@ AI-assisted processing of veterinary clinical records — extracting, structurin
 ## Quick links
 
 ### Design
-- [[Project-design-PRODUCT-DESIGN|PRODUCT_DESIGN.md]] — problem framing, scope, and governance.
-- [[Project-design-UX-DESIGN|UX_DESIGN.md]] — review workflow and UX interaction guarantees.
-- [[Project-design-DESIGN-SYSTEM|DESIGN_SYSTEM.md]] — design tokens, primitives, and wrappers.
+- [[PRODUCT-DESIGN|PRODUCT_DESIGN.md]] — problem framing, scope, and governance.
+- [[UX-DESIGN|UX_DESIGN.md]] — review workflow and UX interaction guarantees.
+- [[DESIGN-SYSTEM|DESIGN_SYSTEM.md]] — design tokens, primitives, and wrappers.
 
 ### Tech
-- [[Project-tech-ARCHITECTURE|ARCHITECTURE.md]] — system architecture and module boundaries.
-- [[Project-tech-TECHNICAL-DESIGN|TECHNICAL_DESIGN.md]] — contracts, invariants, and technical decisions.
-- [[Project-tech-BACKEND-IMPLEMENTATION|BACKEND_IMPLEMENTATION.md]] — backend implementation notes.
-- [[Project-tech-FRONTEND-IMPLEMENTATION|FRONTEND_IMPLEMENTATION.md]] — frontend implementation notes.
-- [[Project-ADR-Index|ADR index]] — architecture decision records.
+- [[ARCHITECTURE|ARCHITECTURE.md]] — system architecture and module boundaries.
+- [[TECHNICAL-DESIGN|TECHNICAL_DESIGN.md]] — contracts, invariants, and technical decisions.
+- [[BACKEND-IMPLEMENTATION|BACKEND_IMPLEMENTATION.md]] — backend implementation notes.
+- [[FRONTEND-IMPLEMENTATION|FRONTEND_IMPLEMENTATION.md]] — frontend implementation notes.
+- [[ADR-Index|ADR index]] — architecture decision records.
 
 ### Ops
-- [[Project-ops-EXECUTION-RULES|EXECUTION_RULES.md]] — plan execution protocol and step integrity rules.
-- [[Project-ops-MANUAL-QA-REGRESSION-CHECKLIST|MANUAL_QA_REGRESSION_CHECKLIST.md]] — manual QA regression checklist.
-- [[Project-ops-PLAN-E2E-TEST-COVERAGE|PLAN_E2E_TEST_COVERAGE.md]] — E2E test coverage plan.
+- [[EXECUTION-RULES|EXECUTION_RULES.md]] — plan execution protocol and step integrity rules.
+- [[MANUAL-QA-REGRESSION-CHECKLIST|MANUAL_QA_REGRESSION_CHECKLIST.md]] — manual QA regression checklist.
+- [[PLAN-E2E-TEST-COVERAGE|PLAN_E2E_TEST_COVERAGE.md]] — E2E test coverage plan.
 
 ### Delivery
-- [[Project-delivery-IMPLEMENTATION-PLAN|IMPLEMENTATION_PLAN.md]] — scope, story ordering, and acceptance criteria.
-- [[Project-delivery-IMPLEMENTATION-HISTORY|IMPLEMENTATION_HISTORY.md]] — iterative improvement timeline.
-- [[Project-delivery-DELIVERY-SUMMARY|DELIVERY_SUMMARY.md]] — quantitative delivery evidence.
-- [[Project-delivery-FUTURE-IMPROVEMENTS|FUTURE_IMPROVEMENTS.md]] — roadmap with prioritized next steps.
+- [[IMPLEMENTATION-PLAN|IMPLEMENTATION_PLAN.md]] — scope, story ordering, and acceptance criteria.
+- [[IMPLEMENTATION-HISTORY|IMPLEMENTATION_HISTORY.md]] — iterative improvement timeline.
+- [[DELIVERY-SUMMARY|DELIVERY_SUMMARY.md]] — quantitative delivery evidence.
+- [[FUTURE-IMPROVEMENTS|FUTURE_IMPROVEMENTS.md]] — roadmap with prioritized next steps.
 - [Active plans](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/delivery/plans) — current implementation plans.
 - [Completed plans](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/delivery/plans/completed) — closed iteration plans.
 
 ### Metrics
-- [[Project-metrics-COPILOT-USAGE|COPILOT_USAGE.md]] — GitHub Copilot usage and cost analysis.
+- [[COPILOT-USAGE|COPILOT_USAGE.md]] — GitHub Copilot usage and cost analysis.
 
 ### Archive
-- [[Project-archive-12-FACTOR-AUDIT|12_FACTOR_AUDIT.md]] — 12-Factor compliance audit.
-- [[Project-archive-CTO-REVIEW-VERDICT|CTO_REVIEW_VERDICT.md]] — CTO review findings.
-- [[Project-archive-codebase-audit|codebase_audit.md]] — structural quality audit.
+- [[12-FACTOR-AUDIT|12_FACTOR_AUDIT.md]] — 12-Factor compliance audit.
+- [[CTO-REVIEW-VERDICT|CTO_REVIEW_VERDICT.md]] — CTO review findings.
+- [[codebase-audit|codebase_audit.md]] — structural quality audit.

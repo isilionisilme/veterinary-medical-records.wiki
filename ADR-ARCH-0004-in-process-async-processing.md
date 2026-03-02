@@ -72,6 +72,6 @@ Adopt **Option A: In-process async scheduler with persistent run states in DB**.
 - `backend/app/infra/sqlite_document_repository.py`
 
 ## Related Decisions
-- [[Project-ADR-ADR-ARCH-0001-modular-monolith|ADR-ARCH-0001: Modular Monolith over Microservices]]
-- [[Project-ADR-ADR-ARCH-0002-sqlite-database|ADR-ARCH-0002: SQLite as Primary Database]]
-- [[Project-ADR-ADR-ARCH-0003-raw-sql-repository-pattern|ADR-ARCH-0003: Raw SQL with Repository Pattern]]
+- [[ADR-ARCH-0001-modular-monolith|ADR-ARCH-0001: Modular Monolith over Microservices]]
+- [[ADR-ARCH-0002-sqlite-database|ADR-ARCH-0002: SQLite as Primary Database]]
+- [[ADR-ARCH-0003-raw-sql-repository-pattern|ADR-ARCH-0003: Raw SQL with Repository Pattern]]

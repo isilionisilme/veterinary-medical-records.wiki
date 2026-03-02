@@ -335,15 +335,15 @@ For Medical Record canonical contract critical/taxonomy semantics, the normative
 - In `canonical contract`, required document-level panel fields (including missing-value slots) are defined by the Technical contract template (`medical_record_view.field_slots[]`, Appendix D9).
 - Non-clinical claim concepts are out of scope for this panel and must not be rendered here.
 - Panel section order is fixed: `Centro Veterinario` -> `Paciente` -> `Propietario` -> `Visitas` -> `Notas internas` -> `Otros campos detectados` -> `Información del informe`.
-- Labels/copy and empty-states for this panel are defined in [[Project-design-UX-DESIGN|`docs/projects/veterinary-medical-records/design/UX_DESIGN.md`]].
+- Labels/copy and empty-states for this panel are defined in [[UX-DESIGN|`docs/projects/veterinary-medical-records/design/UX_DESIGN.md`]].
 - `owner_id` is not part of Medical Record panel semantics; owner address is represented by `owner_address`.
 - NHC is part of `Centro Veterinario` panel semantics and must render with label `NHC` and tooltip `Número de historial clínico`.
 - Product compatibility for age and birth date: both `age` and `dob` may coexist; any derived display behavior is UX-defined and does not imply new extraction requirements.
 
 ### Authority / cross-doc
 
-- [[Project-design-PRODUCT-DESIGN|`docs/projects/veterinary-medical-records/design/PRODUCT_DESIGN.md`]] defines panel meaning and scope (clinical Medical Record view).
-- [[Project-design-UX-DESIGN|`docs/projects/veterinary-medical-records/design/UX_DESIGN.md`]] defines layout, labels, and empty states.
+- [[PRODUCT-DESIGN|`docs/projects/veterinary-medical-records/design/PRODUCT_DESIGN.md`]] defines panel meaning and scope (clinical Medical Record view).
+- [[UX-DESIGN|`docs/projects/veterinary-medical-records/design/UX_DESIGN.md`]] defines layout, labels, and empty states.
 - [`docs/projects/veterinary-medical-records/tech/TECHNICAL_DESIGN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/documentation-refactor/docs/projects/veterinary-medical-records/design/TECHNICAL_DESIGN.md) defines canonical payload contracts (`schema_contract` visit-grouped), field taxonomy, and explicit `other/unmapped` contract bucket.
 
 ## Appendix: Historical Global Schema Reference (Non-normative)
