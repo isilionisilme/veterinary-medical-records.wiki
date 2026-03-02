@@ -1,45 +1,17 @@
 # Projects
 
-Human-facing, project-specific documentation. This section also includes ADR pages for this project.
+Human-facing, project-specific documentation hubs.
+
+## Documentation by category
+
+| Category | Purpose |
+|---|---|
+| general | Contains project root pages for active and historical projects. |
 
 ## Pages
 
-- [[12-factor-audit]]
-- [[architecture]]
-- [[backend-implementation]]
-- [[codebase-audit]]
-- [[completed-2026-02-26-install-playwright]]
-- [[completed-2026-02-26-iter-10-hardening]]
-- [[completed-2026-02-26-iter-9-e2e]]
-- [[completed-2026-02-27-iter-11-fullstack-hardening]]
-- [[completed-2026-02-27-iter-12-final]]
-- [[completed-2026-02-28-decompose-app-workspace]]
-- [[completed-2026-02-28-decompose-pdf-viewer]]
-- [[completed-iter-1-2]]
-- [[completed-iter-3]]
-- [[completed-iter-4]]
-- [[completed-iter-5]]
-- [[completed-iter-6]]
-- [[completed-iter-7]]
-- [[completed-iter-8]]
-- [[copilot-usage]]
-- [[cto-review-verdict]]
-- [[delivery-summary]]
-- [[design-system]]
-- [[execution-rules]]
-- [[frontend-implementation]]
-- [[future-improvements]]
-- [[implementation-history]]
-- [[implementation-plan]]
-- [[manual-qa-regression-checklist]]
-- [[plan-2026-02-28-docs-improvement]]
-- [[plan-e2e-test-coverage]]
-- [[product-design]]
-- [[technical-design]]
-- [[ux-design]]
-- [[veterinary-medical-records]]
-- [[ADR-ARCH-0001-modular-monolith]]
-- [[ADR-ARCH-0002-sqlite-database]]
-- [[ADR-ARCH-0003-raw-sql-repository-pattern]]
-- [[ADR-ARCH-0004-in-process-async-processing]]
-- [[index]]
+### General
+
+Contains project root pages for active and historical projects.
+
+- [[veterinary-medical-records|2026-03-02 Veterinary Medical Records]]
