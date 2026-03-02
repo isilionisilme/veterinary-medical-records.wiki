@@ -1,8 +1,12 @@
+# Veterinary Medical Records
+
+AI-assisted processing of veterinary clinical records — extracting, structuring, and presenting medical data from PDF documents.
+
 ## Documentation by category
 
 | Category | Purpose |
 |---|---|
-| [design/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/01-design) | ¿Qué construimos y para quién? |
+| [product/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/01-product) | ¿Qué construimos, para quién, y cómo se ve? |
 | [tech/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech) | ¿Cómo está construido? |
 | [ops/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/03-ops) | ¿Cómo trabajamos? |
 | [delivery/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/04-delivery) | ¿Qué hicimos y cómo fue? |
@@ -11,8 +15,8 @@
 
 ## Pages
 
-### Design
-¿Qué construimos y para quién?
+### Product
+¿Qué construimos, para quién, y cómo se ve?
 
 - [[product-design|product-design.md]] — problem framing, scope, and governance.
 - [[ux-design|ux-design.md]] — review workflow and UX interaction guarantees.

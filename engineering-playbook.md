@@ -481,7 +481,7 @@ When an AI coding assistant or automation tool is used to create or update a Pul
    - **Non-code, non-doc PR**: the diff contains files that are neither docs nor code (examples: `*.json`, `*.yaml`, `*.yml`, `*.toml`, `*.ini`, `*.env`).
 
 5) For PRs that change `frontend/**` or user-visible behavior/copy:
-  - Review canonical UX/brand sources before implementation/review: [`docs/shared/UX_GUIDELINES.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/shared/UX_GUIDELINES.md), [`docs/projects/veterinary-medical-records/01-design/UX_DESIGN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/01-design/UX_DESIGN.md), and [`docs/shared/BRAND_GUIDELINES.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/shared/BRAND_GUIDELINES.md).
+  - Review canonical UX/brand sources before implementation/review: [`docs/shared/UX_GUIDELINES.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/shared/03-ops/UX_GUIDELINES.md), [`docs/projects/veterinary-medical-records/01-product/UX_DESIGN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/01-product/UX_DESIGN.md), and [`docs/shared/BRAND_GUIDELINES.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/shared/03-ops/BRAND_GUIDELINES.md).
    - Add a `UX/Brand compliance` section to the PR description with concrete evidence.
 
 6) Ask the user whether they want a code review:
@@ -635,7 +635,7 @@ A change is considered done when it satisfies the criteria that apply to its typ
 For user stories:
 - It delivers a complete vertical slice of user-facing value.
 - It is documented (README and/or ADR if a design decision was made).
-- If user-visible behavior is affected, UX guidance is applied from `docs/shared/UX_GUIDELINES.md` and `docs/projects/veterinary-medical-records/01-design/UX_DESIGN.md`.
+- If user-visible behavior is affected, UX guidance is applied from `docs/shared/UX_GUIDELINES.md` and `docs/projects/veterinary-medical-records/01-product/UX_DESIGN.md`.
 - If visual identity or user-facing copy is affected, brand guidance is applied from `docs/shared/BRAND_GUIDELINES.md`.
 - When the user story is completed, `docs/projects/veterinary-medical-records/04-delivery/IMPLEMENTATION_PLAN.md` is updated in the same change and the story includes `**Status**: Implemented (YYYY-MM-DD)`.
 - Backfilling status/date for previously implemented stories is allowed when explicitly requested.

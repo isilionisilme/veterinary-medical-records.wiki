@@ -2,13 +2,16 @@
 
 - [[Home]]
 - [Shared Documentation](Shared)
-  - [[brand-guidelines|brand-guidelines]]
-  - [[engineering-playbook|engineering-playbook]]
-  - [[llm-benchmarks|llm-benchmarks]]
-  - [[ux-guidelines|ux-guidelines]]
+  - [[shared-01-product|01-product]]
+    - [[brand-guidelines|brand-guidelines]]
+    - [[ux-guidelines|ux-guidelines]]
+  - [[shared-02-tech|02-tech]]
+    - [[llm-benchmarks|llm-benchmarks]]
+  - [[shared-03-ops|03-ops]]
+    - [[engineering-playbook|engineering-playbook]]
 - [[Projects]]
   - [2026-03-02 Veterinary Medical Records](veterinary-medical-records)
-    - [[01-design|01-design]]
+    - [[01-product|01-product]]
     - [[02-tech|02-tech]]
     - [[03-ops|03-ops]]
     - [[04-delivery|04-delivery]]

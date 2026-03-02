@@ -191,7 +191,7 @@ Authority: [[technical-design|`docs/projects/veterinary-medical-records/02-tech/
 
 ## Structured interpretation schema 
 Authority: [[technical-design|`docs/projects/veterinary-medical-records/02-tech/technical-design.md`]] Appendix D (Structured Interpretation Schema visit-grouped canonical contract).
-Product semantics for confidence are defined in [`docs/projects/veterinary-medical-records/01-design/product-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech/product-design.md); UX behavior remains in [`docs/projects/veterinary-medical-records/01-design/ux-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech/ux-design.md).
+Product semantics for confidence are defined in [`docs/projects/veterinary-medical-records/01-product/product-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech/product-design.md); UX behavior remains in [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech/ux-design.md).
 
 Alignment note:
 - Interpretation output may be partial with respect to the full Global Schema key universe.
@@ -210,7 +210,7 @@ Implementation responsibility:
 
 ### Critical keys
 `StructuredField.is_critical` MUST be derived from `key ∈ CRITICAL_KEYS`.
-Source of truth: [`docs/projects/veterinary-medical-records/01-design/product-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech/product-design.md).
+Source of truth: [`docs/projects/veterinary-medical-records/01-product/product-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech/product-design.md).
 
 Backend responsibility:
 - Apply deterministic derivation at write-time (or validate on write).

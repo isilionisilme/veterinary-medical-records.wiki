@@ -73,8 +73,8 @@ For a visual overview with Mermaid diagram, see [[architecture|**architecture.md
 
 Key design references:
 - [[technical-design|`docs/projects/veterinary-medical-records/02-tech/technical-design.md`]]
-- [[product-design|`docs/projects/veterinary-medical-records/01-design/product-design.md`]]
-- [[ux-design|`docs/projects/veterinary-medical-records/01-design/ux-design.md`]]
+- [[product-design|`docs/projects/veterinary-medical-records/01-product/product-design.md`]]
+- [[ux-design|`docs/projects/veterinary-medical-records/01-product/ux-design.md`]]
 
 Key technical decisions (ADRs):
 - [[ADR-ARCH-0001-modular-monolith|`docs/projects/veterinary-medical-records/02-tech/adr/ADR-ARCH-0001-modular-monolith.md`]] — modular monolith over microservices.
@@ -97,15 +97,15 @@ Start here:
 
 ### Project documentation (authoritative)
 
-📄 **[[product-design|`docs/projects/veterinary-medical-records/01-design/product-design.md`]]**  
+📄 **[[product-design|`docs/projects/veterinary-medical-records/01-product/product-design.md`]]**  
 Product intent + semantics summary (with canonical Google Doc link).
 
 ---
 
-📄 **[[ux-design|`docs/projects/veterinary-medical-records/01-design/ux-design.md`]]**  
+📄 **[[ux-design|`docs/projects/veterinary-medical-records/01-product/ux-design.md`]]**  
 UX interaction contract (roles, workflow guarantees, confidence UX rules).
 
-📄 **[[brand-guidelines|`docs/shared/brand-guidelines.md`]]**  
+📄 **[[brand-guidelines|`docs/shared/01-product/brand-guidelines.md`]]**  
 Visual identity and tone of user-facing copy.
 
 📄 **[[technical-design|`docs/projects/veterinary-medical-records/02-tech/technical-design.md`]]**  
@@ -129,10 +129,10 @@ Frontend implementation details (“how”).
 📄 **[`AGENTS.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/AGENTS.md)**  
 Canonical AI assistant entrypoint for this repo.
 
-📄 **[[engineering-playbook|`docs/shared/engineering-playbook.md`]]**  
+📄 **[[engineering-playbook|`docs/shared/03-ops/engineering-playbook.md`]]**  
 Engineering standards for implementation and changes.
 
-📄 **[[ux-guidelines|`docs/shared/ux-guidelines.md`]]**  
+📄 **[[ux-guidelines|`docs/shared/01-product/ux-guidelines.md`]]**  
 Shared UX principles referenced by project UX design.
 
 ---

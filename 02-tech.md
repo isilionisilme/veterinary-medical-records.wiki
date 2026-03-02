@@ -1,3 +1,5 @@
+# 02 Tech
+
 ## Documentation by category
 
 | Category | Purpose |
