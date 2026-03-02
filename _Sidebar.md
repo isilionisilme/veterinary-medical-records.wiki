@@ -1,34 +1,45 @@
-# 📚 Documentation
+## Documentation
 
-## 🏠 Overview
 - [[Home]]
-- [[Project-README|Project Overview]]
-
-## 📖 Shared Documentation
-- [[Shared-ENGINEERING-PLAYBOOK|Engineering Standards]]
-- [[Shared-UX-GUIDELINES|UX Guidelines]]
-- [[Shared-BRAND-GUIDELINES|Brand Guidelines]]
-- [[Shared-LLM-BENCHMARKS|LLM Benchmarks]]
-
----
-
-## 🚀 Veterinary Medical Records Initiative
-
-### 🧭 Architecture & Technical Design
-- [[Project-tech-ARCHITECTURE|Architecture Overview]]
-- [[Project-tech-TECHNICAL-DESIGN|Technical Design]]
-- [[Project-tech-BACKEND-IMPLEMENTATION|Backend Implementation]]
-- [[Project-tech-FRONTEND-IMPLEMENTATION|Frontend Implementation]]
-
-### 🎯 Product & UX
-- [[Project-design-PRODUCT-DESIGN|Product Design]]
-- [[Project-design-UX-DESIGN|UX Design]]
-- [[Project-design-DESIGN-SYSTEM|Design System]]
-
-### 📦 Delivery & Execution
-- [[Project-delivery-IMPLEMENTATION-PLAN|Implementation Plan]]
-- [[Project-delivery-DELIVERY-SUMMARY|Delivery Summary]]
-- [[Project-delivery-FUTURE-IMPROVEMENTS|Future Improvements]]
-
-### 📐 ADRs
-- [[Project-ADR-Index|ADR Index]]
+- [[Project]]
+  - [[Project-ARCHITECTURE]]
+  - [[Project-BACKEND-IMPLEMENTATION]]
+  - [[Project-DESIGN-SYSTEM]]
+  - [[Project-FRONTEND-IMPLEMENTATION]]
+  - [[Project-FUTURE-IMPROVEMENTS]]
+  - [[Project-IMPLEMENTATION-PLAN]]
+  - [[Project-PRODUCT-DESIGN]]
+  - [[Project-TECHNICAL-DESIGN]]
+  - [[Project-UX-DESIGN]]
+  - [[Project-implementation-EXECUTION-RULES]]
+  - [[Project-implementation-IMPLEMENTATION-HISTORY]]
+  - [[Project-implementation-completed-COMPLETED-2026-02-26-INSTALL-PLAYWRIGHT]]
+  - [[Project-implementation-completed-COMPLETED-2026-02-26-ITER-10-HARDENING]]
+  - [[Project-implementation-completed-COMPLETED-2026-02-26-ITER-9-E2E]]
+  - [[Project-implementation-completed-COMPLETED-2026-02-27-ITER-11-FULLSTACK-HARDENING]]
+  - [[Project-implementation-completed-COMPLETED-2026-02-27-ITER-12-FINAL]]
+  - [[Project-implementation-completed-COMPLETED-2026-02-28-DECOMPOSE-APP-WORKSPACE]]
+  - [[Project-implementation-completed-COMPLETED-2026-02-28-DECOMPOSE-PDF-VIEWER]]
+  - [[Project-implementation-completed-COMPLETED-ITER-1-2]]
+  - [[Project-implementation-completed-COMPLETED-ITER-3]]
+  - [[Project-implementation-completed-COMPLETED-ITER-4]]
+  - [[Project-implementation-completed-COMPLETED-ITER-5]]
+  - [[Project-implementation-completed-COMPLETED-ITER-6]]
+  - [[Project-implementation-completed-COMPLETED-ITER-7]]
+  - [[Project-implementation-completed-COMPLETED-ITER-8]]
+  - [[Project-implementation-completed-COMPLETED-ITER-9]]
+  - [[Project-refactor-12-FACTOR-AUDIT]]
+  - [[Project-refactor-CTO-REVIEW-VERDICT]]
+  - [[Project-refactor-DELIVERY-SUMMARY]]
+  - [[Project-refactor-codebase-audit]]
+  - [[Project-testing-PLAN-E2E-TEST-COVERAGE]]
+  - ADR
+    - [[Project-ADR-ADR-ARCH-0001-modular-monolith]]
+    - [[Project-ADR-ADR-ARCH-0002-sqlite-database]]
+    - [[Project-ADR-ADR-ARCH-0003-raw-sql-repository-pattern]]
+    - [[Project-ADR-ADR-ARCH-0004-in-process-async-processing]]
+    - [[Project-ADR-Index]]
+- [[Shared]]
+  - [[Shared-BRAND-GUIDELINES]]
+  - [[Shared-ENGINEERING-PLAYBOOK]]
+  - [[Shared-UX-GUIDELINES]]
