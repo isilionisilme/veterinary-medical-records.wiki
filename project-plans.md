@@ -5,7 +5,7 @@
 | Category | Purpose |
 |---|---|
 | general | Documents in this section without a sub-category. |
-| [[Projects/Veterinary-Medical-Records/completed|completed]] | Stores completed plan records. |
+| [[project-completed|completed]] | Stores completed plan records. |
 
 ## Pages
 

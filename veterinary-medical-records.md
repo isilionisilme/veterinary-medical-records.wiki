@@ -4,11 +4,11 @@
 
 | Category | Purpose |
 |---|---|
-| [[Projects/Veterinary-Medical-Records/01-product|01-product]] | Defines what we build, for whom, and how it looks. |
-| [[Projects/Veterinary-Medical-Records/02-tech|02-tech]] | Defines how the system is built. |
-| [[Projects/Veterinary-Medical-Records/03-ops|03-ops]] | Defines how we operate and validate quality. |
-| [[Projects/Veterinary-Medical-Records/04-delivery|04-delivery]] | Defines what was delivered and how it evolved. |
-| [[Projects/Veterinary-Medical-Records/99-archive|99-archive]] | Stores historical or non-canonical material. |
+| [[project-01-product|01-product]] | Defines what we build, for whom, and how it looks. |
+| [[project-02-tech|02-tech]] | Defines how the system is built. |
+| [[project-03-ops|03-ops]] | Defines how we operate and validate quality. |
+| [[project-04-delivery|04-delivery]] | Defines what was delivered and how it evolved. |
+| [[project-99-archive|99-archive]] | Stores historical or non-canonical material. |
 
 ## Pages
 
