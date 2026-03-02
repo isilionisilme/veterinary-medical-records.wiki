@@ -13,7 +13,7 @@ AI-assisted processing of veterinary clinical records — extracting, structurin
 | [metrics/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/04-delivery) | ¿Cuánto costó? | Copilot usage and cost analysis |
 | [archive/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/99-archive) | Material histórico | 12-Factor audit, CTO review, codebase audit |
 
-## Quick links
+## Pages
 
 ### Design
 - [[product-design|product-design.md]] — problem framing, scope, and governance.
