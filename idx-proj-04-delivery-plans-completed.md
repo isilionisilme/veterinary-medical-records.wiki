@@ -1,0 +1,18 @@
+# Completed
+
+## Documents
+
+- [[completed-2026-02-26-install-playwright|completed-2026-02-26-install-playwright]]
+- [[completed-2026-02-26-iter-10-hardening|completed-2026-02-26-iter-10-hardening]]
+- [[completed-2026-02-26-iter-9-e2e|completed-2026-02-26-iter-9-e2e]]
+- [[completed-2026-02-27-iter-11-fullstack-hardening|completed-2026-02-27-iter-11-fullstack-hardening]]
+- [[completed-2026-02-27-iter-12-final|completed-2026-02-27-iter-12-final]]
+- [[completed-2026-02-28-decompose-app-workspace|completed-2026-02-28-decompose-app-workspace]]
+- [[completed-2026-02-28-decompose-pdf-viewer|completed-2026-02-28-decompose-pdf-viewer]]
+- [[completed-iter-1-2|completed-iter-1-2]]
+- [[completed-iter-3|completed-iter-3]]
+- [[completed-iter-4|completed-iter-4]]
+- [[completed-iter-5|completed-iter-5]]
+- [[completed-iter-6|completed-iter-6]]
+- [[completed-iter-7|completed-iter-7]]
+- [[completed-iter-8|completed-iter-8]]
