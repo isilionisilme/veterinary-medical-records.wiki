@@ -10,4 +10,4 @@
 
 ## Sub-sections
 
-- [[idx-proj-04-delivery-plans|plans]]
+- [[plans|plans]]

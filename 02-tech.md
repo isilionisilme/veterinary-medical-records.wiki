@@ -9,4 +9,4 @@
 
 ## Sub-sections
 
-- [[idx-proj-02-tech-adr|adr]]
+- [[adr|adr]]

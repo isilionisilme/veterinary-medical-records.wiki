@@ -6,4 +6,4 @@
 
 ## Sub-sections
 
-- [[idx-proj-04-delivery-plans-completed|completed]]
+- [[completed|completed]]
