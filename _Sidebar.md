@@ -7,7 +7,7 @@
   - [[llm-benchmarks|llm-benchmarks]]
   - [[ux-guidelines|ux-guidelines]]
 - [[Projects]]
-  - [[veterinary-medical-records|Veterinary Medical Records]]
+  - [[veterinary-medical-records|2026-03-02 Veterinary Medical Records]]
     - [[00-overview|00-overview]]
     - [[01-design|01-design]]
     - [[02-tech|02-tech]]
