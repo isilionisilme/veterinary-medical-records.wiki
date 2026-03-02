@@ -37,11 +37,11 @@ Defines how we operate and validate quality.
 
 Defines what was delivered and how it evolved.
 
-- [[Shared/04-delivery|04-delivery]]
+- (No direct pages in this category)
 
 ### 99-archive
 
 Stores historical or non-canonical material.
 
-- [[Shared/99-archive|99-archive]]
+- (No direct pages in this category)
 
