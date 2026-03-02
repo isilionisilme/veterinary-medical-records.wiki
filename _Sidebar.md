@@ -4,8 +4,6 @@
 - [[Home]]
 - [[Project-README|Project Overview]]
 
----
-
 ## 📖 Shared Documentation
 - [[Shared-ENGINEERING-PLAYBOOK|Engineering Standards]]
 - [[Shared-UX-GUIDELINES|UX Guidelines]]
