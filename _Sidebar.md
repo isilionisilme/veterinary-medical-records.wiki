@@ -1,57 +1,36 @@
-## Documentation
+# 📚 Documentation
 
+## 🏠 Overview
 - [[Home]]
-- [[Projects]]
-  - [[Project-Overview|README]]
-  - archive
-    - [[12-FACTOR-AUDIT|12_FACTOR_AUDIT]]
-    - [[codebase-audit|codebase_audit]]
-    - [[CTO-REVIEW-VERDICT|CTO_REVIEW_VERDICT]]
-  - delivery
-    - [[DELIVERY-SUMMARY|DELIVERY_SUMMARY]]
-    - [[FUTURE-IMPROVEMENTS|FUTURE_IMPROVEMENTS]]
-    - [[IMPLEMENTATION-HISTORY|IMPLEMENTATION_HISTORY]]
-    - [[IMPLEMENTATION-PLAN|IMPLEMENTATION_PLAN]]
-    - plans
-      - [[PLAN-2026-02-28-DOCS-IMPROVEMENT|PLAN_2026-02-28_DOCS_IMPROVEMENT]]
-      - completed
-        - [[COMPLETED-2026-02-26-INSTALL-PLAYWRIGHT|COMPLETED_2026-02-26_INSTALL_PLAYWRIGHT]]
-        - [[COMPLETED-2026-02-26-ITER-10-HARDENING|COMPLETED_2026-02-26_ITER-10-HARDENING]]
-        - [[COMPLETED-2026-02-26-ITER-9-E2E|COMPLETED_2026-02-26_ITER-9-E2E]]
-        - [[COMPLETED-2026-02-27-ITER-11-FULLSTACK-HARDENING|COMPLETED_2026-02-27_ITER-11-FULLSTACK-HARDENING]]
-        - [[COMPLETED-2026-02-27-ITER-12-FINAL|COMPLETED_2026-02-27_ITER-12-FINAL]]
-        - [[COMPLETED-2026-02-28-DECOMPOSE-APP-WORKSPACE|COMPLETED_2026-02-28_DECOMPOSE_APP_WORKSPACE]]
-        - [[COMPLETED-2026-02-28-DECOMPOSE-PDF-VIEWER|COMPLETED_2026-02-28_DECOMPOSE_PDF_VIEWER]]
-        - [[COMPLETED-ITER-1-2|COMPLETED_ITER-1-2]]
-        - [[COMPLETED-ITER-3|COMPLETED_ITER-3]]
-        - [[COMPLETED-ITER-4|COMPLETED_ITER-4]]
-        - [[COMPLETED-ITER-5|COMPLETED_ITER-5]]
-        - [[COMPLETED-ITER-6|COMPLETED_ITER-6]]
-        - [[COMPLETED-ITER-7|COMPLETED_ITER-7]]
-        - [[COMPLETED-ITER-8|COMPLETED_ITER-8]]
-  - design
-    - [[DESIGN-SYSTEM|DESIGN_SYSTEM]]
-    - [[PRODUCT-DESIGN|PRODUCT_DESIGN]]
-    - [[UX-DESIGN|UX_DESIGN]]
-  - metrics
-    - [[COPILOT-USAGE|COPILOT_USAGE]]
-  - ops
-    - [[EXECUTION-RULES|EXECUTION_RULES]]
-    - [[MANUAL-QA-REGRESSION-CHECKLIST|MANUAL_QA_REGRESSION_CHECKLIST]]
-    - [[PLAN-E2E-TEST-COVERAGE|PLAN_E2E_TEST_COVERAGE]]
-  - tech
-    - [[ARCHITECTURE|ARCHITECTURE]]
-    - [[BACKEND-IMPLEMENTATION|BACKEND_IMPLEMENTATION]]
-    - [[FRONTEND-IMPLEMENTATION|FRONTEND_IMPLEMENTATION]]
-    - [[TECHNICAL-DESIGN|TECHNICAL_DESIGN]]
-    - adr
-      - [[ADR-ARCH-0001-modular-monolith|ADR-ARCH-0001-modular-monolith]]
-      - [[ADR-ARCH-0002-sqlite-database|ADR-ARCH-0002-sqlite-database]]
-      - [[ADR-ARCH-0003-raw-sql-repository-pattern|ADR-ARCH-0003-raw-sql-repository-pattern]]
-      - [[ADR-ARCH-0004-in-process-async-processing|ADR-ARCH-0004-in-process-async-processing]]
-      - [[ADR-Index|README]]
-- [[Shared]]
-  - [[BRAND-GUIDELINES|BRAND_GUIDELINES]]
-  - [[ENGINEERING-PLAYBOOK|ENGINEERING_PLAYBOOK]]
-  - [[LLM-BENCHMARKS|LLM_BENCHMARKS]]
-  - [[UX-GUIDELINES|UX_GUIDELINES]]
+- [[Project-README|Project Overview]]
+
+---
+
+## 📖 Shared Documentation
+- [[Shared-ENGINEERING-PLAYBOOK|Engineering Standards]]
+- [[Shared-UX-GUIDELINES|UX Guidelines]]
+- [[Shared-BRAND-GUIDELINES|Brand Guidelines]]
+- [[Shared-LLM-BENCHMARKS|LLM Benchmarks]]
+
+---
+
+## 🚀 Veterinary Medical Records Initiative
+
+### 🧭 Architecture & Technical Design
+- [[Project-tech-ARCHITECTURE|Architecture Overview]]
+- [[Project-tech-TECHNICAL-DESIGN|Technical Design]]
+- [[Project-tech-BACKEND-IMPLEMENTATION|Backend Implementation]]
+- [[Project-tech-FRONTEND-IMPLEMENTATION|Frontend Implementation]]
+
+### 🎯 Product & UX
+- [[Project-design-PRODUCT-DESIGN|Product Design]]
+- [[Project-design-UX-DESIGN|UX Design]]
+- [[Project-design-DESIGN-SYSTEM|Design System]]
+
+### 📦 Delivery & Execution
+- [[Project-delivery-IMPLEMENTATION-PLAN|Implementation Plan]]
+- [[Project-delivery-DELIVERY-SUMMARY|Delivery Summary]]
+- [[Project-delivery-FUTURE-IMPROVEMENTS|Future Improvements]]
+
+### 📐 ADRs
+- [[Project-ADR-Index|ADR Index]]
