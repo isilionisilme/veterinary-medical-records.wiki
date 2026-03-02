@@ -12,6 +12,5 @@
 
 Defines what we build, for whom, and how it looks.
 
-- [[design-system|design-system]]
-- [[product-design|product-design]]
-- [[ux-design|ux-design]]
+- [[brand-guidelines|brand-guidelines]]
+- [[ux-guidelines|ux-guidelines]]
