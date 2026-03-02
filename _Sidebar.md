@@ -1,6 +1,11 @@
 ## Documentation
 
 - [[Home]]
+- [[Shared]]
+  - [[brand-guidelines|brand-guidelines]]
+  - [[engineering-playbook|engineering-playbook]]
+  - [[llm-benchmarks|llm-benchmarks]]
+  - [[ux-guidelines|ux-guidelines]]
 - [[Projects]]
   - [[00-overview|00-overview]]
   - [[01-design|01-design]]
@@ -28,8 +33,3 @@
     - [[12-factor-audit|12-factor-audit]]
     - [[codebase-audit|codebase-audit]]
     - [[cto-review-verdict|cto-review-verdict]]
-- [[Shared]]
-  - [[brand-guidelines|brand-guidelines]]
-  - [[engineering-playbook|engineering-playbook]]
-  - [[llm-benchmarks|llm-benchmarks]]
-  - [[ux-guidelines|ux-guidelines]]
