@@ -1,12 +1,12 @@
-# Documentation by category
+## Documentation by category
 
 | Category | Purpose |
 |---|---|
 | general | Defines what we build and for whom. |
 
-# Pages
+## Pages
 
-## General
+### General
 
 Defines what we build and for whom.
 
