@@ -1,7 +1,3 @@
-# Veterinary Medical Records
-
-AI-assisted processing of veterinary clinical records — extracting, structuring, and presenting medical data from PDF documents.
-
 ## Documentation by category
 
 | Category | Purpose |
