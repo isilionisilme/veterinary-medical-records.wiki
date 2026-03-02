@@ -1,13 +1,13 @@
 ## Documentation
 
 - [[Home]]
-- [[Shared|Shared Documentation]]
+- [Shared Documentation](Shared)
   - [[brand-guidelines|brand-guidelines]]
   - [[engineering-playbook|engineering-playbook]]
   - [[llm-benchmarks|llm-benchmarks]]
   - [[ux-guidelines|ux-guidelines]]
 - [[Projects]]
-  - [[veterinary-medical-records|2026-03-02 Veterinary Medical Records]]
+  - [2026-03-02 Veterinary Medical Records](veterinary-medical-records)
     - [[00-overview|00-overview]]
     - [[01-design|01-design]]
     - [[02-tech|02-tech]]
