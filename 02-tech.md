@@ -5,7 +5,7 @@
 | Category | Purpose |
 |---|---|
 | general | Documents in this section without a sub-category. |
-| [[adr|adr]] | Stores architecture decision records. |
+| [adr](adr) | Stores architecture decision records. |
 
 ## Pages
 
