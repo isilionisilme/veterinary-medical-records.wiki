@@ -2,14 +2,16 @@
 
 ## Documentation by category
 
-| Category | Purpose | Contents |
-|---|---|---|
-| general | Documents in this section without a sub-category. | architecture, backend-implementation, frontend-implementation, technical-design |
-| [[adr|adr]] | Stores architecture decision records. | ADR-ARCH-0001-modular-monolith, ADR-ARCH-0002-sqlite-database, ADR-ARCH-0003-raw-sql-repository-pattern, ADR-ARCH-0004-in-process-async-processing |
+| Category | Purpose |
+|---|---|
+| general | Documents in this section without a sub-category. |
+| [[adr|adr]] | Stores architecture decision records. |
 
 ## Pages
 
 ### General
+
+Documents in this section without a sub-category.
 
 - [[architecture|architecture]]
 - [[backend-implementation|backend-implementation]]
@@ -18,5 +20,10 @@
 
 ### adr
 
-- [[adr|adr]]
+Stores architecture decision records.
+
+- [[ADR-ARCH-0001-modular-monolith|ADR-ARCH-0001-modular-monolith]]
+- [[ADR-ARCH-0002-sqlite-database|ADR-ARCH-0002-sqlite-database]]
+- [[ADR-ARCH-0003-raw-sql-repository-pattern|ADR-ARCH-0003-raw-sql-repository-pattern]]
+- [[ADR-ARCH-0004-in-process-async-processing|ADR-ARCH-0004-in-process-async-processing]]
 

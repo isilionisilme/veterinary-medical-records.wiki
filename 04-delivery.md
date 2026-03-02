@@ -2,14 +2,16 @@
 
 ## Documentation by category
 
-| Category | Purpose | Contents |
-|---|---|---|
-| general | Documents in this section without a sub-category. | copilot-usage, delivery-summary, future-improvements, implementation-history, implementation-plan |
-| [[plans|plans]] | Stores active implementation plans. | plan-2026-02-28-docs-improvement |
+| Category | Purpose |
+|---|---|
+| general | Documents in this section without a sub-category. |
+| [[plans|plans]] | Stores active implementation plans. |
 
 ## Pages
 
 ### General
+
+Documents in this section without a sub-category.
 
 - [[copilot-usage|copilot-usage]]
 - [[delivery-summary|delivery-summary]]
@@ -19,5 +21,7 @@
 
 ### plans
 
-- [[plans|plans]]
+Stores active implementation plans.
+
+- [[plan-2026-02-28-docs-improvement|plan-2026-02-28-docs-improvement]]
 

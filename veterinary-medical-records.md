@@ -4,23 +4,27 @@ AI-assisted processing of veterinary clinical records — extracting, structurin
 
 ## Documentation by category
 
-| Folder | Question it answers | Contents |
-|---|---|---|
-| [design/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/01-design) | ¿Qué construimos y para quién? | Product design, UX design, design system |
-| [tech/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech) | ¿Cómo está construido? | Architecture, technical design, backend/frontend implementation, ADRs |
-| [ops/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/03-ops) | ¿Cómo trabajamos? | Execution rules, QA checklist, E2E test plan |
-| [delivery/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/04-delivery) | ¿Qué hicimos y cómo fue? | Plans, implementation history, delivery summary, future improvements |
-| [metrics/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/04-delivery) | ¿Cuánto costó? | Copilot usage and cost analysis |
-| [archive/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/99-archive) | Material histórico | 12-Factor audit, CTO review, codebase audit |
+| Category | Purpose |
+|---|---|
+| [design/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/01-design) | ¿Qué construimos y para quién? |
+| [tech/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/02-tech) | ¿Cómo está construido? |
+| [ops/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/03-ops) | ¿Cómo trabajamos? |
+| [delivery/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/04-delivery) | ¿Qué hicimos y cómo fue? |
+| [metrics/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/04-delivery) | ¿Cuánto costó? |
+| [archive/](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/99-archive) | Material histórico |
 
 ## Pages
 
 ### Design
+¿Qué construimos y para quién?
+
 - [[product-design|product-design.md]] — problem framing, scope, and governance.
 - [[ux-design|ux-design.md]] — review workflow and UX interaction guarantees.
 - [[design-system|design-system.md]] — design tokens, primitives, and wrappers.
 
 ### Tech
+¿Cómo está construido?
+
 - [[architecture|architecture.md]] — system architecture and module boundaries.
 - [[technical-design|technical-design.md]] — contracts, invariants, and technical decisions.
 - [[backend-implementation|backend-implementation.md]] — backend implementation notes.
@@ -28,11 +32,15 @@ AI-assisted processing of veterinary clinical records — extracting, structurin
 - [[index|ADR index]] — architecture decision records.
 
 ### Ops
+¿Cómo trabajamos?
+
 - [[execution-rules|execution-rules.md]] — plan execution protocol and step integrity rules.
 - [[manual-qa-regression-checklist|manual-qa-regression-checklist.md]] — manual QA regression checklist.
 - [[plan-e2e-test-coverage|plan-e2e-test-coverage.md]] — E2E test coverage plan.
 
 ### Delivery
+¿Qué hicimos y cómo fue?
+
 - [[implementation-plan|implementation-plan.md]] — scope, story ordering, and acceptance criteria.
 - [[implementation-history|implementation-history.md]] — iterative improvement timeline.
 - [[delivery-summary|delivery-summary.md]] — quantitative delivery evidence.
@@ -41,9 +49,13 @@ AI-assisted processing of veterinary clinical records — extracting, structurin
 - [Completed plans](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/wiki-naming-cleanup/docs/projects/veterinary-medical-records/04-delivery/plans/completed) — closed iteration plans.
 
 ### Metrics
+¿Cuánto costó?
+
 - [[copilot-usage|copilot-usage.md]] — GitHub Copilot usage and cost analysis.
 
 ### Archive
+Material histórico.
+
 - [[12-factor-audit|12-factor-audit.md]] — 12-Factor compliance audit.
 - [[cto-review-verdict|cto-review-verdict.md]] — CTO review findings.
 - [[codebase-audit|codebase-audit.md]] — structural quality audit.
