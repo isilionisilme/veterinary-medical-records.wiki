@@ -6,8 +6,8 @@ Stores active implementation plans.
 
 ## Contents
 
-- [[project-completed|completed]] — Stores completed plan records.
-- [[plan-2026-02-28-docs-improvement|plan-2026-02-28-docs-improvement]] — **Rama:** `docs/documentation-refactor` **PR:** [#154](https://github.com/isilionisilme/veterinary-medical-records/pull/154)...
+- [completed](project-completed) — Stores completed plan records.
+- [plan-2026-02-28-docs-improvement](plan-2026-02-28-docs-improvement) — **Rama:** `docs/documentation-refactor` **PR:** [#154](https://github.com/isilionisilme/veterinary-medical-records/pull/154)...
 
 ## Governance
 

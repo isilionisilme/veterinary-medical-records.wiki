@@ -74,39 +74,39 @@ docs/
 
 Standards that apply across all initiatives:
 
-- [[engineering-playbook|engineering-playbook.md]] — engineering standards and working agreements.
-- [[ux-guidelines|ux-guidelines.md]] — global UX principles.
-- [[brand-guidelines|brand-guidelines.md]] — global brand rules.
-- [[llm-benchmarks|llm-benchmarks.md]] — LLM benchmarks system explanation.
+- [engineering-playbook.md](engineering-playbook) — engineering standards and working agreements.
+- [ux-guidelines.md](ux-guidelines) — global UX principles.
+- [brand-guidelines.md](brand-guidelines) — global brand rules.
+- [llm-benchmarks.md](llm-benchmarks) — LLM benchmarks system explanation.
 
 ## Projects
 
-- [veterinary-medical-records](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records) — AI-assisted veterinary clinical records processing.
+- [veterinary-medical-records](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records) — AI-assisted veterinary clinical records processing.
 
-See [projects/README.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/README.md) for the full initiative listing.
+See [projects/README.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/README.md) for the full initiative listing.
 
 ## Evaluator first-pass (recommended, 10-15 min)
 
-1. [[README|README.md]] — Docker-first quickstart, smoke path, and repository overview.
-2. [[product-design|product-design.md]] — problem framing and intended outcomes.
-3. [[technical-design|technical-design.md]] — architecture, contracts, and invariants.
-4. [[index|ADR index]] — architecture decision records and trade-off rationale.
-5. [[ux-design|ux-design.md]] — review workflow and UX interaction guarantees.
-6. [[backend-implementation|backend-implementation.md]] and [[frontend-implementation|frontend-implementation.md]] — implementation details.
+1. [README.md](README) — Docker-first quickstart, smoke path, and repository overview.
+2. [product-design.md](product-design) — problem framing and intended outcomes.
+3. [technical-design.md](technical-design) — architecture, contracts, and invariants.
+4. [ADR index](index) — architecture decision records and trade-off rationale.
+5. [ux-design.md](ux-design) — review workflow and UX interaction guarantees.
+6. [backend-implementation.md](backend-implementation) and [frontend-implementation.md](frontend-implementation) — implementation details.
 
 ## Tooling (optional)
 
-- [metrics/llm_benchmarks/README.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/metrics/llm_benchmarks/README.md) — assistant usage benchmarks.
+- [metrics/llm_benchmarks/README.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/metrics/llm_benchmarks/README.md) — assistant usage benchmarks.
 
 ## Authority & precedence
 
 If documents conflict, resolve in this order:
 
-1. [[technical-design|technical-design.md]] — contracts and invariants
-2. [[ux-design|ux-design.md]] — interaction contract
-3. [[product-design|product-design.md]] — system meaning and governance boundary
-4. [[implementation-plan|implementation-plan.md]] — sequencing and acceptance criteria
-5. [[backend-implementation|backend-implementation.md]] and [[frontend-implementation|frontend-implementation.md]] — implementation notes
+1. [technical-design.md](technical-design) — contracts and invariants
+2. [ux-design.md](ux-design) — interaction contract
+3. [product-design.md](product-design) — system meaning and governance boundary
+4. [implementation-plan.md](implementation-plan) — sequencing and acceptance criteria
+5. [backend-implementation.md](backend-implementation) and [frontend-implementation.md](frontend-implementation) — implementation notes
 
 Shared docs (`docs/shared/*`) apply globally within their scope.
 

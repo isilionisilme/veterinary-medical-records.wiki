@@ -6,7 +6,7 @@ Human-facing, project-specific documentation hubs.
 
 ## Contents
 
-- [[veterinary-medical-records|2026-03-02 Veterinary Medical Records]] — Primary index for Veterinary Medical Records project documentation.
+- [2026-03-02 Veterinary Medical Records](veterinary-medical-records) — Primary index for Veterinary Medical Records project documentation.
 
 ## Governance
 

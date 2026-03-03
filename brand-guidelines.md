@@ -9,7 +9,7 @@ last-updated: 2026-03-02
 # Barkibu — Brand Guidelines (Project Canonical)
 
 
-**Breadcrumbs:** [[Home|Docs]] / Shared / 01-product
+**Breadcrumbs:** [Docs](Home) / Shared / 01-product
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->

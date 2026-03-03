@@ -1,6 +1,6 @@
 # Plan: Iteration 13 — Decompose AppWorkspace.tsx (custom hook extraction)
 
-> **Operational rules:** See [execution-rules.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/04-delivery/plans/completed/execution-rules.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
+> **Operational rules:** See [execution-rules.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/plans/completed/execution-rules.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Iteración:** 13
 **Rama:** `refactor/decompose-app-workspace`

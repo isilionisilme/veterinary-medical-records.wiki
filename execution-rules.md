@@ -9,7 +9,7 @@ last-updated: 2026-03-02
 # Execution Rules — Shared Operational Rules for AI Plan Execution
 
 
-**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/README.md) / veterinary-medical-records / 03-ops
+**Breadcrumbs:** [Docs](Home) / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/README.md) / veterinary-medical-records / 03-ops
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -91,7 +91,7 @@ docs/projects/veterinary-medical-records/04-delivery/plans/
 **Active plan file:** The agent attaches the relevant `PLAN_*.md` file when executing `Continúa`.
 Each plan file contains: Estado de ejecución (checkboxes), Cola de prompts, Prompt activo, and iteration-specific context.
 
-**PR Roadmap:** When a plan spans multiple PRs, it must include a `## PR Roadmap` section mapping phases to PRs. See [`ENGINEERING_PLAYBOOK.md § Plan-level PR Roadmap`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/shared/ENGINEERING_PLAYBOOK.md#plan-level-pr-roadmap) for the mandatory format.
+**PR Roadmap:** When a plan spans multiple PRs, it must include a `## PR Roadmap` section mapping phases to PRs. See [`ENGINEERING_PLAYBOOK.md § Plan-level PR Roadmap`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/shared/ENGINEERING_PLAYBOOK.md#plan-level-pr-roadmap) for the mandatory format.
 
 ---
 
@@ -198,7 +198,9 @@ If a completed step causes an issue not detected by tests:
 | "Add data-testid attributes to components" | "Merge PR" |
 | "Write ADR for architecture decision" | "Post-merge cleanup" |
 
-Operational protocol (commit, push, PR creation, merge, post-merge cleanup, branch management) is defined exclusively in this file (`EXECUTION_RULES.md`) and agents execute it automatically as part of SCOPE BOUNDARY and iteration lifecycle.
+Operational protocol (commit, push, PR creation, merge, post-merge cleanup, branch management) is defined exclusively in this file (`EXECUTION_RULES.md`).
+
+**Commit/push authorization (hard rule):** Agents may prepare commit messages and staged changes, but must not run `git commit` or `git push` unless the user explicitly requests it in the current chat.
 
 **Why:** When operational steps appear in a plan, agents treat them as tasks requiring explicit prompts and checkboxes, which conflicts with the automatic protocol in SCOPE BOUNDARY. This causes duplication, skipped protocol steps, and confusion about when to execute operational procedures.
 
@@ -417,8 +419,8 @@ Claude then records the decision, commits, prepares the implementation prompt, a
 ### "Continúa" protocol
 Each prompt includes at the end an instruction for the agent to:
 1. Mark its step as completed in **Estado de ejecución** (changing `[ ]` to `[x]`).
-2. Auto-commit with the standardized message (without asking permission, informing the user of the commit made).
-3. Stop.
+2. Propose the standardized commit message and STOP, waiting for explicit user confirmation to run `git commit`/`git push`.
+3. If the user confirms, execute commit/push and report the result.
 
 ### Next-step instructions (rule for all agents)
 On completing a step, the agent ALWAYS tells the user the next move with concrete instructions.

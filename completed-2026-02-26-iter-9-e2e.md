@@ -1,6 +1,6 @@
 # Plan: Iteration 9 — E2E testing + evaluator experience polish
 
-> **Operational rules:** See [execution-rules.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/04-delivery/plans/completed/execution-rules.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
+> **Operational rules:** See [execution-rules.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/plans/completed/execution-rules.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Rama:** `improvement/iteration-9-e2e`
 **PR:** #163 (single PR → `main`)
@@ -36,7 +36,7 @@ Post-merge Iteration 8: all files >500 LOC are modularized, backend coverage 90%
 - [ ] F15-J 🔄 — Docker healthcheck: nginx serves `/index.html` (not just TCP) (Codex) ⏭️ DEFERRED to Iter 10 (F16-I)
 - [x] F15-K 🚧 — FUTURE_IMPROVEMENTS refresh + smoke test (Claude) ✅ (Claude, 2026-02-27)
 
-**Iteration closed:** 2026-02-27. PR #163 merged (squash). Archived to [completed-iter-9-e2e.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/04-delivery/plans/completed/completed/completed-2026-02-26-iter-9-e2e.md).
+**Iteration closed:** 2026-02-27. PR #163 merged (squash). Archived to [completed-iter-9-e2e.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/plans/completed/completed/completed-2026-02-26-iter-9-e2e.md).
 
 ---
 

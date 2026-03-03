@@ -9,7 +9,7 @@ last-updated: 2026-03-02
 # LLM Benchmarks System
 
 
-**Breadcrumbs:** [[Home|Docs]] / Shared / 02-tech
+**Breadcrumbs:** [Docs](Home) / Shared / 02-tech
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->

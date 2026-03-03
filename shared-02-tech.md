@@ -6,7 +6,7 @@ Defines how the system is built.
 
 ## Contents
 
-- [[llm-benchmarks|llm-benchmarks]] — The LLM Benchmarks system measures **AI-assistant resource consumption** in projects that use GitHub Copilot (or similar LLM-based...
+- [llm-benchmarks](llm-benchmarks) — The LLM Benchmarks system measures **AI-assistant resource consumption** in projects that use GitHub Copilot (or similar LLM-based...
 
 ## Governance
 

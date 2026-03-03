@@ -1,6 +1,6 @@
 # Plan: Documentation Improvement — Wiki audit, restructure & standardization
 
-> **Operational rules:** See [EXECUTION_RULES.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/04-delivery/plans/EXECUTION_RULES.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
+> **Operational rules:** See [EXECUTION_RULES.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/plans/EXECUTION_RULES.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Rama:** `docs/documentation-refactor`
 **PR:** [#154](https://github.com/isilionisilme/veterinary-medical-records/pull/154)
@@ -58,12 +58,12 @@ The project's canonical documentation (`docs/projects/veterinary-medical-records
 
 - [x] D3-A 🚧 — Define templates per doc type (Diátaxis: tutorial, how-to, reference, explanation) · skill: `template-normalizer` (Claude) — ✅ approved 2026-03-02
 - [x] D3-B 🚧 — User approval of templates (Claude) — ✅ approved 2026-03-02
-- [x] D3-C 🔄 — Normalize existing docs to approved templates · skill: `template-normalizer` (Codex) — ✅ frontmatter + minimal structural normalization applied (2026-03-02)
-- [x] D3-D 🚧 — User validation of normalized docs (Claude) — ✅ validated & committed `c8daa6c8`, PR #184, CI green (2026-03-02)
+- [ ] D3-C 🔄 — Normalize existing docs to approved templates · skill: `template-normalizer` (Codex) — ✅ frontmatter + minimal structural normalization applied (2026-03-02)
+- [ ] D3-D 🚧 — User validation of normalized docs (Claude) — ✅ validated & committed `c8daa6c8`, PR #184, CI green (2026-03-02)
 
 ### Phase 4 — Navigation
 
-- [x] D4-A 🔄 — Build sitemap, TOCs, breadcrumbs for canonical docs · tool: `doctoc` (Codex) — ✅ `01375f23`
+- [ ] D4-A 🔄 — Build sitemap, TOCs, breadcrumbs for canonical docs · tool: `doctoc` (Codex) — ✅ `01375f23`
 - [ ] D4-B 🚧 — User validation of navigation quality (Claude)
 
 ### Phase 5 — Format and Markdown standardization

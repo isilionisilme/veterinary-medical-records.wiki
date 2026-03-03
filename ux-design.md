@@ -9,7 +9,7 @@ last-updated: 2026-03-02
 # UX Design — Project Interaction Contract
 
 
-**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/README.md) / veterinary-medical-records / 01-product
+**Breadcrumbs:** [Docs](Home) / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/README.md) / veterinary-medical-records / 01-product
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -45,7 +45,7 @@ last-updated: 2026-03-02
 This document defines the **project-specific UX and interaction design contract**
 for the Veterinary Medical Records Processing system.
 
-It complements the global UX principles defined in [[ux-guidelines|`docs/shared/01-product/ux-guidelines.md`]].
+It complements the global UX principles defined in [`docs/shared/01-product/ux-guidelines.md`](ux-guidelines).
 
 All UI and interaction decisions for this project must comply with this document.
 If a design choice conflicts with these rules, it must be reconsidered.
@@ -223,7 +223,7 @@ Layout note:
 
 Schema-aware rendering mode (deterministic):
 - Medical Record MVP panel uses a single canonical structured contract (non-versioned).
-- Render the fixed section order above, with **Visitas** sourced from `visits[]` (per [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/01-product/technical-design.md), Appendix D9).
+- Render the fixed section order above, with **Visitas** sourced from `visits[]` (per [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/01-product/technical-design.md), Appendix D9).
 - Required document-level placeholders (for example NHC when missing) are driven by `medical_record_view.field_slots[]` in Appendix D9, not by UI hardcoding.
 - No heuristics grouping in UI; grouping comes from `visits[]` in the canonical contract.
 
@@ -289,7 +289,7 @@ Empty states (deterministic):
 
 Otros campos detectados:
 - This section is a contract-driven bucket for explicit unmapped/other items only; no UI-side classification.
-- If the contract does not expose an explicit unmapped bucket (for example `unmapped_fields[]` / `other_fields[]`), implementation is blocked until technical alignment is defined in [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d3-template-normalization/docs/projects/veterinary-medical-records/01-product/technical-design.md).
+- If the contract does not expose an explicit unmapped bucket (for example `unmapped_fields[]` / `other_fields[]`), implementation is blocked until technical alignment is defined in [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/01-product/technical-design.md).
 
 Información del informe:
 - This section is always rendered as the final block.
@@ -415,4 +415,4 @@ It does not define:
 - learning mechanisms.
 
 If a UX decision cannot be resolved using this document and
-[[ux-guidelines|`docs/shared/01-product/ux-guidelines.md`]], it must be escalated to Product Design.
+[`docs/shared/01-product/ux-guidelines.md`](ux-guidelines), it must be escalated to Product Design.
