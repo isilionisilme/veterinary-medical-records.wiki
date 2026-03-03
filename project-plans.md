@@ -14,6 +14,7 @@
 Documents in this section without a sub-category.
 
 - [[plan-2026-02-28-docs-improvement|plan-2026-02-28-docs-improvement]]
+- [[plan-2026-03-03-scripts-reorg-v2|plan-2026-03-03-scripts-reorg-v2]]
 
 ### completed
 
