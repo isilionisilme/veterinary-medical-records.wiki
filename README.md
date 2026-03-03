@@ -30,7 +30,7 @@ Stop:
 - `docker compose down`
 
 Scope and sequencing source of truth:
-- [[`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`|implementation-plan]]
+- [[implementation-plan|`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`]]
 
 ---
 
@@ -60,11 +60,11 @@ This project explores an approach that assists veterinarians during document rev
 
 - `backend/` — FastAPI API + persistence (SQLite + filesystem) + tests
 - `frontend/` — React app for document upload/list/review flows
-- [`docs/`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs) — authoritative documentation (start at [[`docs/README.md`|Home]])
+- [`docs/`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs) — authoritative documentation (start at [[Home|`docs/README.md`]])
 
 ## Architecture at a glance
 
-For a visual overview with Mermaid diagram, see [[**architecture.md**|architecture]].
+For a visual overview with Mermaid diagram, see [[architecture|**architecture.md**]].
 
 - Architectural style: modular monolith with clear application/domain/infrastructure boundaries.
 - Backend pattern: ports-and-adapters with explicit use cases and append-only review/processing artifacts.
@@ -72,16 +72,16 @@ For a visual overview with Mermaid diagram, see [[**architecture.md**|architectu
 - Runtime model: Docker-first local environment with deterministic evaluation mode and optional dev overlay.
 
 Key design references:
-- [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]]
-- [[`docs/projects/veterinary-medical-records/01-product/product-design.md`|product-design]]
-- [[`docs/projects/veterinary-medical-records/01-product/ux-design.md`|ux-design]]
+- [[technical-design|`docs/projects/veterinary-medical-records/02-tech/technical-design.md`]]
+- [[product-design|`docs/projects/veterinary-medical-records/01-product/product-design.md`]]
+- [[ux-design|`docs/projects/veterinary-medical-records/01-product/ux-design.md`]]
 
 Key technical decisions (ADRs):
-- [[`docs/projects/veterinary-medical-records/02-tech/adr/ADR-ARCH-0001-modular-monolith.md`|ADR-ARCH-0001-modular-monolith]] — modular monolith over microservices.
-- [[`docs/projects/veterinary-medical-records/02-tech/adr/ADR-ARCH-0002-sqlite-database.md`|ADR-ARCH-0002-sqlite-database]] — SQLite trade-offs and PostgreSQL migration path.
-- [[`docs/projects/veterinary-medical-records/02-tech/adr/ADR-ARCH-0003-raw-sql-repository-pattern.md`|ADR-ARCH-0003-raw-sql-repository-pattern]] — raw SQL + repository pattern, no ORM.
-- [[`docs/projects/veterinary-medical-records/02-tech/adr/ADR-ARCH-0004-in-process-async-processing.md`|ADR-ARCH-0004-in-process-async-processing]] — in-process async scheduler over external queue.
-- ADR index: [[`docs/projects/veterinary-medical-records/02-tech/adr/index.md`|index]]
+- [[ADR-ARCH-0001-modular-monolith|`docs/projects/veterinary-medical-records/02-tech/adr/ADR-ARCH-0001-modular-monolith.md`]] — modular monolith over microservices.
+- [[ADR-ARCH-0002-sqlite-database|`docs/projects/veterinary-medical-records/02-tech/adr/ADR-ARCH-0002-sqlite-database.md`]] — SQLite trade-offs and PostgreSQL migration path.
+- [[ADR-ARCH-0003-raw-sql-repository-pattern|`docs/projects/veterinary-medical-records/02-tech/adr/ADR-ARCH-0003-raw-sql-repository-pattern.md`]] — raw SQL + repository pattern, no ORM.
+- [[ADR-ARCH-0004-in-process-async-processing|`docs/projects/veterinary-medical-records/02-tech/adr/ADR-ARCH-0004-in-process-async-processing.md`]] — in-process async scheduler over external queue.
+- ADR index: [[index|`docs/projects/veterinary-medical-records/02-tech/adr/index.md`]]
 
 ---
 
@@ -91,48 +91,48 @@ The repository documentation is intentionally split by audience and purpose.
 
 Start here:
 
-📄 **[[`docs/README.md`|Home]]** — reading order + document authority.
+📄 **[[Home|`docs/README.md`]]** — reading order + document authority.
 
 ---
 
 ### Project documentation (authoritative)
 
-📄 **[[`docs/projects/veterinary-medical-records/01-product/product-design.md`|product-design]]**  
+📄 **[[product-design|`docs/projects/veterinary-medical-records/01-product/product-design.md`]]**  
 Product intent + semantics summary (with canonical Google Doc link).
 
 ---
 
-📄 **[[`docs/projects/veterinary-medical-records/01-product/ux-design.md`|ux-design]]**  
+📄 **[[ux-design|`docs/projects/veterinary-medical-records/01-product/ux-design.md`]]**  
 UX interaction contract (roles, workflow guarantees, confidence UX rules).
 
-📄 **[[`docs/shared/01-product/brand-guidelines.md`|brand-guidelines]]**  
+📄 **[[brand-guidelines|`docs/shared/01-product/brand-guidelines.md`]]**  
 Visual identity and tone of user-facing copy.
 
-📄 **[[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]]**  
+📄 **[[technical-design|`docs/projects/veterinary-medical-records/02-tech/technical-design.md`]]**  
 Architecture + invariants + authoritative contracts (endpoint map, error semantics, state rules, schemas).
 
 ---
 
-📄 **[[`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`|implementation-plan]]**  
+📄 **[[implementation-plan|`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`]]**  
 Scope + story order + acceptance criteria.
 
-📄 **[[`docs/projects/veterinary-medical-records/02-tech/backend-implementation.md`|backend-implementation]]**  
+📄 **[[backend-implementation|`docs/projects/veterinary-medical-records/02-tech/backend-implementation.md`]]**  
 Backend implementation details (“how”).
 
-📄 **[[`docs/projects/veterinary-medical-records/02-tech/frontend-implementation.md`|frontend-implementation]]**  
+📄 **[[frontend-implementation|`docs/projects/veterinary-medical-records/02-tech/frontend-implementation.md`]]**  
 Frontend implementation details (“how”).
 
 ---
 
 ### Shared engineering rules
 
-📄 **[`AGENTS.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/AGENTS.md)**  
+📄 **[`AGENTS.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/AGENTS.md)**  
 Canonical AI assistant entrypoint for this repo.
 
-📄 **[[`docs/shared/03-ops/engineering-playbook.md`|engineering-playbook]]**  
+📄 **[[engineering-playbook|`docs/shared/03-ops/engineering-playbook.md`]]**  
 Engineering standards for implementation and changes.
 
-📄 **[[`docs/shared/01-product/ux-guidelines.md`|ux-guidelines]]**  
+📄 **[[ux-guidelines|`docs/shared/01-product/ux-guidelines.md`]]**  
 Shared UX principles referenced by project UX design.
 
 ---
@@ -144,12 +144,12 @@ Shared UX principles referenced by project UX design.
 
 ### Delivery evidence and audit trail
 
-- **Delivery summary (start here):** [[`docs/projects/veterinary-medical-records/04-delivery/delivery-summary.md`|delivery-summary]]
-- 12-factor architecture audit: [[`docs/projects/veterinary-medical-records/99-archive/12-factor-audit.md`|12-factor-audit]]
-- Maintainability/codebase audit: [[`docs/projects/veterinary-medical-records/99-archive/codebase-audit.md`|codebase-audit]]
-- Iterative execution log and decisions: [[`docs/projects/veterinary-medical-records/04-delivery/implementation-history.md`|implementation-history]]
-- Future roadmap (2/4/8 weeks): [[`docs/projects/veterinary-medical-records/04-delivery/future-improvements.md`|future-improvements]]
-- Project ADR index: [[`docs/projects/veterinary-medical-records/02-tech/adr/index.md`|index]]
+- **Delivery summary (start here):** [[delivery-summary|`docs/projects/veterinary-medical-records/04-delivery/delivery-summary.md`]]
+- 12-factor architecture audit: [[12-factor-audit|`docs/projects/veterinary-medical-records/99-archive/12-factor-audit.md`]]
+- Maintainability/codebase audit: [[codebase-audit|`docs/projects/veterinary-medical-records/99-archive/codebase-audit.md`]]
+- Iterative execution log and decisions: [[implementation-history|`docs/projects/veterinary-medical-records/04-delivery/implementation-history.md`]]
+- Future roadmap (2/4/8 weeks): [[future-improvements|`docs/projects/veterinary-medical-records/04-delivery/future-improvements.md`]]
+- Project ADR index: [[index|`docs/projects/veterinary-medical-records/02-tech/adr/index.md`]]
 
 ---
 
@@ -234,38 +234,46 @@ npx playwright test --ui
 
 **Specs:** `app-loads`, `upload-smoke`, `review-flow`, `edit-flow`, `mark-reviewed` — see `frontend/e2e/`.
 
-### Local quality gates (before pushing)
+### Local quality gates (3 levels)
 
 > **Prerequisite:** install dev tooling once per venv:
 > `pip install -r requirements-dev.txt`
 
-- Backend lint: `ruff check .`
-- Backend format check: `ruff format --check .`
-- Backend tests: `python -m pytest --tb=short -q`
-- Frontend tests: `cd frontend && npm test`
-- Frontend lint/types: `cd frontend && npm run lint`
-- Frontend format check: `cd frontend && npm run format:check`
-- Optional pre-commit hook run: `pre-commit run --all-files`
+Use the preflight scripts by level:
 
-### Optional local pre-push gate (recommended)
+- **L1 — Quick (before commit):**
+  - PowerShell: `./scripts/test-L1.ps1`
+  - Windows launcher: `scripts\test-L1.bat`
+- **L2 — Push (before every push):**
+  - PowerShell: `./scripts/test-L2.ps1`
+  - Windows launcher: `scripts\test-L2.bat`
+  - Frontend checks run only for frontend-impact changes by default.
+- **L3 — Full (before PR create/update and before merge):**
+  - PowerShell: `./scripts/test-L3.ps1`
+  - Windows launcher: `scripts\test-L3.bat`
+  - Path-scoped by default; use `-ForceFull` to run full backend/frontend/docker scope.
+  - Before merge to `main`, run with `-ForceFull` whenever the diff is relevant.
+  - Relevant change for this rule: touches `backend/**`, `frontend/**`, `shared/**`, docker files/compose, root/frontend package manifests, or `backend/app/main.py`, `backend/app/config.py`, `backend/app/settings.py`, `.env.example`.
 
-To reduce invalid commits reaching PR checks, install the repository pre-push hook:
+Optional arguments:
+- `-BaseRef main` (default for all levels)
+- `-SkipDocker` (push/full)
+- `-SkipE2E` (full)
+- `-ForceFrontend` (push/full)
+- `-ForceFull` (full)
 
-- PowerShell (Windows): `./scripts/install-pre-push-hook.ps1`
+### Hooks installation (recommended)
 
-What it does:
+Install local hooks so the correct level runs automatically at the correct moment:
 
-- Runs scoped checks based on changed paths vs upstream:
-  - Backend changes: `python -m pytest backend/tests/unit -q -o addopts=""`
-  - Frontend changes: `npm --prefix frontend run lint` and `npm --prefix frontend run test`
-  - Docs changes: `npm run docs:lint` and `npm run docs:format:check`
-- Blocks `git push` if any command fails.
+- Pre-commit quick gate: `./scripts/install-pre-commit-hook.ps1`
+- Pre-push gate: `./scripts/install-pre-push-hook.ps1`
 
 Files:
-
-- Hook entrypoint: `.githooks/pre-push`
-- Gate logic: `scripts/pre_push_quality_gate.py`
-- Installer: `scripts/install-pre-push-hook.ps1`
+- Hook entrypoints: `.githooks/pre-commit`, `.githooks/pre-push`
+- Core runner: `scripts/preflight-ci-local.ps1`
+- Level wrappers: `scripts/test-L1.ps1`, `scripts/test-L2.ps1`, `scripts/test-L3.ps1`
+- Legacy aliases (backward compatible): `scripts/preflight-quick.ps1`, `scripts/preflight-push.ps1`, `scripts/preflight-full.ps1`
 
 ### Administrative commands
 
@@ -329,7 +337,7 @@ Confidence policy:
 - `VET_RECORDS_CONFIDENCE_LOW_MAX`
 - `VET_RECORDS_CONFIDENCE_MID_MAX`
 
-For backend configuration and local runtime details, see [[`docs/projects/veterinary-medical-records/02-tech/backend-implementation.md`|backend-implementation]].
+For backend configuration and local runtime details, see [[backend-implementation|`docs/projects/veterinary-medical-records/02-tech/backend-implementation.md`]].
 
 ---
 

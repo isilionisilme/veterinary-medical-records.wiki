@@ -1,31 +1,4 @@
----
-title: "UX Guidelines — Shared Principles"
-type: explanation
-status: active
-audience: all
-last-updated: 2026-03-02
----
-
 # UX Guidelines — Shared Principles
-
-
-**Breadcrumbs:** [[Docs|Home]] / Shared / 01-product
-
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-
-- [Scope and Authority](#scope-and-authority)
-- [Core UX Principles](#core-ux-principles)
-- [Human-in-the-Loop (Shared Principle)](#human-in-the-loop-shared-principle)
-- [Confidence & Uncertainty (Shared Principle)](#confidence--uncertainty-shared-principle)
-- [Accessibility & Usability](#accessibility--usability)
-- [Role-Specific Workflows](#role-specific-workflows)
-- [Governance & Review (Shared Boundary)](#governance--review-shared-boundary)
-- [Delegation Rule (Mandatory)](#delegation-rule-mandatory)
-- [Final Rule](#final-rule)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 This document defines the **global UX principles and interaction guidelines**
 that apply to **all products and initiatives** developed at Barkibu.
@@ -34,7 +7,7 @@ It is **project-agnostic** and must not contain product- or initiative-specific
 flows, behaviors, roles, or domain assumptions.
 
 If any UX decision depends on product context, it must be defined in the
-corresponding **project-level UX document** (e.g. [[`docs/projects/veterinary-medical-records/01-product/ux-design.md`|ux-design]]).
+corresponding **project-level UX document** (e.g. [[ux-design|`docs/projects/veterinary-medical-records/01-product/ux-design.md`]]).
 
 ---
 
@@ -155,7 +128,7 @@ For any UX decision that depends on:
 - Review, learning, or governance workflows
 
 This document **must defer** to the corresponding project-level UX document
-(e.g. [[`docs/projects/veterinary-medical-records/01-product/ux-design.md`|ux-design]]).
+(e.g. [[ux-design|`docs/projects/veterinary-medical-records/01-product/ux-design.md`]]).
 
 If no such document exists, **STOP and ask** before inventing UX behavior.
 
