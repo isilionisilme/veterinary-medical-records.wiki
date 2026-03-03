@@ -24,4 +24,5 @@ Documents in this section without a sub-category.
 Stores active implementation plans.
 
 - [[plan-2026-02-28-docs-improvement|plan-2026-02-28-docs-improvement]]
+- [[PLAN-2026-03-02-GOLDEN-LOOP-CLINIC-NAME|PLAN_2026-03-02_GOLDEN-LOOP-CLINIC-NAME]]
 
