@@ -28,3 +28,4 @@ Stores completed plan records.
 - [[completed-iter-6|completed-iter-6]]
 - [[completed-iter-7|completed-iter-7]]
 - [[completed-iter-8|completed-iter-8]]
+- [[plan-2026-03-03-scripts-reorg-v2|plan-2026-03-03-scripts-reorg-v2]]
