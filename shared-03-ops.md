@@ -6,7 +6,7 @@ Defines how we operate and validate quality.
 
 ## Contents
 
-- [engineering-playbook](engineering-playbook) — **Purpose** These guidelines define the **mandatory engineering standards** for this project. They apply to **all approved...
+- [[engineering-playbook|engineering-playbook]] — **Purpose** These guidelines define the **mandatory engineering standards** for this project. They apply to **all approved...
 
 ## Governance
 

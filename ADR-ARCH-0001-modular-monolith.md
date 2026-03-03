@@ -77,6 +77,6 @@ This yields strong architectural clarity while avoiding premature distributed-sy
 - `docker-compose.yml`
 
 ## Related Decisions
-- [ADR-ARCH-0002: SQLite as Primary Database](ADR-ARCH-0002-sqlite-database)
-- [ADR-ARCH-0003: Raw SQL with Repository Pattern](ADR-ARCH-0003-raw-sql-repository-pattern)
-- [ADR-ARCH-0004: In-Process Async Processing](ADR-ARCH-0004-in-process-async-processing)
+- [[ADR-ARCH-0002: SQLite as Primary Database|ADR-ARCH-0002-sqlite-database]]
+- [[ADR-ARCH-0003: Raw SQL with Repository Pattern|ADR-ARCH-0003-raw-sql-repository-pattern]]
+- [[ADR-ARCH-0004: In-Process Async Processing|ADR-ARCH-0004-in-process-async-processing]]

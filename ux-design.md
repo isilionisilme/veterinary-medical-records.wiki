@@ -9,7 +9,7 @@ last-updated: 2026-03-02
 # UX Design — Project Interaction Contract
 
 
-**Breadcrumbs:** [Docs](Home) / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/README.md) / veterinary-medical-records / 01-product
+**Breadcrumbs:** [[Docs|Home]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/README.md) / veterinary-medical-records / 01-product
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -45,7 +45,7 @@ last-updated: 2026-03-02
 This document defines the **project-specific UX and interaction design contract**
 for the Veterinary Medical Records Processing system.
 
-It complements the global UX principles defined in [`docs/shared/01-product/ux-guidelines.md`](ux-guidelines).
+It complements the global UX principles defined in [[`docs/shared/01-product/ux-guidelines.md`|ux-guidelines]].
 
 All UI and interaction decisions for this project must comply with this document.
 If a design choice conflicts with these rules, it must be reconsidered.
@@ -415,4 +415,4 @@ It does not define:
 - learning mechanisms.
 
 If a UX decision cannot be resolved using this document and
-[`docs/shared/01-product/ux-guidelines.md`](ux-guidelines), it must be escalated to Product Design.
+[[`docs/shared/01-product/ux-guidelines.md`|ux-guidelines]], it must be escalated to Product Design.

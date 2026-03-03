@@ -9,7 +9,7 @@ last-updated: 2026-03-02
 # UX Guidelines — Shared Principles
 
 
-**Breadcrumbs:** [Docs](Home) / Shared / 01-product
+**Breadcrumbs:** [[Docs|Home]] / Shared / 01-product
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -34,7 +34,7 @@ It is **project-agnostic** and must not contain product- or initiative-specific
 flows, behaviors, roles, or domain assumptions.
 
 If any UX decision depends on product context, it must be defined in the
-corresponding **project-level UX document** (e.g. [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](ux-design)).
+corresponding **project-level UX document** (e.g. [[`docs/projects/veterinary-medical-records/01-product/ux-design.md`|ux-design]]).
 
 ---
 
@@ -155,7 +155,7 @@ For any UX decision that depends on:
 - Review, learning, or governance workflows
 
 This document **must defer** to the corresponding project-level UX document
-(e.g. [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](ux-design)).
+(e.g. [[`docs/projects/veterinary-medical-records/01-product/ux-design.md`|ux-design]]).
 
 If no such document exists, **STOP and ask** before inventing UX behavior.
 

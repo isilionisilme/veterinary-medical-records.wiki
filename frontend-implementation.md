@@ -9,7 +9,7 @@ last-updated: 2026-03-02
 # Frontend Implementation Notes
 
 
-**Breadcrumbs:** [Docs](Home) / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/README.md) / veterinary-medical-records / 02-tech
+**Breadcrumbs:** [[Docs|Home]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/README.md) / veterinary-medical-records / 02-tech
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -183,7 +183,7 @@ PDF.js must be configured with an explicit worker (required for production build
 In Vite, use a worker URL import and assign it to `GlobalWorkerOptions.workerSrc`.
 
 ### Paging and navigation rules
-- Evidence `page` values are **1-based** (as defined in [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design)). Keep viewer navigation 1-based.
+- Evidence `page` values are **1-based** (as defined in [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]]). Keep viewer navigation 1-based.
 - "Next" / "Previous" scroll within the viewer's scroll container only (no global page scroll hijacking).
 - Track active page based on scroll position (IntersectionObserver), keeping the page index in sync with what is visible.
 - Show placeholders while a page is loading/rendering; empty/blank content must be treated as a normal transient state.
@@ -275,8 +275,8 @@ No frontend logic may interpret confidence as correctness or validation.
 Server state is managed exclusively via **TanStack Query**.
 
 ### Contract authority (backend)
-- Endpoint paths, payload shapes, and error semantics are owned by [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) (Appendix B3/B3.2).
-- This document references contracts for implementation convenience only; if any conflict exists, [`technical-design.md`](technical-design) wins.
+- Endpoint paths, payload shapes, and error semantics are owned by [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] (Appendix B3/B3.2).
+- This document references contracts for implementation convenience only; if any conflict exists, [[`technical-design.md`|technical-design]] wins.
 
 ### Error handling (authoritative rule)
 The frontend MUST branch on `error_code` (and optional `details.reason`) only.

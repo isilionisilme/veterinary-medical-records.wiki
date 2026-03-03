@@ -9,7 +9,7 @@ last-updated: 2026-03-02
 # Copilot Usage Metrics — veterinary-medical-records
 
 
-**Breadcrumbs:** [Docs](Home) / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/README.md) / veterinary-medical-records / 04-delivery
+**Breadcrumbs:** [[Docs|Home]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/README.md) / veterinary-medical-records / 04-delivery
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->

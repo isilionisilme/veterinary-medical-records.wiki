@@ -30,7 +30,7 @@ Stop:
 - `docker compose down`
 
 Scope and sequencing source of truth:
-- [`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](implementation-plan)
+- [[`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`|implementation-plan]]
 
 ---
 
@@ -60,11 +60,11 @@ This project explores an approach that assists veterinarians during document rev
 
 - `backend/` — FastAPI API + persistence (SQLite + filesystem) + tests
 - `frontend/` — React app for document upload/list/review flows
-- [`docs/`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs) — authoritative documentation (start at [`docs/README.md`](Home))
+- [`docs/`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs) — authoritative documentation (start at [[`docs/README.md`|Home]])
 
 ## Architecture at a glance
 
-For a visual overview with Mermaid diagram, see [**architecture.md**](architecture).
+For a visual overview with Mermaid diagram, see [[**architecture.md**|architecture]].
 
 - Architectural style: modular monolith with clear application/domain/infrastructure boundaries.
 - Backend pattern: ports-and-adapters with explicit use cases and append-only review/processing artifacts.
@@ -72,16 +72,16 @@ For a visual overview with Mermaid diagram, see [**architecture.md**](architectu
 - Runtime model: Docker-first local environment with deterministic evaluation mode and optional dev overlay.
 
 Key design references:
-- [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design)
-- [`docs/projects/veterinary-medical-records/01-product/product-design.md`](product-design)
-- [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](ux-design)
+- [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]]
+- [[`docs/projects/veterinary-medical-records/01-product/product-design.md`|product-design]]
+- [[`docs/projects/veterinary-medical-records/01-product/ux-design.md`|ux-design]]
 
 Key technical decisions (ADRs):
-- [`docs/projects/veterinary-medical-records/02-tech/adr/ADR-ARCH-0001-modular-monolith.md`](ADR-ARCH-0001-modular-monolith) — modular monolith over microservices.
-- [`docs/projects/veterinary-medical-records/02-tech/adr/ADR-ARCH-0002-sqlite-database.md`](ADR-ARCH-0002-sqlite-database) — SQLite trade-offs and PostgreSQL migration path.
-- [`docs/projects/veterinary-medical-records/02-tech/adr/ADR-ARCH-0003-raw-sql-repository-pattern.md`](ADR-ARCH-0003-raw-sql-repository-pattern) — raw SQL + repository pattern, no ORM.
-- [`docs/projects/veterinary-medical-records/02-tech/adr/ADR-ARCH-0004-in-process-async-processing.md`](ADR-ARCH-0004-in-process-async-processing) — in-process async scheduler over external queue.
-- ADR index: [`docs/projects/veterinary-medical-records/02-tech/adr/index.md`](index)
+- [[`docs/projects/veterinary-medical-records/02-tech/adr/ADR-ARCH-0001-modular-monolith.md`|ADR-ARCH-0001-modular-monolith]] — modular monolith over microservices.
+- [[`docs/projects/veterinary-medical-records/02-tech/adr/ADR-ARCH-0002-sqlite-database.md`|ADR-ARCH-0002-sqlite-database]] — SQLite trade-offs and PostgreSQL migration path.
+- [[`docs/projects/veterinary-medical-records/02-tech/adr/ADR-ARCH-0003-raw-sql-repository-pattern.md`|ADR-ARCH-0003-raw-sql-repository-pattern]] — raw SQL + repository pattern, no ORM.
+- [[`docs/projects/veterinary-medical-records/02-tech/adr/ADR-ARCH-0004-in-process-async-processing.md`|ADR-ARCH-0004-in-process-async-processing]] — in-process async scheduler over external queue.
+- ADR index: [[`docs/projects/veterinary-medical-records/02-tech/adr/index.md`|index]]
 
 ---
 
@@ -91,35 +91,35 @@ The repository documentation is intentionally split by audience and purpose.
 
 Start here:
 
-📄 **[`docs/README.md`](Home)** — reading order + document authority.
+📄 **[[`docs/README.md`|Home]]** — reading order + document authority.
 
 ---
 
 ### Project documentation (authoritative)
 
-📄 **[`docs/projects/veterinary-medical-records/01-product/product-design.md`](product-design)**  
+📄 **[[`docs/projects/veterinary-medical-records/01-product/product-design.md`|product-design]]**  
 Product intent + semantics summary (with canonical Google Doc link).
 
 ---
 
-📄 **[`docs/projects/veterinary-medical-records/01-product/ux-design.md`](ux-design)**  
+📄 **[[`docs/projects/veterinary-medical-records/01-product/ux-design.md`|ux-design]]**  
 UX interaction contract (roles, workflow guarantees, confidence UX rules).
 
-📄 **[`docs/shared/01-product/brand-guidelines.md`](brand-guidelines)**  
+📄 **[[`docs/shared/01-product/brand-guidelines.md`|brand-guidelines]]**  
 Visual identity and tone of user-facing copy.
 
-📄 **[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design)**  
+📄 **[[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]]**  
 Architecture + invariants + authoritative contracts (endpoint map, error semantics, state rules, schemas).
 
 ---
 
-📄 **[`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](implementation-plan)**  
+📄 **[[`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`|implementation-plan]]**  
 Scope + story order + acceptance criteria.
 
-📄 **[`docs/projects/veterinary-medical-records/02-tech/backend-implementation.md`](backend-implementation)**  
+📄 **[[`docs/projects/veterinary-medical-records/02-tech/backend-implementation.md`|backend-implementation]]**  
 Backend implementation details (“how”).
 
-📄 **[`docs/projects/veterinary-medical-records/02-tech/frontend-implementation.md`](frontend-implementation)**  
+📄 **[[`docs/projects/veterinary-medical-records/02-tech/frontend-implementation.md`|frontend-implementation]]**  
 Frontend implementation details (“how”).
 
 ---
@@ -129,10 +129,10 @@ Frontend implementation details (“how”).
 📄 **[`AGENTS.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/AGENTS.md)**  
 Canonical AI assistant entrypoint for this repo.
 
-📄 **[`docs/shared/03-ops/engineering-playbook.md`](engineering-playbook)**  
+📄 **[[`docs/shared/03-ops/engineering-playbook.md`|engineering-playbook]]**  
 Engineering standards for implementation and changes.
 
-📄 **[`docs/shared/01-product/ux-guidelines.md`](ux-guidelines)**  
+📄 **[[`docs/shared/01-product/ux-guidelines.md`|ux-guidelines]]**  
 Shared UX principles referenced by project UX design.
 
 ---
@@ -144,12 +144,12 @@ Shared UX principles referenced by project UX design.
 
 ### Delivery evidence and audit trail
 
-- **Delivery summary (start here):** [`docs/projects/veterinary-medical-records/04-delivery/delivery-summary.md`](delivery-summary)
-- 12-factor architecture audit: [`docs/projects/veterinary-medical-records/99-archive/12-factor-audit.md`](12-factor-audit)
-- Maintainability/codebase audit: [`docs/projects/veterinary-medical-records/99-archive/codebase-audit.md`](codebase-audit)
-- Iterative execution log and decisions: [`docs/projects/veterinary-medical-records/04-delivery/implementation-history.md`](implementation-history)
-- Future roadmap (2/4/8 weeks): [`docs/projects/veterinary-medical-records/04-delivery/future-improvements.md`](future-improvements)
-- Project ADR index: [`docs/projects/veterinary-medical-records/02-tech/adr/index.md`](index)
+- **Delivery summary (start here):** [[`docs/projects/veterinary-medical-records/04-delivery/delivery-summary.md`|delivery-summary]]
+- 12-factor architecture audit: [[`docs/projects/veterinary-medical-records/99-archive/12-factor-audit.md`|12-factor-audit]]
+- Maintainability/codebase audit: [[`docs/projects/veterinary-medical-records/99-archive/codebase-audit.md`|codebase-audit]]
+- Iterative execution log and decisions: [[`docs/projects/veterinary-medical-records/04-delivery/implementation-history.md`|implementation-history]]
+- Future roadmap (2/4/8 weeks): [[`docs/projects/veterinary-medical-records/04-delivery/future-improvements.md`|future-improvements]]
+- Project ADR index: [[`docs/projects/veterinary-medical-records/02-tech/adr/index.md`|index]]
 
 ---
 
@@ -329,7 +329,7 @@ Confidence policy:
 - `VET_RECORDS_CONFIDENCE_LOW_MAX`
 - `VET_RECORDS_CONFIDENCE_MID_MAX`
 
-For backend configuration and local runtime details, see [`docs/projects/veterinary-medical-records/02-tech/backend-implementation.md`](backend-implementation).
+For backend configuration and local runtime details, see [[`docs/projects/veterinary-medical-records/02-tech/backend-implementation.md`|backend-implementation]].
 
 ---
 

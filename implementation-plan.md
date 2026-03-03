@@ -8,7 +8,7 @@ last-updated: 2026-03-02
 
 # Note for readers:
 
-**Breadcrumbs:** [Docs](Home) / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/README.md) / veterinary-medical-records / 04-delivery
+**Breadcrumbs:** [[Docs|Home]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/README.md) / veterinary-medical-records / 04-delivery
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -560,7 +560,7 @@ As a developer, I want an API endpoint that accepts and persists a document so t
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -593,7 +593,7 @@ As a user, I want to see the current status of a document so that I understand i
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -625,7 +625,7 @@ As a user, I want to download and preview the original uploaded document so that
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -656,7 +656,7 @@ As a user, I want to list uploaded documents and see their status so that I can 
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -694,7 +694,7 @@ As a veterinarian, I want uploaded PDF documents to be processed automatically s
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -719,9 +719,9 @@ As a veterinarian, I want to upload medical documents through a proper applicati
 - Does not add preview/rendering, raw-text visibility, or review/edit experiences.
 
 **Authoritative References**
-- UX: Global upload experience and feedback heuristics: [`docs/shared/01-product/ux-guidelines.md`](ux-guidelines)
+- UX: Global upload experience and feedback heuristics: [[`docs/shared/01-product/ux-guidelines.md`|ux-guidelines]]
 - UX: Project interaction contract: [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md) Sections 1–4
-- UX: User-facing copy tone: [`docs/shared/01-product/brand-guidelines.md`](brand-guidelines)
+- UX: User-facing copy tone: [[`docs/shared/01-product/brand-guidelines.md`|brand-guidelines]]
 - Tech: API contract consumed by the UI: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B3/B3.2
 
 **Test Expectations**
@@ -733,7 +733,7 @@ As a veterinarian, I want to upload medical documents through a proper applicati
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -764,7 +764,7 @@ As a veterinarian, I want to see the processing history of a document so that I 
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -795,7 +795,7 @@ As a veterinarian, I want to view the raw text extracted from a document so that
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -833,7 +833,7 @@ As a veterinarian, I want to review the system’s interpretation while viewing 
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -902,7 +902,7 @@ As a veterinarian reviewer, I want to mark a document as reviewed and unmark it 
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -944,7 +944,7 @@ As a veterinarian, I want to quickly narrow down structured fields using search 
 **Authoritative References**
 - Product: Canonical field authority and order: [`docs/projects/veterinary-medical-records/01-product/product-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/product-design.md) section **Global Schema (Canonical Field List)**.
 - UX: Review rendering baseline and deterministic missing/empty behavior: [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md) section **Review UI Rendering Rules (Global Schema Template)**.
-- Brand: UI controls and visual consistency: [`docs/shared/01-product/brand-guidelines.md`](brand-guidelines).
+- Brand: UI controls and visual consistency: [[`docs/shared/01-product/brand-guidelines.md`|brand-guidelines]].
 - Frontend context: review rendering backbone: [`docs/projects/veterinary-medical-records/02-tech/frontend-implementation.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/frontend-implementation.md) section **Review Rendering Backbone (Global Schema)**.
 
 **Test Expectations**
@@ -956,7 +956,7 @@ As a veterinarian, I want to quickly narrow down structured fields using search 
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -1019,7 +1019,7 @@ As a veterinarian reviewer, I want to resize the PDF and structured-data panels 
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -1057,8 +1057,8 @@ Introduce a minimal, consistent UI foundation to prevent ad-hoc styling and enab
 
 **Authoritative References**
 - UX: Review interaction contract and confidence behavior: [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md) Sections 2–4 and section **Review UI Rendering Rules (Global Schema Template)**.
-- Shared UX boundaries: [`docs/shared/01-product/ux-guidelines.md`](ux-guidelines).
-- Brand constraints and tokenization requirement: [`docs/shared/01-product/brand-guidelines.md`](brand-guidelines).
+- Shared UX boundaries: [[`docs/shared/01-product/ux-guidelines.md`|ux-guidelines]].
+- Brand constraints and tokenization requirement: [[`docs/shared/01-product/brand-guidelines.md`|brand-guidelines]].
 - Design system implementation contract: [`docs/projects/veterinary-medical-records/01-product/design-system.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/design-system.md).
 
 **Test Expectations**
@@ -1110,7 +1110,7 @@ As a veterinarian, I want to edit structured information extracted from a docume
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -1142,7 +1142,7 @@ As a veterinarian, I want the system to record my normal corrections as append-o
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -1225,7 +1225,7 @@ As a veterinarian, I want to change the detected language of a document so that 
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -1265,7 +1265,7 @@ As a veterinarian, I want the review view to always use the full Global Schema t
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -1579,7 +1579,7 @@ As a veterinarian, I want confidence dots/colors in the review UI to reflect map
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -1636,7 +1636,7 @@ As a veterinarian, I want to understand why a field confidence looks the way it 
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -1666,7 +1666,7 @@ As a reviewer, I want to review aggregated pending structural changes so that I 
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -1695,7 +1695,7 @@ As a reviewer, I want to filter and prioritize pending structural changes so I c
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -1727,7 +1727,7 @@ As a reviewer, I want to approve structural changes so that future interpretatio
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -1757,7 +1757,7 @@ As a reviewer, I want to reject or defer structural changes so that unsafe or lo
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -1787,7 +1787,7 @@ As a reviewer, I want stricter handling for critical structural changes so that 
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -1816,7 +1816,7 @@ As a reviewer, I want to see an audit trail of schema governance decisions so th
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -1855,7 +1855,7 @@ As a user, I want to upload, access, and process DOCX documents so that the same
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -1895,7 +1895,7 @@ As a user, I want to upload, access, and process image documents so that scans a
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -1939,7 +1939,7 @@ As a user, I want optional OCR support for scanned records so that documents wit
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -1960,7 +1960,7 @@ As a user, I want document names to be more readable in the list so that I can i
 
 **Authoritative References**
 - UX: Document list behavior and responsive interaction principles: [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md)
-- UX: Accessibility and interaction consistency: [`docs/shared/01-product/ux-guidelines.md`](ux-guidelines)
+- UX: Accessibility and interaction consistency: [[`docs/shared/01-product/ux-guidelines.md`|ux-guidelines]]
 
 **Test Expectations**
 - Long filenames are easier to scan due to increased visible text before truncation.
@@ -1970,7 +1970,7 @@ As a user, I want document names to be more readable in the list so that I can i
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -2001,7 +2001,7 @@ As a user, I want to drag and drop a PDF from multiple relevant screens so that 
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -2032,7 +2032,7 @@ As a user, I want to upload an entire folder of PDFs so that I can ingest many r
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -2051,7 +2051,7 @@ As a user, I want keyboard shortcuts for frequent actions so that I can work fas
 - This story does not require user-customizable shortcut remapping.
 
 **Authoritative References**
-- UX: Keyboard accessibility and modal behavior: [`docs/shared/01-product/ux-guidelines.md`](ux-guidelines)
+- UX: Keyboard accessibility and modal behavior: [[`docs/shared/01-product/ux-guidelines.md`|ux-guidelines]]
 - UX: Project interaction patterns: [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md)
 
 **Test Expectations**
@@ -2062,7 +2062,7 @@ As a user, I want keyboard shortcuts for frequent actions so that I can work fas
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -2084,7 +2084,7 @@ As a user, I want an in-app help wiki with a globally accessible entry point so 
 
 **Authoritative References**
 - Product/UX language and workflow semantics: [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md)
-- Brand and copy tone: [`docs/shared/01-product/brand-guidelines.md`](brand-guidelines)
+- Brand and copy tone: [[`docs/shared/01-product/brand-guidelines.md`|brand-guidelines]]
 
 **Test Expectations**
 - Users can open help from within the app and find the required minimum topics.
@@ -2094,7 +2094,7 @@ As a user, I want an in-app help wiki with a globally accessible entry point so 
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -2125,7 +2125,7 @@ As a user, I want to remove an uploaded document from my active list so that I c
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -2144,7 +2144,7 @@ As a user, I want notification toasts to behave predictably when multiple events
 - Already partially covered by US-21 (upload feedback states), but this story defines global queue/timing behavior for all toast notifications.
 
 **Authoritative References**
-- UX: Notification feedback and accessibility patterns: [`docs/shared/01-product/ux-guidelines.md`](ux-guidelines)
+- UX: Notification feedback and accessibility patterns: [[`docs/shared/01-product/ux-guidelines.md`|ux-guidelines]]
 - UX: Project-wide interaction consistency: [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md)
 
 **Test Expectations**
@@ -2155,7 +2155,7 @@ As a user, I want notification toasts to behave predictably when multiple events
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -2186,7 +2186,7 @@ As a user, I want to change the application display language so that I can use t
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -2217,7 +2217,7 @@ As an operator, I want key runtime configuration externalized and visible in-app
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 
@@ -2251,7 +2251,7 @@ As a veterinarian reviewer, I want to zoom in/out the PDF viewer so I can read s
 - Acceptance criteria satisfied.
 - Unit + integration tests per [docs/projects/veterinary-medical-records/02-tech/technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/technical-design.md) Appendix B7.
 - When the story includes user-facing UI, interaction, accessibility, or copy changes, consult only the relevant sections of [docs/shared/01-product/ux-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-guidelines.md) and [docs/projects/veterinary-medical-records/01-product/ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/04-delivery/ux-design.md).
-- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [docs/shared/01-product/brand-guidelines.md](brand-guidelines).
+- When the story introduces or updates user-visible copy/branding, consult only the relevant sections of [[docs/shared/01-product/brand-guidelines.md|brand-guidelines]].
 
 ---
 

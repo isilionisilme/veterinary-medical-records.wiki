@@ -9,7 +9,7 @@ last-updated: 2026-03-02
 # Delivery Summary — `improvement/refactor`
 
 
-**Breadcrumbs:** [Docs](Home) / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/README.md) / veterinary-medical-records / 04-delivery
+**Breadcrumbs:** [[Docs|Home]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/README.md) / veterinary-medical-records / 04-delivery
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -182,7 +182,7 @@ Key improvements: removed duplicated suites, added `cli.py` tests (was 0%), impr
 
 ### Other documentation
 
-- [`future-improvements.md`](future-improvements) — 2/4/8 week roadmap (18 items traced to audits and ADRs)
+- [[`future-improvements.md`|future-improvements]] — 2/4/8 week roadmap (18 items traced to audits and ADRs)
 - [`docs/projects/veterinary-medical-records/02-tech/adr/index.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/adr/index.md) — ADR index linking architecture decisions
 - Root `README.md` enriched: architecture overview, ADR links, evaluator quickstart, quality gates, delivery evidence
 - `docs/README.md` updated: evaluator-first reading order, audit trail section

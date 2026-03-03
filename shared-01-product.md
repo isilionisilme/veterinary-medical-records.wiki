@@ -6,8 +6,8 @@ Defines what we build, for whom, and how it looks.
 
 ## Contents
 
-- [brand-guidelines](brand-guidelines) — Single source of truth for **visual identity** (colors/typography/layout primitives) and **UI copy tone** used by Codex and contributors.
-- [ux-guidelines](ux-guidelines) — This document defines the **global UX principles and interaction guidelines** that apply to **all products and initiatives** developed at...
+- [[brand-guidelines|brand-guidelines]] — Single source of truth for **visual identity** (colors/typography/layout primitives) and **UI copy tone** used by Codex and contributors.
+- [[ux-guidelines|ux-guidelines]] — This document defines the **global UX principles and interaction guidelines** that apply to **all products and initiatives** developed at...
 
 ## Governance
 

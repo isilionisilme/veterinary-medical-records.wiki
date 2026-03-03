@@ -74,10 +74,10 @@ docs/
 
 Standards that apply across all initiatives:
 
-- [engineering-playbook.md](engineering-playbook) — engineering standards and working agreements.
-- [ux-guidelines.md](ux-guidelines) — global UX principles.
-- [brand-guidelines.md](brand-guidelines) — global brand rules.
-- [llm-benchmarks.md](llm-benchmarks) — LLM benchmarks system explanation.
+- [[engineering-playbook.md|engineering-playbook]] — engineering standards and working agreements.
+- [[ux-guidelines.md|ux-guidelines]] — global UX principles.
+- [[brand-guidelines.md|brand-guidelines]] — global brand rules.
+- [[llm-benchmarks.md|llm-benchmarks]] — LLM benchmarks system explanation.
 
 ## Projects
 
@@ -87,12 +87,12 @@ See [projects/README.md](https://github.com/isilionisilme/veterinary-medical-rec
 
 ## Evaluator first-pass (recommended, 10-15 min)
 
-1. [README.md](README) — Docker-first quickstart, smoke path, and repository overview.
-2. [product-design.md](product-design) — problem framing and intended outcomes.
-3. [technical-design.md](technical-design) — architecture, contracts, and invariants.
-4. [ADR index](index) — architecture decision records and trade-off rationale.
-5. [ux-design.md](ux-design) — review workflow and UX interaction guarantees.
-6. [backend-implementation.md](backend-implementation) and [frontend-implementation.md](frontend-implementation) — implementation details.
+1. [[README.md|README]] — Docker-first quickstart, smoke path, and repository overview.
+2. [[product-design.md|product-design]] — problem framing and intended outcomes.
+3. [[technical-design.md|technical-design]] — architecture, contracts, and invariants.
+4. [[ADR index|index]] — architecture decision records and trade-off rationale.
+5. [[ux-design.md|ux-design]] — review workflow and UX interaction guarantees.
+6. [[backend-implementation.md|backend-implementation]] and [[frontend-implementation.md|frontend-implementation]] — implementation details.
 
 ## Tooling (optional)
 
@@ -102,11 +102,11 @@ See [projects/README.md](https://github.com/isilionisilme/veterinary-medical-rec
 
 If documents conflict, resolve in this order:
 
-1. [technical-design.md](technical-design) — contracts and invariants
-2. [ux-design.md](ux-design) — interaction contract
-3. [product-design.md](product-design) — system meaning and governance boundary
-4. [implementation-plan.md](implementation-plan) — sequencing and acceptance criteria
-5. [backend-implementation.md](backend-implementation) and [frontend-implementation.md](frontend-implementation) — implementation notes
+1. [[technical-design.md|technical-design]] — contracts and invariants
+2. [[ux-design.md|ux-design]] — interaction contract
+3. [[product-design.md|product-design]] — system meaning and governance boundary
+4. [[implementation-plan.md|implementation-plan]] — sequencing and acceptance criteria
+5. [[backend-implementation.md|backend-implementation]] and [[frontend-implementation.md|frontend-implementation]] — implementation notes
 
 Shared docs (`docs/shared/*`) apply globally within their scope.
 

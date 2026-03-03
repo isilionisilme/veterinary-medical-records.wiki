@@ -6,9 +6,9 @@ Stores historical or non-canonical material.
 
 ## Contents
 
-- [12-factor-audit](12-factor-audit) — Date: 2026-02-23 Scope: backend FastAPI + frontend React, local Docker Compose deployment model
-- [codebase-audit](codebase-audit) — Date: 2026-02-23
-- [cto-review-verdict](cto-review-verdict) — 1. **`AppWorkspace.tsx` at ~5,760 LOC** — The refactor extracted `App.tsx` to a 9-line shell but moved the bulk into one file. This is the...
+- [[12-factor-audit|12-factor-audit]] — Date: 2026-02-23 Scope: backend FastAPI + frontend React, local Docker Compose deployment model
+- [[codebase-audit|codebase-audit]] — Date: 2026-02-23
+- [[cto-review-verdict|cto-review-verdict]] — 1. **`AppWorkspace.tsx` at ~5,760 LOC** — The refactor extracted `App.tsx` to a 9-line shell but moved the bulk into one file. This is the...
 
 ## Governance
 

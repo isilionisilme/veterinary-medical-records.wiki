@@ -9,7 +9,7 @@ last-updated: 2026-03-02
 # Product Design — Document Interpretation & Layout Evolution
 
 
-**Breadcrumbs:** [Docs](Home) / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/README.md) / veterinary-medical-records / 01-product
+**Breadcrumbs:** [[Docs|Home]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/README.md) / veterinary-medical-records / 01-product
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -384,15 +384,15 @@ For Medical Record canonical contract critical/taxonomy semantics, the normative
 - In `canonical contract`, required document-level panel fields (including missing-value slots) are defined by the Technical contract template (`medical_record_view.field_slots[]`, Appendix D9).
 - Non-clinical claim concepts are out of scope for this panel and must not be rendered here.
 - Panel section order is fixed: `Centro Veterinario` -> `Paciente` -> `Propietario` -> `Visitas` -> `Notas internas` -> `Otros campos detectados` -> `Información del informe`.
-- Labels/copy and empty-states for this panel are defined in [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](ux-design).
+- Labels/copy and empty-states for this panel are defined in [[`docs/projects/veterinary-medical-records/01-product/ux-design.md`|ux-design]].
 - `owner_id` is not part of Medical Record panel semantics; owner address is represented by `owner_address`.
 - NHC is part of `Centro Veterinario` panel semantics and must render with label `NHC` and tooltip `Número de historial clínico`.
 - Product compatibility for age and birth date: both `age` and `dob` may coexist; any derived display behavior is UX-defined and does not imply new extraction requirements.
 
 ### Authority / cross-doc
 
-- [`docs/projects/veterinary-medical-records/01-product/product-design.md`](product-design) defines panel meaning and scope (clinical Medical Record view).
-- [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](ux-design) defines layout, labels, and empty states.
+- [[`docs/projects/veterinary-medical-records/01-product/product-design.md`|product-design]] defines panel meaning and scope (clinical Medical Record view).
+- [[`docs/projects/veterinary-medical-records/01-product/ux-design.md`|ux-design]] defines layout, labels, and empty states.
 - [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/01-product/technical-design.md) defines canonical payload contracts (`schema_contract` visit-grouped), field taxonomy, and explicit `other/unmapped` contract bucket.
 
 ## Appendix: Historical Global Schema Reference (Non-normative)

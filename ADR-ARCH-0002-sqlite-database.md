@@ -73,6 +73,6 @@ Adopt **Option A: SQLite** as primary datastore for current scope.
 - `backend/requirements.txt`
 
 ## Related Decisions
-- [ADR-ARCH-0001: Modular Monolith over Microservices](ADR-ARCH-0001-modular-monolith)
-- [ADR-ARCH-0003: Raw SQL with Repository Pattern](ADR-ARCH-0003-raw-sql-repository-pattern)
-- [ADR-ARCH-0004: In-Process Async Processing](ADR-ARCH-0004-in-process-async-processing)
+- [[ADR-ARCH-0001: Modular Monolith over Microservices|ADR-ARCH-0001-modular-monolith]]
+- [[ADR-ARCH-0003: Raw SQL with Repository Pattern|ADR-ARCH-0003-raw-sql-repository-pattern]]
+- [[ADR-ARCH-0004: In-Process Async Processing|ADR-ARCH-0004-in-process-async-processing]]

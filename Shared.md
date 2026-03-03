@@ -6,11 +6,11 @@ Navigation index for this section.
 
 ## Contents
 
-- [01-product](shared-01-product) — Defines what we build, for whom, and how it looks.
-- [02-tech](shared-02-tech) — Defines how the system is built.
-- [03-ops](shared-03-ops) — Defines how we operate and validate quality.
-- [04-delivery](shared-04-delivery) — Defines what was delivered and how it evolved.
-- [99-archive](shared-99-archive) — Stores historical or non-canonical material.
+- [[01-product|shared-01-product]] — Defines what we build, for whom, and how it looks.
+- [[02-tech|shared-02-tech]] — Defines how the system is built.
+- [[03-ops|shared-03-ops]] — Defines how we operate and validate quality.
+- [[04-delivery|shared-04-delivery]] — Defines what was delivered and how it evolved.
+- [[99-archive|shared-99-archive]] — Stores historical or non-canonical material.
 
 ## Governance
 

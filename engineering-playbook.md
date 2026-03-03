@@ -9,7 +9,7 @@ last-updated: 2026-03-02
 # Engineering Guidelines
 
 
-**Breadcrumbs:** [Docs](Home) / Shared / 03-ops
+**Breadcrumbs:** [[Docs|Home]] / Shared / 03-ops
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->

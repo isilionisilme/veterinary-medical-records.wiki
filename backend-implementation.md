@@ -8,7 +8,7 @@ last-updated: 2026-03-02
 
 # Note for readers
 
-**Breadcrumbs:** [Docs](Home) / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/README.md) / veterinary-medical-records / 02-tech
+**Breadcrumbs:** [[Docs|Home]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/README.md) / veterinary-medical-records / 02-tech
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -116,7 +116,7 @@ Rules:
 ## Persistence model (SQLite)
 
 ### Minimum entities (authoritative)
-Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix B2 (Minimal Persistent Data Model).
+Authority: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix B2 (Minimal Persistent Data Model).
 
 Implementation responsibility: provide repositories/adapters for:
 - Document
@@ -126,19 +126,19 @@ Implementation responsibility: provide repositories/adapters for:
 - FieldChangeLog
 
 ### Document status derivation (authoritative)
-Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix A (Contracts, States & Invariants).
+Authority: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix A (Contracts, States & Invariants).
 
 Implementation guidance:
 - Implement status derivation as a pure domain rule (e.g., a function that maps “latest run summary” to a status).
 - Do not store or mutate `Document.status`; it is derived.
 
 ### Run invariants (authoritative)
-Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix A2 + Appendix B1.2.
+Authority: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix A2 + Appendix B1.2.
 
 Implementation reminder: enforce invariants transactionally at the persistence layer; never via in-memory locks.
 
 ### SQLite guard pattern (authoritative)
-Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix B1.2.1 (Persistence-Level Guard Pattern).
+Authority: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix B1.2.1 (Persistence-Level Guard Pattern).
 
 Implementation guidance:
 - Encapsulate `BEGIN IMMEDIATE` + “check for RUNNING” + “transition to RUNNING” into a single repository method.
@@ -147,7 +147,7 @@ Implementation guidance:
 ## Filesystem storage
 
 ### Deterministic paths (authoritative)
-Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix B5 (Filesystem Management Rules).
+Authority: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix B5 (Filesystem Management Rules).
 
 Store the original upload under:
 - `/storage/{document_id}/original{ext}`
@@ -185,7 +185,7 @@ Environment knobs (current codebase):
 If DB references an artifact but the filesystem is missing, return:
 - `410 Gone` with `error_code = ARTIFACT_MISSING`
 
-Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix B3.2 + Appendix B5.
+Authority: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix B3.2 + Appendix B5.
 
 ## Processing execution model (in-process)
 
@@ -194,7 +194,7 @@ Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.m
 - Processing runs in background, in-process (task runner / executor / internal loop).
 
 ### Scheduler semantics
-Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix B1.5 + B1.5.1.
+Authority: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix B1.5 + B1.5.1.
 
 Implementation guidance:
 - Use a fixed tick with sleep (no busy-loop).
@@ -218,10 +218,10 @@ On application startup:
 - Transition it to `FAILED` with `failure_type = PROCESS_TERMINATED`.
 - Emit log event `RUN_RECOVERED_AS_FAILED`.
 
-Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix B1.3 + Appendix C3.
+Authority: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix B1.3 + Appendix C3.
 
 ### Retry + timeout policy
-Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix B1.4 + B1.4.1.
+Authority: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix B1.4 + B1.4.1.
 
 Implementation guidance:
 - Retries are local to a single run and limited to the fixed default (no new runs).
@@ -231,7 +231,7 @@ Implementation guidance:
 ## Step model 
 
 ### Step names (closed set)
-Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix C1.1 (StepName).
+Authority: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix C1.1 (StepName).
 
 - `EXTRACTION`
 - `INTERPRETATION`
@@ -239,13 +239,13 @@ Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.m
 ### Step tracking via artifacts
 Persist step lifecycle as append-only `Artifacts`:
 - `artifact_type = STEP_STATUS`
-- Payload schema is authoritative: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix C1.3.
+- Payload schema is authoritative: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix C1.3.
 
 ### Failure mapping 
-Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix C3 (Error Codes and Failure Mapping).
+Authority: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix C3 (Error Codes and Failure Mapping).
 
 ## Structured interpretation schema 
-Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix D (Structured Interpretation Schema visit-grouped canonical contract).
+Authority: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix D (Structured Interpretation Schema visit-grouped canonical contract).
 Product semantics for confidence are defined in [`docs/projects/veterinary-medical-records/01-product/product-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/02-tech/product-design.md); UX behavior remains in [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/02-tech/ux-design.md).
 
 Alignment note:
@@ -254,9 +254,9 @@ Alignment note:
 
 ### Storage contract
 Authority:
-- [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix D3 (Relationship to Persistent Model)
-- [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix B2.4 (InterpretationVersion)
-- [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix A3 (Interpretation & Versioning Invariants)
+- [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix D3 (Relationship to Persistent Model)
+- [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix B2.4 (InterpretationVersion)
+- [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix A3 (Interpretation & Versioning Invariants)
 
 Implementation responsibility:
 - Store the structured interpretation JSON as `InterpretationVersion.data`.
@@ -329,10 +329,10 @@ Update behavior:
 ## API implementation 
 
 ### Authoritative API contracts (do not duplicate)
-- Endpoint map: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix B3 (+ B3.1)
-- Run resolution per endpoint: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix B3.1
-- Error response format: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix B2.6
-- Endpoint error semantics & error codes: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix B3.2
+- Endpoint map: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix B3 (+ B3.1)
+- Run resolution per endpoint: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix B3.1
+- Error response format: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix B2.6
+- Endpoint error semantics & error codes: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix B3.2
 
 Implementation guidance (wiring and enforcement):
 - Keep routers thin adapters: parse/validate → call an `application` use case → map to response schema.
@@ -342,7 +342,7 @@ Implementation guidance (wiring and enforcement):
 - When returning `409 CONFLICT`, ensure `details.reason` uses the Technical Design closed set (e.g., `NO_COMPLETED_RUN`, `REVIEW_BLOCKED_BY_ACTIVE_RUN`).
 
 ### Editing while active run exists 
-Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix B3.2 (Conflict reasons and error semantics).
+Authority: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix B3.2 (Conflict reasons and error semantics).
 
 Implementation guidance:
 - When a workflow is blocked by an active run, return the authoritative conflict response using `details.reason = REVIEW_BLOCKED_BY_ACTIVE_RUN`.
@@ -350,12 +350,12 @@ Implementation guidance:
 ## Text extraction + language detection 
 
 ### PDF extraction
-Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) (PyMuPDF extraction).
+Authority: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] (PyMuPDF extraction).
 
 Implementation note: if extracted text is empty/near-empty, the run may fail as `EXTRACTION_FAILED` (per Technical Design step failure mapping; Appendix C3).
 
 ### Language detection
-Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) (langdetect selection and rationale).
+Authority: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] (langdetect selection and rationale).
 
 Implementation note: if detection fails, set `language_used = "unknown"` and continue best-effort.
 
@@ -369,10 +369,10 @@ Each log entry MUST include:
 - `timestamp`
 - `error_code` (nullable)
 
-Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix A8.1 (Event Type Taxonomy).
+Authority: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix A8.1 (Event Type Taxonomy).
 
 ## Testing expectations 
-Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix B7 (Testability Expectations).
+Authority: [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] Appendix B7 (Testability Expectations).
 
 ### Unit tests (minimum)
 - `document_status` derivation from latest run state
@@ -388,7 +388,7 @@ Authority: [`docs/projects/veterinary-medical-records/02-tech/technical-design.m
 
 ## STOP rule
 If an implementation decision is not explicitly covered by:
-- [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) (including appendices), or
+- [[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`|technical-design]] (including appendices), or
 - [`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/HEAD/docs/projects/veterinary-medical-records/02-tech/implementation-plan.md) (scope and sequencing), or
 - this document,
 

@@ -6,12 +6,12 @@ Defines what was delivered and how it evolved.
 
 ## Contents
 
-- [plans](project-plans) — Stores active implementation plans.
-- [copilot-usage](copilot-usage) — This document summarizes the **real GitHub Copilot usage** for this project during the February 2026 development period, consolidated from...
-- [delivery-summary](delivery-summary) — Audited the backend against the 12-Factor App methodology. Implemented 4 of 5 top-priority items (1 discarded — SQLite concurrency risk).
-- [future-improvements](future-improvements) — Across 12 iterations, **15 planned improvements** were fully resolved. For the complete timeline with metrics, see...
-- [implementation-history](implementation-history) — **None** — Iteration 14 closed. Next iteration plan pending.
-- [implementation-plan](implementation-plan) — This document is intended to provide structured context to an AI Coding Assistant during implementation.
+- [[plans|project-plans]] — Stores active implementation plans.
+- [[copilot-usage|copilot-usage]] — This document summarizes the **real GitHub Copilot usage** for this project during the February 2026 development period, consolidated from...
+- [[delivery-summary|delivery-summary]] — Audited the backend against the 12-Factor App methodology. Implemented 4 of 5 top-priority items (1 discarded — SQLite concurrency risk).
+- [[future-improvements|future-improvements]] — Across 12 iterations, **15 planned improvements** were fully resolved. For the complete timeline with metrics, see...
+- [[implementation-history|implementation-history]] — **None** — Iteration 14 closed. Next iteration plan pending.
+- [[implementation-plan|implementation-plan]] — This document is intended to provide structured context to an AI Coding Assistant during implementation.
 
 ## Governance
 

@@ -6,9 +6,9 @@ Defines what we build, for whom, and how it looks.
 
 ## Contents
 
-- [design-system](design-system) — This document defines the minimal design-system contract for the internal Claims Review UI.
-- [product-design](product-design) — This repository includes a minimal summary of the product approach for technical context only.
-- [ux-design](ux-design) — This document defines the **project-specific UX and interaction design contract** for the Veterinary Medical Records Processing system.
+- [[design-system|design-system]] — This document defines the minimal design-system contract for the internal Claims Review UI.
+- [[product-design|product-design]] — This repository includes a minimal summary of the product approach for technical context only.
+- [[ux-design|ux-design]] — This document defines the **project-specific UX and interaction design contract** for the Veterinary Medical Records Processing system.
 
 ## Governance
 
