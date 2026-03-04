@@ -15,6 +15,7 @@ Stores completed plan records.
 - [[completed-2026-02-28-decompose-pdf-viewer|completed-2026-02-28-decompose-pdf-viewer]] — **Iteración:** 14 **Rama:** `refactor/decompose-pdf-viewer` **PR:** #174 **Prerequisito:** Iteration 13 merged to `main`.
 - [[completed-2026-03-02-golden-loop-clinic-name|completed-2026-03-02-golden-loop-clinic-name]] — **Iteración:** 16 **Rama:** `feature/golden-loop-clinic-name` **PR:** _(pending)_ **Prerequisito:** `main` estable con tests verdes.
 - [[completed-2026-03-02-golden-loop-pet-name|completed-2026-03-02-golden-loop-pet-name]] — **Rama:** `feature/golden-loop-pet-name` **PR:** [#182](https://github.com/isilionisilme/veterinary-medical-records/pull/182)...
+- [[completed-2026-03-03-golden-loop-clinic-address|completed-2026-03-03-golden-loop-clinic-address]] — **Rama:** `feat/golden-loop-clinic-address-2026-03-03` **PR:** _(pending)_ **Prerequisito:** `main` estable con tests verdes.
 - [[completed-iter-1-2|completed-iter-1-2]] — **Dates:** 2026-02-24 **PRs:** #144, #145, #148 **Branch:** `improvement/refactor` → `main`
 - [[completed-iter-3|completed-iter-3]] — **Date:** 2026-02-25 **PR:** #149 **Branch:** `improvement/refactor-iteration-3` → `main`
 - [[completed-iter-4|completed-iter-4]] — **Date:** 2026-02-25 **PR:** #150 **Branch:** `improvement/iteration-4` → `main`
