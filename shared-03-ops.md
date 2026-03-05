@@ -6,7 +6,7 @@ Defines how we operate and validate quality.
 
 ## Contents
 
-- [[engineering-playbook|engineering-playbook]] — **Purpose** These guidelines define the **mandatory engineering standards** for this project. They apply to **all approved...
+- [[way-of-working|way-of-working]] — This document defines the **mandatory operational workflow** for all contributors (human and AI). It covers the full lifecycle: starting...
 
 ## Governance
 

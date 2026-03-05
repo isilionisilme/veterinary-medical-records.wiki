@@ -129,8 +129,11 @@ Frontend implementation details (“how”).
 📄 **[`AGENTS.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/AGENTS.md)**  
 Canonical AI assistant entrypoint for this repo.
 
-📄 **[[engineering-playbook|`docs/shared/03-ops/engineering-playbook.md`]]**  
-Engineering standards for implementation and changes.
+📄 **[[coding-standards|`docs/shared/02-tech/coding-standards.md`]]**  
+Technical coding standards and architecture rules.
+
+📄 **[[way-of-working|`docs/shared/03-ops/way-of-working.md`]]**  
+Workflow lifecycle and working agreements.
 
 📄 **[[ux-guidelines|`docs/shared/01-product/ux-guidelines.md`]]**  
 Shared UX principles referenced by project UX design.
