@@ -1,6 +1,6 @@
 # Plan: Canonical Documentation Restructuring
 
-> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/03-ops/plan-execution-protocol.md) for agent execution protocol, SCOPE BOUNDARY template, commit-task schema, and handoff rules.
+> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/04-delivery/03-ops/plan-execution-protocol.md) for agent execution protocol, SCOPE BOUNDARY template, commit-task schema, and handoff rules.
 
 **Rama:** `chore/canonical-doc-restructure-ci-guards` (PR-2; PR-1 was `docs/canonical-doc-restructure`)
 **PR:** [#197](https://github.com/isilionisilme/veterinary-medical-records/pull/197) (PR-1, merged), PR-2 pending
@@ -295,11 +295,11 @@ Files to update:
    - `03-ops/plan-execution-protocol.md`
 
 2) docs/README.md — Shared Documentation section (around line 77):
-   - Remove the line: `- [engineering-playbook.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/shared/03-ops/engineering-playbook.md) — engineering standards and working agreements.`
+   - Remove the line: `- [engineering-playbook.md](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/04-delivery/plans/completed/shared/03-ops/engineering-playbook.md) — engineering standards and working agreements.`
    - Add these lines:
-     - `- [coding-standards.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/shared/02-tech/coding-standards.md) — code style, architecture, contracts, naming, and technical standards.`
-     - `- [documentation-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/shared/02-tech/documentation-guidelines.md) — documentation rules, change classification, and verification.`
-     - `- [way-of-working.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/shared/03-ops/way-of-working.md) — branch→commit→PR→review→merge lifecycle and working agreements.`
+     - `- [coding-standards.md](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/04-delivery/plans/completed/shared/02-tech/coding-standards.md) — code style, architecture, contracts, naming, and technical standards.`
+     - `- [documentation-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/04-delivery/plans/completed/shared/02-tech/documentation-guidelines.md) — documentation rules, change classification, and verification.`
+     - `- [way-of-working.md](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/04-delivery/plans/completed/shared/03-ops/way-of-working.md) — branch→commit→PR→review→merge lifecycle and working agreements.`
 
 Requirements:
 - Keep all other content in these files intact.
@@ -320,13 +320,13 @@ Find and fix all remaining cross-references to engineering-playbook.md across th
 Known references to fix (confirmed via grep):
 1) README.md (repo root, around line 132):
    Current:
-     📄 **[`docs/shared/03-ops/engineering-playbook.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/docs/shared/03-ops/engineering-playbook.md)**
+     📄 **[`docs/shared/03-ops/engineering-playbook.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/04-delivery/plans/completed/docs/shared/03-ops/engineering-playbook.md)**
      Engineering standards for implementation and changes.
    Replace with:
-     📄 **[`docs/shared/02-tech/coding-standards.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/docs/shared/02-tech/coding-standards.md)**
+     📄 **[`docs/shared/02-tech/coding-standards.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/04-delivery/plans/completed/docs/shared/02-tech/coding-standards.md)**
      Technical coding standards and architecture rules.
 
-     📄 **[`docs/shared/03-ops/way-of-working.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/docs/shared/03-ops/way-of-working.md)**
+     📄 **[`docs/shared/03-ops/way-of-working.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/04-delivery/plans/completed/docs/shared/03-ops/way-of-working.md)**
      Workflow lifecycle and working agreements.
 
 2) Run a full scan to catch any other references:

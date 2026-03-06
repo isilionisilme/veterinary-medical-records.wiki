@@ -9,7 +9,7 @@ last-updated: 2026-03-02
 # Lean Design System (Tokens + Primitives)
 
 
-**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/README.md) / veterinary-medical-records / 01-product
+**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/README.md) / veterinary-medical-records / 01-product
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -65,7 +65,7 @@ All new user-visible UI must use tokens instead of scattered hard-coded values.
 ### Color tokens
 
 > Brand-level color decisions (accent, page bg, text hierarchy, semantic status) are defined in
-> [brand-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/shared/brand-guidelines.md). This table reflects **actual implementation values**
+> [brand-guidelines.md](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/shared/brand-guidelines.md). This table reflects **actual implementation values**
 > from `frontend/src/index.css`. When brand and implementation diverge, this table tracks the code.
 
 | Token | Value | Usage |
@@ -121,7 +121,7 @@ Rule:
 | `--status-error-bg` | `#f9eceb` | error background fill |
 
 Brand constraint:
-- Barkibu Orange (see [BRAND_GUIDELINES](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/shared/brand-guidelines.md)) is used as accent/CTA only.
+- Barkibu Orange (see [BRAND_GUIDELINES](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/shared/brand-guidelines.md)) is used as accent/CTA only.
 - Semantic status colors stay muted and never use orange.
 
 ### Spacing scale

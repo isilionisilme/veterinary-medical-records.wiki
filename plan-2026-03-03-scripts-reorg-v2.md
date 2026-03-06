@@ -1,6 +1,6 @@
 # Plan: Scripts Reorganization v2 — Move-Verify-Commit
 
-> **Operational rules:** See [execution-rules.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/03-ops/execution-rules.md) for step integrity, CI-first handoff, and evidence requirements.
+> **Operational rules:** See [execution-rules.md](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/04-delivery/03-ops/execution-rules.md) for step integrity, CI-first handoff, and evidence requirements.
 
 **Scope:** Reorganize `scripts/` flat directory into domain folders (34 scripts).
 **Out of scope:** New functionality. Only move existing scripts + update references.

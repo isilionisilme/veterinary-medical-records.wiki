@@ -9,6 +9,7 @@ Stores historical or non-canonical material.
 - [[12-factor-audit|12-factor-audit]] — Date: 2026-02-23 Scope: backend FastAPI + frontend React, local Docker Compose deployment model
 - [[codebase-audit|codebase-audit]] — Date: 2026-02-23
 - [[cto-review-verdict|cto-review-verdict]] — 1. **`AppWorkspace.tsx` at ~5,760 LOC** — The refactor extracted `App.tsx` to a 9-line shell but moved the bulk into one file. This is the...
+- [[execution-rules|execution-rules]] — **Active plan file:** The agent attaches the relevant `PLAN_*.md` file when executing `Continúa`. Each plan file contains: Execution Status...
 
 ## Governance
 

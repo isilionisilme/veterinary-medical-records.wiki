@@ -8,7 +8,7 @@ last-updated: 2026-03-02
 
 # Note for readers
 
-**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/README.md) / veterinary-medical-records / 02-tech
+**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/README.md) / veterinary-medical-records / 02-tech
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -64,7 +64,7 @@ last-updated: 2026-03-02
 
 This document is intended to provide **implementation guidance for backend work** and to provide structured context to an AI Coding Assistant during implementation.
 
-Reading order, document responsibilities, and precedence rules are defined in [`docs/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/README.md).
+Reading order, document responsibilities, and precedence rules are defined in [`docs/README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/README.md).
 
 If any requirement here conflicts with a higher-precedence document, **STOP** and defer to the authority defined in the README.
 
@@ -90,7 +90,7 @@ This document translates the **authoritative system design** into backend implem
 
 ## Running The Backend
 
-Run instructions live in the repository root [`README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/README.md).
+Run instructions live in the repository root [`README.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/README.md).
 
 ## Backend architecture
 
@@ -246,7 +246,7 @@ Authority: [[technical-design|`docs/projects/veterinary-medical-records/02-tech/
 
 ## Structured interpretation schema 
 Authority: [[technical-design|`docs/projects/veterinary-medical-records/02-tech/technical-design.md`]] Appendix D (Structured Interpretation Schema visit-grouped canonical contract).
-Product semantics for confidence are defined in [`docs/projects/veterinary-medical-records/01-product/product-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/product-design.md); UX behavior remains in [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/ux-design.md).
+Product semantics for confidence are defined in [`docs/projects/veterinary-medical-records/01-product/product-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/02-tech/product-design.md); UX behavior remains in [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/02-tech/ux-design.md).
 
 Alignment note:
 - Interpretation output may be partial with respect to the full Global Schema key universe.
@@ -265,7 +265,7 @@ Implementation responsibility:
 
 ### Critical keys
 `StructuredField.is_critical` MUST be derived from `key ∈ CRITICAL_KEYS`.
-Source of truth: [`docs/projects/veterinary-medical-records/01-product/product-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/product-design.md).
+Source of truth: [`docs/projects/veterinary-medical-records/01-product/product-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/02-tech/product-design.md).
 
 Backend responsibility:
 - Apply deterministic derivation at write-time (or validate on write).
@@ -389,7 +389,7 @@ Authority: [[technical-design|`docs/projects/veterinary-medical-records/02-tech/
 ## STOP rule
 If an implementation decision is not explicitly covered by:
 - [[technical-design|`docs/projects/veterinary-medical-records/02-tech/technical-design.md`]] (including appendices), or
-- [`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/implementation-plan.md) (scope and sequencing), or
+- [`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/02-tech/implementation-plan.md) (scope and sequencing), or
 - this document,
 
 **STOP and clarify before implementing.** No implicit behavior is allowed.

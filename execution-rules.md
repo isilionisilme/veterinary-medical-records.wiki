@@ -1,7 +1,9 @@
 # Execution Rules — Shared Operational Rules for AI Plan Execution
 
-> **Canonical source:** This file governs how AI agents execute plan steps across all iterations.
-> Referenced by `AGENTS.md`. Do not duplicate these rules elsewhere.
+> **⚠️ Archived (2026-03-06).** Content fully absorbed into [[plan-execution-protocol|plan-execution-protocol.md]], [[plan-management|plan-management.md]], and [way-of-working.md](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/shared/04-delivery/way-of-working.md). Kept for reference only.
+
+> ~~**Canonical source:** This file governs how AI agents execute plan steps across all iterations.~~
+> ~~Referenced by `AGENTS.md`. Do not duplicate these rules elsewhere.~~
 
 ## File structure
 
@@ -17,7 +19,7 @@ docs/projects/veterinary-medical-records/04-delivery/plans/
 **Active plan file:** The agent attaches the relevant `PLAN_*.md` file when executing `Continúa`.
 Each plan file contains: Execution Status (checkboxes), Prompt Queue, Active Prompt, and iteration-specific context.
 
-**PR Roadmap:** When a plan spans multiple PRs, it must include a `## PR Roadmap` section mapping phases to PRs. See [`ENGINEERING_PLAYBOOK.md § Plan-level PR Roadmap`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/shared/ENGINEERING_PLAYBOOK.md#plan-level-pr-roadmap) for the mandatory format.
+**PR Roadmap:** When a plan spans multiple PRs, it must include a `## PR Roadmap` section mapping phases to PRs. See [`ENGINEERING_PLAYBOOK.md § Plan-level PR Roadmap`](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/shared/ENGINEERING_PLAYBOOK.md#plan-level-pr-roadmap) for the mandatory format.
 
 ---
 
