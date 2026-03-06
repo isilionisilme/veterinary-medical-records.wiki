@@ -15,8 +15,6 @@
 
 This protocol governs how AI agents execute plan steps in a structured, auditable, and semi-unattended manner. It defines execution rules, completion integrity, CI verification, handoff conventions, and the full iteration lifecycle.
 
-> **Companion document:** For plan lifecycle management (creation, approval gates, archival), see [[plan-management|plan-management.md]].
-
 ### Role taxonomy (availability-safe)
 
 - **Planning agent**: owns plan authoring/updates, hard-gate decisions, and prompt preparation.
@@ -544,7 +542,7 @@ Examples:
 
 ## 18. How to Add a New User Story
 
-When asked to add a new User Story, update [`IMPLEMENTATION_PLAN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/04-delivery/IMPLEMENTATION_PLAN.md) in two places:
+When asked to add a new User Story, update [`IMPLEMENTATION_PLAN.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/IMPLEMENTATION_PLAN.md) in two places:
 
 1. Add the story in the relevant **User Stories (in order)** list for its release.
 2. Add or update the full **User Story Details** section for that story.

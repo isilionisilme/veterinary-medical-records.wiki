@@ -9,7 +9,7 @@ last-updated: 2026-03-02
 # Architecture Overview
 
 
-**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/README.md) / veterinary-medical-records / 02-tech
+**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/README.md) / veterinary-medical-records / 02-tech
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -20,7 +20,7 @@ last-updated: 2026-03-02
 - [Key architectural decisions](#key-architectural-decisions)
 - [Data flow](#data-flow)
 - [Project structure](#project-structure)
-- [Quality metrics (as of 2026-03-06)](#quality-metrics-as-of-2026-03-06)
+- [Quality metrics (post-Iteration 12)](#quality-metrics-post-iteration-12)
 - [Related documentation](#related-documentation)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -37,7 +37,7 @@ last-updated: 2026-03-02
 | PDF parsing | PyMuPDF 1.24 | High-fidelity text extraction with built-in fallback |
 | Unit testing | Vitest 4 + Pytest | Fast, parallel test runners for both stacks |
 | E2E testing | Playwright 1.58 | Cross-browser automation with trace/video on failure |
-| CI/CD | GitHub Actions (13 jobs) | Path-filtered, cached, cancel-in-progress |
+| CI/CD | GitHub Actions (10 jobs) | Path-filtered, cached, cancel-in-progress |
 | Containers | Docker Compose | One-command `docker compose up --build` |
 
 ## System diagram
@@ -51,7 +51,7 @@ graph TB
     end
 
     subgraph "Backend — FastAPI"
-        Routes["API Routes<br/>(6 domain modules)"]
+        Routes["API Routes<br/>(5 domain modules)"]
         Services["Application Services<br/>(orchestrator, processing runner)"]
         Ports["Repository Protocol<br/>(DocumentRepository)"]
         SQLite[("SQLite DB<br/>WAL mode")]
@@ -94,11 +94,9 @@ graph TB
 
 ```
 backend/app/
-├── api/           → 6 route modules (documents, review, processing, calibration, health, clinics)
+├── api/           → 5 route modules (documents, review, processing, calibration, health)
 ├── application/   → orchestrator, processing runner, document services, extraction observability
-│   ├── documents/  → document_service modules
-│   ├── extraction_observability/ → telemetry, transforms, aggregates
-│   └── processing/ → PDF extraction, interpretation, confidence scoring
+│   └── processing/→ PDF extraction, interpretation, confidence scoring
 ├── domain/        → entities (models.py), status derivation
 ├── infra/         → SQLite repos (3 aggregates + façade), file storage
 └── ports/         → repository protocols, file storage interface
@@ -108,25 +106,25 @@ frontend/src/
 ├── components/    → workspace/, viewer/, review/, structured/, ui/, app/, toast/
 ├── constants/     → shared constants
 ├── extraction/    → candidateSuggestions, fieldValidators
-├── hooks/         → 28 custom hooks (upload, editing, sidebar, filters, split-panel, rawTextActions, reviewedEditBlocker, sourcePanelState, ...)
+├── hooks/         → 8 custom hooks (upload, editing, sidebar, filters, split-panel, rawTextActions, reviewedEditBlocker, sourcePanelState)
 ├── lib/           → utils, filters, validators
 └── types/         → shared TypeScript interfaces
 ```
 
-## Quality metrics (as of 2026-03-06)
+## Quality metrics (post-Iteration 12)
 
 | Metric | Value |
 |--------|-------|
-| Backend tests | ~566 (67 files) |
-| Frontend tests | ~327 (52 files) |
+| Backend tests | ~395 (≥91% coverage) |
+| Frontend tests | ~287 (≥87% coverage) |
 | E2E specs | 64 (21 spec files) |
-| CI jobs | 13 (path-filtered, ~4 min) |
+| CI jobs | 10 (path-filtered, ~4 min) |
 | Lint errors | 0 |
 
 ## Related documentation
 
 - [[technical-design|technical-design.md]] — Full architecture, contracts, state machines (~2K lines)
-- [product-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/02-tech/product-design.md) — Product intent and semantics
-- [ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/02-tech/ux-design.md) — Interaction contract and confidence UX rules
-- [delivery-summary.md](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/02-tech/refactor/delivery-summary.md) — Quantitative delivery evidence
+- [product-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/product-design.md) — Product intent and semantics
+- [ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/ux-design.md) — Interaction contract and confidence UX rules
+- [delivery-summary.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/refactor/delivery-summary.md) — Quantitative delivery evidence
 - [[index|ADR index]] — All architecture decision records

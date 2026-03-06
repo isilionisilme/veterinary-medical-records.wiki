@@ -25,7 +25,7 @@ Create a plan when work requires coordinated multi-step delivery, multiple commi
 Every new plan MUST include:
 
 1. Title: `# Plan: <name>`
-2. Operational rules pointer: `> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/veterinary-medical-records/docs/d4r-consolidation-corrections/docs/projects/veterinary-medical-records/03-ops/...)`
+2. Operational rules pointer: `> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/03-ops/...)`
 3. Metadata:
 	- `**Branch:**`
 	- `**PR:**`
