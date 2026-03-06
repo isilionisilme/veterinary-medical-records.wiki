@@ -1,6 +1,6 @@
 # Plan: Multi-Visit Detection via Raw Text Boundaries
 
-> **Operational rules:** See [[plan-execution-protocol|plan-execution-protocol.md]] for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
+> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/03-ops/plan-execution-protocol.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Branch:** `veterinary-medical-records-golden-loop/fix/multi-visit-rawtext-detection`
 **PR:** [#216](https://github.com/isilionisilme/veterinary-medical-records/pull/216) (draft)
@@ -240,5 +240,5 @@ Este plan es la **Parte 1 de 3** de la implementacion completa de multi-visit sc
 | Parte | Plan | Scope | PR |
 |---|---|---|---|
 | **1 (esta)** | [[PLAN-2026-03-06-MULTI-VISIT-RAWTEXT-BOUNDARIES|PLAN_2026-03-06_MULTI-VISIT-RAWTEXT-BOUNDARIES.md]] | Deteccion de boundaries de visitas desde raw text | [#216](https://github.com/isilionisilme/veterinary-medical-records/pull/216) |
-| **2** | [[PLAN-2026-03-07-PER-VISIT-FIELD-EXTRACTION|PLAN_2026-03-07_PER-VISIT-FIELD-EXTRACTION.md]] | Extraccion de campos clinicos por segmento de visita | Pendiente |
-| **3 (condicional)** | [[PLAN-2026-03-07-VISIT-SCOPING-OBSERVABILITY|PLAN_2026-03-07_VISIT-SCOPING-OBSERVABILITY.md]] | Observabilidad, debug tooling y documentacion de cierre | Pendiente |
+| **2** | [PLAN_2026-03-07_PER-VISIT-FIELD-EXTRACTION.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/PLAN_2026-03-07_PER-VISIT-FIELD-EXTRACTION.md) | Extraccion de campos clinicos por segmento de visita | Pendiente |
+| **3 (condicional)** | [PLAN_2026-03-07_VISIT-SCOPING-OBSERVABILITY.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/PLAN_2026-03-07_VISIT-SCOPING-OBSERVABILITY.md) | Observabilidad, debug tooling y documentacion de cierre | Pendiente |
