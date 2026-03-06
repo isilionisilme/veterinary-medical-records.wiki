@@ -8,6 +8,7 @@ Stores active implementation plans.
 
 - [[project-completed|completed]] — Stores completed plan records.
 - [[PLAN-2026-02-28-DOCS-IMPROVEMENT|PLAN_2026-02-28_DOCS-IMPROVEMENT]] — **Branch:** `docs/documentation-refactor` **PR:** [#154](https://github.com/isilionisilme/veterinary-medical-records/pull/154)...
+- [[PLAN-2026-03-06-VISIT-SCOPED-WEIGHT|PLAN_2026-03-06_VISIT-SCOPED-WEIGHT]] — **Rama:** `feat/visit-scoped-weight` **PR:** pendiente (draft) **Prerequisito:** `main` estable con tests verdes. Golden loop de weight (PR...
 
 ## Governance
 
