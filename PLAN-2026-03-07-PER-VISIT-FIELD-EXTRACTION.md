@@ -19,8 +19,8 @@ Este plan es la **Parte 2 de 3** de la implementacion de multi-visit scoping:
 
 | Parte | Plan | Scope | Estado |
 |---|---|---|---|
-| **1** | [PLAN_2026-03-06_MULTI-VISIT-RAWTEXT-BOUNDARIES.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/PLAN_2026-03-06_MULTI-VISIT-RAWTEXT-BOUNDARIES.md) | Deteccion de boundaries de visitas desde raw text | Completado (PR #216) |
-| **2 (esta)** | [[PLAN-2026-03-07-PER-VISIT-FIELD-EXTRACTION|PLAN_2026-03-07_PER-VISIT-FIELD-EXTRACTION.md]] | Extraccion de campos clinicos por segmento de visita | Activo |
+| **1** | [[COMPLETED-2026-03-06-MULTI-VISIT-RAWTEXT-BOUNDARIES|COMPLETED_2026-03-06_MULTI-VISIT-RAWTEXT-BOUNDARIES.md]] | Deteccion de boundaries de visitas desde raw text | Completado (PR #216) |
+| **2 (este)** | [[PLAN-2026-03-07-PER-VISIT-FIELD-EXTRACTION|PLAN_2026-03-07_PER-VISIT-FIELD-EXTRACTION.md]] | Extraccion de campos clinicos por segmento de visita | Pendiente |
 | **3 (condicional)** | [[PLAN-2026-03-07-VISIT-SCOPING-OBSERVABILITY|PLAN_2026-03-07_VISIT-SCOPING-OBSERVABILITY.md]] | Observabilidad, debug tooling y documentacion de cierre | Pendiente |
 
 ---
