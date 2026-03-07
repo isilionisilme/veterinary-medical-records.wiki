@@ -15,13 +15,14 @@
 
 ## Continuation Context
 
-Este plan es la **Parte 3 de 3** de la implementacion de multi-visit scoping:
+Este plan es la **Parte 3 de 4** del macro-plan de multi-visit scoping:
 
 | Parte | Plan | Scope | Estado |
 |---|---|---|---|
-| **1** | [[COMPLETED-2026-03-06-MULTI-VISIT-RAWTEXT-BOUNDARIES|COMPLETED_2026-03-06_MULTI-VISIT-RAWTEXT-BOUNDARIES.md]] | Deteccion de boundaries de visitas desde raw text | Completado (PR #216) |
-| **2** | [[PLAN-2026-03-07-PER-VISIT-FIELD-EXTRACTION|PLAN_2026-03-07_PER-VISIT-FIELD-EXTRACTION.md]] | Extraccion de campos clinicos por segmento de visita | Pendiente |
-| **3 (este)** | [[PLAN-2026-03-07-VISIT-SCOPING-OBSERVABILITY|PLAN_2026-03-07_VISIT-SCOPING-OBSERVABILITY.md]] | Observabilidad, debug tooling y documentacion de cierre | Pendiente / Condicional |
+| **1** | [[COMPLETED-2026-03-06-MULTI-VISIT-P1-RAWTEXT-BOUNDARIES|COMPLETED_2026-03-06_MULTI-VISIT_P1_RAWTEXT-BOUNDARIES.md]] | Deteccion de boundaries de visitas desde raw text | Completado (PR #216) |
+| **2** | [PLAN_2026-03-07_MULTI-VISIT_P2_PER-VISIT-FIELD-EXTRACTION.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/PLAN_2026-03-07_MULTI-VISIT_P2_PER-VISIT-FIELD-EXTRACTION.md) | Extraccion de campos clinicos por segmento + observations/actions | En progreso |
+| **3 (este)** | [[PLAN-2026-03-07-MULTI-VISIT-P3-VISIT-SCOPING-OBSERVABILITY|PLAN_2026-03-07_MULTI-VISIT_P3_VISIT-SCOPING-OBSERVABILITY.md]] | Observabilidad, metricas de cobertura y documentacion de cierre | Pendiente (condicional) |
+| **4** | [[PLAN-2026-03-07-MULTI-VISIT-P4-NER-LLM-ENRICHMENT|PLAN_2026-03-07_MULTI-VISIT_P4_NER-LLM-ENRICHMENT.md]] | NER/LLM sobre observations/actions -> campos granulares | Pendiente (condicional) |
 
 ---
 
