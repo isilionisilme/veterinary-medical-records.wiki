@@ -4,6 +4,7 @@
 
 **Rama:** `improvement/iteration-9-e2e`
 **PR:** [#163](https://github.com/isilionisilme/veterinary-medical-records/pull/163)
+**User Story:** [US-74](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/implementation-plan.md)
 **Prerequisito:** Playwright installed by Codex (setup on `improvement/playwright` branch, merged before this iteration starts).
 
 ## Context
