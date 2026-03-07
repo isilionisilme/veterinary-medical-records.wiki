@@ -3,7 +3,7 @@
 > **Operational rules:** See [execution-rules.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/execution-rules.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Rama:** `improvement/iteration-12-final`
-**PR:** #169
+**PR:** [#169](https://github.com/isilionisilme/veterinary-medical-records/pull/169)
 **Prerequisito:** Iteration 11 merged to `main`.
 
 ## Context

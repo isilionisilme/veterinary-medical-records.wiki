@@ -3,7 +3,7 @@
 > **Operational rules:** See [execution-rules.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/execution-rules.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Rama:** `improvement/iteration-9-e2e`
-**PR:** #163 (single PR → `main`)
+**PR:** [#163](https://github.com/isilionisilme/veterinary-medical-records/pull/163)
 **Prerequisito:** Playwright installed by Codex (setup on `improvement/playwright` branch, merged before this iteration starts).
 
 ## Context
