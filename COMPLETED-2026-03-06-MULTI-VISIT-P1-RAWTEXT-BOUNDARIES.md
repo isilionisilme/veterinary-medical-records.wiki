@@ -21,7 +21,7 @@ Este plan es la **Parte 1 de 4** del macro-plan de multi-visit scoping:
 |---|---|---|---|
 | **1 (esta)** | [[COMPLETED-2026-03-06-MULTI-VISIT-P1-RAWTEXT-BOUNDARIES|COMPLETED_2026-03-06_MULTI-VISIT_P1_RAWTEXT-BOUNDARIES.md]] | Deteccion de boundaries de visitas desde raw text | Completado (PR #216) |
 | **2** | [PLAN_2026-03-07_MULTI-VISIT_P2_PER-VISIT-FIELD-EXTRACTION.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/PLAN_2026-03-07_MULTI-VISIT_P2_PER-VISIT-FIELD-EXTRACTION.md) | Extraccion de campos clinicos por segmento de visita + observations/actions | En progreso |
-| **3** | [[PLAN-2026-03-07-MULTI-VISIT-P3-VISIT-SCOPING-OBSERVABILITY|PLAN_2026-03-07_MULTI-VISIT_P3_VISIT-SCOPING-OBSERVABILITY.md]] | Observabilidad, metricas de cobertura y documentacion de cierre | Pendiente (condicional) |
+| **3** | [[COMPLETED-2026-03-07-MULTI-VISIT-P3-VISIT-SCOPING-OBSERVABILITY|COMPLETED_2026-03-07_MULTI-VISIT_P3_VISIT-SCOPING-OBSERVABILITY.md]] | Observabilidad, metricas de cobertura y documentacion de cierre | Completado |
 | **4** | [[PLAN-2026-03-07-MULTI-VISIT-P4-NER-LLM-ENRICHMENT|PLAN_2026-03-07_MULTI-VISIT_P4_NER-LLM-ENRICHMENT.md]] | NER/LLM sobre observations/actions -> campos granulares | Pendiente (condicional) |
 
 ---
@@ -255,4 +255,4 @@ Este plan es la **Parte 1 de 3** de la implementacion completa de multi-visit sc
 |---|---|---|---|
 | **1 (esta)** | [[COMPLETED-2026-03-06-MULTI-VISIT-P1-RAWTEXT-BOUNDARIES|COMPLETED_2026-03-06_MULTI-VISIT_P1_RAWTEXT-BOUNDARIES.md]] | Deteccion de boundaries de visitas desde raw text | [#216](https://github.com/isilionisilme/veterinary-medical-records/pull/216) |
 | **2** | [PLAN_2026-03-07_MULTI-VISIT_P2_PER-VISIT-FIELD-EXTRACTION.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/PLAN_2026-03-07_MULTI-VISIT_P2_PER-VISIT-FIELD-EXTRACTION.md) | Extraccion de campos clinicos por segmento de visita | Pendiente |
-| **3 (condicional)** | [[PLAN-2026-03-07-MULTI-VISIT-P3-VISIT-SCOPING-OBSERVABILITY|PLAN_2026-03-07_MULTI-VISIT_P3_VISIT-SCOPING-OBSERVABILITY.md]] | Observabilidad, debug tooling y documentacion de cierre | Pendiente |
+| **3 (condicional)** | [[COMPLETED-2026-03-07-MULTI-VISIT-P3-VISIT-SCOPING-OBSERVABILITY|COMPLETED_2026-03-07_MULTI-VISIT_P3_VISIT-SCOPING-OBSERVABILITY.md]] | Observabilidad, debug tooling y documentacion de cierre | Completado |

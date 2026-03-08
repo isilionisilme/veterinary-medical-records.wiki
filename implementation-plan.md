@@ -2638,7 +2638,7 @@ _Acceptance criteria defined in the linked plan._
 
 **Status:** Planned (conditional)
 
-**Plan:** [[PLAN-2026-03-07-MULTI-VISIT-P3-VISIT-SCOPING-OBSERVABILITY|PLAN_2026-03-07_MULTI-VISIT_P3_VISIT-SCOPING-OBSERVABILITY.md]]
+**Plan:** [PLAN_2026-03-07_MULTI-VISIT_P3_VISIT-SCOPING-OBSERVABILITY.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/PLAN_2026-03-07_MULTI-VISIT_P3_VISIT-SCOPING-OBSERVABILITY.md)
 
 **User Story**
 As a developer, I want observability endpoints or logs that show how the system assigned each data field to a visit so that I can diagnose and fix incorrect visit scoping without guesswork.
