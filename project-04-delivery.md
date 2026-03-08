@@ -6,6 +6,7 @@ Defines what was delivered and how it evolved.
 
 ## Contents
 
+- [[project-Backlog|Backlog]] — Shared category documentation.
 - [[project-plans|plans]] — Stores active implementation plans.
 - [[copilot-usage|copilot-usage]] — This document summarizes the **real GitHub Copilot usage** for this project during the February 2026 development period, consolidated from...
 - [[delivery-summary|delivery-summary]] — Audited the backend against the 12-Factor App methodology. Implemented 4 of 5 top-priority items (1 discarded — SQLite concurrency risk).

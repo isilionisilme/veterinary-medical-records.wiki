@@ -93,7 +93,7 @@ See [projects/README.md](https://github.com/isilionisilme/veterinary-medical-rec
 
 ## Evaluator first-pass (recommended, 10-15 min)
 
-1. [[README|README.md]] — Docker-first quickstart, smoke path, and repository overview.
+1. [[-README|README.md]] — Docker-first quickstart, smoke path, and repository overview.
 2. [[product-design|product-design.md]] — problem framing and intended outcomes.
 3. [[technical-design|technical-design.md]] — architecture, contracts, and invariants.
 4. [[index|ADR index]] — architecture decision records and trade-off rationale.
@@ -111,14 +111,15 @@ If documents conflict, resolve in this order:
 1. [[technical-design|technical-design.md]] — contracts and invariants
 2. [[ux-design|ux-design.md]] — interaction contract
 3. [[product-design|product-design.md]] — system meaning and governance boundary
-4. [[implementation-plan|implementation-plan.md]] — sequencing and acceptance criteria
-5. [[backend-implementation|backend-implementation.md]] and [[frontend-implementation|frontend-implementation.md]] — implementation notes
+4. [[implementation-plan|implementation-plan.md]] — release sequencing
+5. [[Backlog-README|Backlog/README.md]] and backlog item files — story scope and acceptance criteria
+6. [[backend-implementation|backend-implementation.md]] and [[frontend-implementation|frontend-implementation.md]] — implementation notes
 
 Shared docs (`docs/shared/*`) apply globally within their scope.
 
 ## Contribution and quality gates
 
-For daily development and pull-request readiness checks, use the local quality-gate commands listed in [README.md](README#local-quality-gates-before-pushing).
+For daily development and pull-request readiness checks, use the local quality-gate commands listed in [README.md](-README#local-quality-gates-before-pushing).
 
 ## Dependency justification (Technical Design Appendix E3)
 

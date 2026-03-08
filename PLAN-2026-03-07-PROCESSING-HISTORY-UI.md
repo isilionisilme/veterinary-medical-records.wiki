@@ -4,7 +4,7 @@
 
 **Branch:** `veterinary-medical-records/feat/processing-history-ui`
 **PR:** Pending (branch PR not created yet)
-**User Story:** [US-78](implementation-plan#us-78)
+**User Story:** [[us-78-enhanced-processing-history-ui-for-evaluator-obser|US-78]]
 **Prerequisite:** `main` stable with green tests.
 **Worktree:** `D:/Git/veterinary-medical-records`
 **CI Mode:** `2) Pipeline depth-1 gate` (default)
