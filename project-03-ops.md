@@ -6,11 +6,11 @@ Defines how we operate and validate quality.
 
 ## Contents
 
-- [[execution-rules|execution-rules]] — **Active plan file:** The agent attaches the relevant `PLAN_*.md` file when executing `Continúa`. Each plan file contains: Execution Status...
+- [[execution-rules|execution-rules]] — This file is kept for compatibility. Canonical operational behavior lives in
 - [[manual-qa-regression-checklist|manual-qa-regression-checklist]] — Purpose: user-centered manual regression checklist grouped by shared environment to minimize context switching between test cases.
+- [[plan-creation|plan-creation]] — Create a plan when work requires coordinated multi-step delivery, multiple checkpoints, explicit hard-gates, or multi-agent handoffs.
 - [[plan-e2e-test-coverage|plan-e2e-test-coverage]] — Definir todas las funcionalidades verificables desde la perspectiva del usuario, agruparlas en escenarios de uso coherentes y crear tests...
-- [[plan-execution-protocol|plan-execution-protocol]] — This protocol governs how AI agents execute plan steps in a structured, auditable, and semi-unattended manner. It defines execution rules...
-- [[plan-management|plan-management]] — Create a plan when work requires coordinated multi-step delivery, multiple commits, explicit hard-gates, or assignment between planning and...
+- [[plan-execution-protocol|plan-execution-protocol]] — Define a deterministic execution protocol so plans, git operations, and hard-gates stay synchronized.
 
 ## Governance
 
