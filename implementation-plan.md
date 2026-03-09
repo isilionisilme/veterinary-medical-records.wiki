@@ -532,6 +532,7 @@ Establish modular architecture, comprehensive test coverage, production hardenin
 - [[imp-03-plan-execution-guard-enforcement-local-ci|IMP-03 — Plan Execution Guard Enforcement (Local + CI)]] (Planned)
 - [[imp-04-active-plan-migration-and-global-index-cleanup|IMP-04 — Active Plan Migration and Global Index Cleanup]] (Planned)
 - [[imp-05-plan-root-file-naming-alignment|IMP-05 — Plan Root File Naming Alignment]] (Implemented)
+- [[imp-06-preflight-wrapper-integrity-and-l3-entrypoint-hardening|IMP-06 — Preflight Wrapper Integrity and L3 Entrypoint Hardening]] (Planned)
 
 ---
 

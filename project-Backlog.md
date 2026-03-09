@@ -35,6 +35,7 @@ Navigation index for this section.
 - [[imp-03-plan-execution-guard-enforcement-local-ci|imp-03-plan-execution-guard-enforcement-local-ci]] — **Status:** Planned
 - [[imp-04-active-plan-migration-and-global-index-cleanup|imp-04-active-plan-migration-and-global-index-cleanup]] — **Status:** Planned
 - [[imp-05-plan-root-file-naming-alignment|imp-05-plan-root-file-naming-alignment]] — **Status:** Implemented
+- [[imp-06-preflight-wrapper-integrity-and-l3-entrypoint-hardening|imp-06-preflight-wrapper-integrity-and-l3-entrypoint-hardening]] — **Status:** Planned
 - [[Backlog-README|README]] — This directory contains the consolidated backlog for veterinary-medical-records. Each user story and improvement has a dedicated file...
 - [[us-01-upload-document-api|us-01-upload-document-api]] — **Status**: Implemented (2026-02-16)
 - [[us-02-view-document-status|us-02-view-document-status]] — **Status**: Implemented (2026-02-16)
