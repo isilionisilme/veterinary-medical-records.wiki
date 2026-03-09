@@ -7,6 +7,7 @@ Stores active implementation plans.
 ## Contents
 
 - [[project-completed|completed]] — Stores completed plan records.
+- [[project-PLAN_2026-03-09_IMP-01-CANONICAL-POLICY-ALIGNMENT|PLAN_2026-03-09_IMP-01-CANONICAL-POLICY-ALIGNMENT]] — Shared category documentation.
 - [[PLAN-2026-02-28-DOCS-IMPROVEMENT|PLAN_2026-02-28_DOCS-IMPROVEMENT]] — **Branch:** `docs/documentation-refactor` **PR:** [#154](https://github.com/isilionisilme/veterinary-medical-records/pull/154) **User...
 - [[PLAN-2026-03-07-MULTI-VISIT-P4-NER-LLM-ENRICHMENT|PLAN_2026-03-07_MULTI-VISIT_P4_NER-LLM-ENRICHMENT]] — **Branch:** pendiente **PR:** pendiente **Prerequisite:** `main` con Plan 2 (observations/actions) y Plan 3 (metricas de cobertura)...
 
