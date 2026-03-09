@@ -9,7 +9,7 @@ last-updated: 2026-03-02
 # UX Design — Project Interaction Contract
 
 
-**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/README.md) / veterinary-medical-records / 01-product
+**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/README.md) / veterinary-medical-records / 01-product
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -223,7 +223,7 @@ Layout note:
 
 Schema-aware rendering mode (deterministic):
 - Medical Record MVP panel uses a single canonical structured contract (non-versioned).
-- Render the fixed section order above, with **Visitas** sourced from `visits[]` (per [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/01-product/technical-design.md), Appendix D9).
+- Render the fixed section order above, with **Visitas** sourced from `visits[]` (per [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/01-product/technical-design.md), Appendix D9).
 - Required document-level placeholders (for example NHC when missing) are driven by `medical_record_view.field_slots[]` in Appendix D9, not by UI hardcoding.
 - No heuristics grouping in UI; grouping comes from `visits[]` in the canonical contract.
 
@@ -289,7 +289,7 @@ Empty states (deterministic):
 
 Otros campos detectados:
 - This section is a contract-driven bucket for explicit unmapped/other items only; no UI-side classification.
-- If the contract does not expose an explicit unmapped bucket (for example `unmapped_fields[]` / `other_fields[]`), implementation is blocked until technical alignment is defined in [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/01-product/technical-design.md).
+- If the contract does not expose an explicit unmapped bucket (for example `unmapped_fields[]` / `other_fields[]`), implementation is blocked until technical alignment is defined in [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/01-product/technical-design.md).
 
 Información del informe:
 - This section is always rendered as the final block.

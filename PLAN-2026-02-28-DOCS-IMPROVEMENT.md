@@ -2,13 +2,13 @@
 
 > **Operational rules:** See [[plan-execution-protocol|plan-execution-protocol.md]] for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
-**Branch:** `docs/documentation-refactor`
+**Branch:** `veterinary-medical-records/docs/d4r-consolidation-corrections-refresh`
 **PR:** [#154](https://github.com/isilionisilme/veterinary-medical-records/pull/154)
 **User Story:** [[implementation-plan|US-67]]
 **Prerequisite:** Iteration 12 merged to `main`.
-**Worktree:** `8420/veterinary-medical-records`
+**Worktree:** `D:/Git/veterinary-medical-records`
 **CI Mode:** Pipeline depth-1 gate (mode 2, default)
-**Agents:** Planning agent + Execution agent
+**Agents:** `[GPT-5.3]` · `[Codex]` · `[Claude]` (see model routing rule)
 **Automation Mode:** Supervisado
 
 ---
@@ -18,6 +18,7 @@
 1. **En cuanto termines una tarea, márcala como completada en el plan** (checkbox `[x]` inmediato, sin esperar lote).
 2. **Cuando llegues a una sugerencia de commit, lanza los tests L2** (`scripts/ci/test-L2.ps1`). Si no funcionan, repáralos. Cuando L2 esté verde, espera instrucciones del usuario.
 3. **No hagas commit ni push sin aprobación** explícita del usuario.
+4. **Model routing (hard rule).** Each step has a `[Model]` tag. On step completion, check the `[Model]` tag of the next pending step. If it differs from the current model, STOP immediately and tell the user: "Next step recommends `[Model X]`. Switch to that model and say 'continue'." Do NOT auto-chain across model boundaries.
 
 ## Objective
 
@@ -73,88 +74,104 @@ The project's canonical documentation (`docs/projects/veterinary-medical-records
 > decide what stays and how it's organized (structure) → normalize format → polish style → automate.
 
 **Legend:**
-- 🔄 **auto-chain** — Execution agent executes; user reviews afterwards.
-- 🚧 **hard-gate** — Planning agent; requires user decision.
+- 🔄 **auto-chain** — Agent executes per `[Model]` tag; user reviews afterwards.
+- 🚧 **hard-gate** — User decision required; no model tag.
 
 > **Note:** 🔄/🚧 classify step *type* (auto-chain vs hard-gate). The protocol's ⏳/🚫/🔒 markers in §3 classify *execution state* at runtime.
 
 ### Phase 0 — Bootstrap
 
-- [x] D0-A 🔄 — Install doc tooling, root config, docs scripts (Execution agent) — ✅ `a7c2c3d7`
-- [x] D0-B 🚧 — Review + approve bootstrap changes (Planning agent) — ✅ `no-commit (review/approval)`
-- [x] D0-C 🚧 — Create docs PR, initialize PR tracking (Planning agent) — ✅ `no-commit (PR #154 creation)`
+- [x] D0-A 🔄 `[GPT-5.3]` — Install doc tooling, root config, docs scripts — ✅ `no-commit (tooling/config/scripts already present)`
+- [x] D0-B 🚧 — Review + approve bootstrap changes — ✅ `no-commit (user approved in chat, 2026-03-09)`
+
 
 ### Phase 1 — Inventory and audit (know what we have)
 
-- [x] D1-A 🚧 — Build current-state inventory of canonical docs: path, type, audience, staleness, status · skill: `microsoft-wiki-architect` (Planning agent) — ✅ `no-commit (analysis)`
-- [x] D1-B 🚧 — Detect duplicate/stale content → consolidation report with keep/merge/delete recommendations · skill: `duplicate-stale-detector` (Planning agent) — ✅ `no-commit (analysis)`
-- [x] D1-C 🚧 — User approves consolidation decisions (Planning agent) — ✅ `no-commit (user approval)`
-- [x] D1-D 🔄 — Apply consolidation/deprecation updates (Execution agent) — ✅ `9653c790`
-- [x] D1-E 🚧 — Full docs QA audit against current codebase reality · skill: `architecture-doc-auditor` (Planning agent) — ✅ `no-commit (analysis)`
-- [x] D1-F 🚧 — User prioritizes QA findings: fix now vs defer (Planning agent) — ✅ `no-commit (user approval)`
-- [x] D1-G 🔄 — Implement approved QA corrections (Execution agent) — ✅ `681e38e7`
+- [x] D1-A 🔄 `[GPT-5.3]` — Build current-state inventory of canonical docs: path, type, audience, staleness, status · skill: `microsoft-wiki-architect` — ✅ `no-commit (inventory refreshed + evidence artifact generated)`
+- [x] D1-B 🔄 `[GPT-5.3]` — Detect duplicate/stale content → consolidation report with keep/merge/delete recommendations · skill: `duplicate-stale-detector` — ✅ `no-commit (report refreshed + evidence artifact)`
+- [x] D1-C 🚧 — User approves consolidation decisions — ✅ `no-commit (user approved all actions: 1-4, 2026-03-09)`
+- [x] D1-D 🔄 `[GPT-5.3]` — Apply consolidation/deprecation updates — ✅ `no-commit (delivery metrics + history alignment applied)`
+- [x] D1-E 🔄 `[GPT-5.3]` — Full docs QA audit against current codebase reality · skill: `architecture-doc-auditor` — ✅ `no-commit (QA findings refreshed against current repository)`
+- [x] D1-F 🚧 — User prioritizes QA findings: fix now vs defer — ✅ `no-commit (user selected option 1=all, 2026-03-09)`
+- [x] D1-G 🔄 `[GPT-5.3]` — Implement approved QA corrections — ✅ `no-commit (architecture + delivery links/metrics corrected)`
+
+> 📌 **Commit checkpoint — Phase 1 complete.** Suggested message: `docs(audit): consolidation + QA corrections`. Run L2 tests; if red, fix and re-run until green. Then wait for user.
 
 ### Phase 2 — Structure and taxonomy (organize what survives)
 
-- [x] D2-A 🚧 — Propose target taxonomy and folder hierarchy based on clean inventory; user approves · skill: `microsoft-wiki-architect` (Planning agent) — ✅ `no-commit (analysis + user approval v2)`
-- [x] D2-B 🔄 — Migrate files to approved structure and update internal links (Execution agent) — ✅ `no-commit (implemented in PR #154 merge)`
-- [x] D2-C 🚧 — User validation of migrated structure and content integrity · skill: `microsoft-wiki-qa` (Planning agent) — ✅ `no-commit (validated in PR-A docs/wiki-naming-cleanup)`
+- [ ] D2-A 🚧 — Propose target taxonomy and folder hierarchy based on clean inventory; user approves · skill: `microsoft-wiki-architect` ⏳ IN PROGRESS (GPT-5.3, 2026-03-09)
+- [ ] D2-B 🔄 `[GPT-5.3]` — Migrate files to approved structure and update internal links
+- [ ] D2-C 🚧 — User validation of migrated structure and content integrity · skill: `microsoft-wiki-qa`
+
+> 📌 **Commit checkpoint — Phase 2 complete.** Suggested message: `docs(structure): migrate to approved taxonomy`. Run L2 tests; if red, fix and re-run until green. Then wait for user.
 
 ### Phase 3 — Templates and normalization
 
-- [x] D3-A 🚧 — Define templates per doc type (Diátaxis: tutorial, how-to, reference, explanation) · skill: `template-normalizer` (Planning agent) — ✅ `no-commit (analysis + user approval 2026-03-02)`
-- [x] D3-B 🚧 — User approval of templates (Planning agent) — ✅ `no-commit (user approval 2026-03-02)`
-- [x] D3-C 🔄 — Normalize existing docs to approved templates · skill: `template-normalizer` (Execution agent) — ✅ `no-commit (applied 2026-03-02, committed in D3-D)`
-- [x] D3-D 🚧 — User validation of normalized docs (Planning agent) — ✅ `c8daa6c8` (PR #184, CI green)
+- [ ] D3-A 🚧 — Define templates per doc type (Diátaxis: tutorial, how-to, reference, explanation) · skill: `template-normalizer`
+- [ ] D3-B 🚧 — User approval of templates
+- [ ] D3-C 🔄 `[GPT-5.3]` — Normalize existing docs to approved templates · skill: `template-normalizer`
+- [ ] D3-D 🚧 — User validation of normalized docs
+
+> 📌 **Commit checkpoint — Phase 3 complete.** Suggested message: `docs(templates): normalize to Diátaxis templates`. Run L2 tests; if red, fix and re-run until green. Then wait for user.
 
 ### Phase 4 — Navigation
 
-- [x] D4-A 🔄 — Build sitemap, TOCs, breadcrumbs for canonical docs · tool: `doctoc` (Execution agent) — ✅ `01375f23`
-- [ ] D4-B 🚧 — User validation of navigation quality (Planning agent)
+- [ ] D4-A 🔄 `[GPT-5.3]` — Build sitemap, TOCs, breadcrumbs for canonical docs · tool: `doctoc`
+- [ ] D4-B 🚧 — User validation of navigation quality
+
+> 📌 **Commit checkpoint — Phase 4 complete.** Suggested message: `docs(nav): add sitemap, TOCs, breadcrumbs`. Run L2 tests; if red, fix and re-run until green. Then wait for user.
 
 ### Phase 5 — Format and Markdown standardization
 
-- [ ] D5-A 🔄 — Run markdown lint autofix + prettier write on docs scope · tools: `markdownlint-cli2`, `prettier` (Execution agent)
-- [ ] D5-B 🚧 — User review formatting diff (Planning agent)
-- [ ] D5-C 🚧 — Define frontmatter schema(s) and validation approach · skill: `frontmatter-validator` (Planning agent)
-- [ ] D5-D 🔄 — Apply frontmatter + implement validator script · skill: `frontmatter-validator` (Execution agent)
-- [ ] D5-E 🚧 — User review metadata correctness (Planning agent)
-- [ ] D5-F 🔄 — Run broken link/anchor checks → produce report · tool: `markdown-link-check` (Execution agent)
-- [ ] D5-G 🔄 — Fix broken links/anchors · tool: `markdown-link-check` (Execution agent)
+- [ ] D5-A 🔄 `[GPT-5.3]` — Run markdown lint autofix + prettier write on docs scope · tools: `markdownlint-cli2`, `prettier`
+- [ ] D5-B 🚧 — User review formatting diff
+- [ ] D5-C 🚧 — Define frontmatter schema(s) and validation approach · skill: `frontmatter-validator`
+- [ ] D5-D 🔄 `[GPT-5.3]` — Apply frontmatter + implement validator script · skill: `frontmatter-validator`
+- [ ] D5-E 🚧 — User review metadata correctness
+- [ ] D5-F 🔄 `[GPT-5.3]` — Run broken link/anchor checks → produce report · tool: `markdown-link-check`
+- [ ] D5-G 🔄 `[GPT-5.3]` — Fix broken links/anchors · tool: `markdown-link-check`
+
+> 📌 **Commit checkpoint — Phase 5 complete.** Suggested message: `docs(format): lint, frontmatter, link fixes`. Run L2 tests; if red, fix and re-run until green. Then wait for user.
 
 ### Phase 6 — Readability and style
 
-- [ ] D6-A 🚧 — Readability analysis and prioritized report (Planning agent)
-- [ ] D6-B 🚧 — Rewrite key pages for clarity/scannability with Mermaid diagrams and source citations · skill: `microsoft-wiki-page-writer` (Planning agent)
-- [ ] D6-C 🚧 — User validation of rewritten technical content (Planning agent)
-- [ ] D6-D 🚧 — Define canonical glossary and approved terminology · skill: `terminology-enforcer` (Planning agent)
-- [ ] D6-E 🚧 — User approval of glossary (Planning agent)
-- [ ] D6-F 🔄 — Apply terminology consistency updates across scope · skill: `terminology-enforcer` (Execution agent)
+- [ ] D6-A 🔄 `[GPT-5.3]` — Readability analysis and prioritized report
+- [ ] D6-B 🔄 `[Claude]` — Rewrite key pages for clarity/scannability with Mermaid diagrams and source citations · skill: `microsoft-wiki-page-writer`
+- [ ] D6-C 🚧 — User validation of rewritten technical content
+- [ ] D6-D 🔄 `[Claude]` — Define canonical glossary and approved terminology · skill: `terminology-enforcer`
+- [ ] D6-E 🚧 — User approval of glossary
+- [ ] D6-F 🔄 `[GPT-5.3]` — Apply terminology consistency updates across scope · skill: `terminology-enforcer`
+
+> 📌 **Commit checkpoint — Phase 6 complete.** Suggested message: `docs(readability): rewrite key pages, glossary, terminology`. Run L2 tests; if red, fix and re-run until green. Then wait for user.
 
 ### Phase 7 — Onboarding and changelog
 
-- [ ] D7-A 🚧 — Generate audience-tailored onboarding guides (Contributor, Staff Engineer, Executive, PM) · skill: `microsoft-wiki-onboarding` (Planning agent)
-- [ ] D7-B 🚧 — User review + approve onboarding guides (Planning agent)
-- [ ] D7-C 🚧 — Generate structured changelog from git history · skill: `microsoft-wiki-changelog` (Planning agent)
-- [ ] D7-D 🚧 — User review changelog (Planning agent)
+- [ ] D7-A 🔄 `[Claude]` — Generate audience-tailored onboarding guides (Contributor, Staff Engineer, Executive, PM) · skill: `microsoft-wiki-onboarding`
+- [ ] D7-B 🚧 — User review + approve onboarding guides
+- [ ] D7-C 🔄 `[GPT-5.3]` — Generate structured changelog from git history · skill: `microsoft-wiki-changelog`
+- [ ] D7-D 🚧 — User review changelog
+
+> 📌 **Commit checkpoint — Phase 7 complete.** Suggested message: `docs(onboarding): guides + changelog`. Run L2 tests; if red, fix and re-run until green. Then wait for user.
 
 ### Phase 8 — Maintenance and automation
 
-- [ ] D8-A 🚧 — Design docs QA CI pipeline · skill: `docs-pr-gatekeeper` (Planning agent)
-- [ ] D8-B 🔄 — Implement CI workflow + script wiring · skill: `docs-pr-gatekeeper` (Execution agent)
-- [ ] D8-C 🚧 — User verifies expected pass/fail behavior in CI (Planning agent)
+- [ ] D8-A 🚧 — Design docs QA CI pipeline · skill: `docs-pr-gatekeeper`
+- [ ] D8-B 🔄 `[GPT-5.3]` — Implement CI workflow + script wiring · skill: `docs-pr-gatekeeper`
+- [ ] D8-C 🚧 — User verifies expected pass/fail behavior in CI
+
+> 📌 **Commit checkpoint — Phase 8 complete.** Suggested message: `ci(docs): QA pipeline for docs PRs`. Run L2 tests; if red, fix and re-run until green. Then wait for user.
 
 ### Closure
 
-- [ ] D9-A 🚧 — Final smoke review and acceptance criteria verification · skill: `microsoft-wiki-qa` (Planning agent)
-- [ ] D9-B 🚧 — Documentacion wiki: publicar actualizaciones o cerrar con `no-doc-needed` justificado (Planning agent)
+- [ ] D9-A 🔄 `[GPT-5.3]` — Final smoke review and acceptance criteria verification · skill: `microsoft-wiki-qa`
+- [ ] D9-B 🚧 — Documentacion wiki: publicar actualizaciones o cerrar con `no-doc-needed` justificado
 
 ---
 
 ## Prompt Queue
 
-> Pre-written prompts for semi-unattended execution. Execution agent reads these directly.
-> Prompts that depend on prior results are marked "just-in-time" — Planning agent writes them after the dependency resolves.
+> Pre-written prompts for semi-unattended execution. The assigned `[Model]` reads these directly.
+> Prompts that depend on prior results are marked "just-in-time" — written after the dependency resolves.
 
 ### D5-A — Markdown lint + Prettier
 
@@ -162,7 +179,7 @@ Run `npx markdownlint-cli2 "docs/**/*.md" --fix` then `npx prettier --write "doc
 
 ### D5-D — Frontmatter + validator script
 
-Just-in-time — Planning agent writes after D5-C defines schema.
+Just-in-time — written after D5-C defines schema.
 
 ### D5-F — Broken link/anchor check
 
@@ -170,15 +187,15 @@ Run `npx markdown-link-check docs/**/*.md --config .markdown-link-check.json`. C
 
 ### D5-G — Fix broken links
 
-Just-in-time — Planning agent writes after D5-F report.
+Just-in-time — written after D5-F report.
 
 ### D6-F — Terminology consistency
 
-Just-in-time — Planning agent writes after D6-D/D6-E glossary approval.
+Just-in-time — written after D6-D/D6-E glossary approval.
 
 ### D8-B — CI workflow wiring
 
-Just-in-time — Planning agent writes after D8-A pipeline design.
+Just-in-time — written after D8-A pipeline design.
 
 ---
 
@@ -200,7 +217,13 @@ _Empty._
 
 ### D1-A — Document inventory
 
-**40 files** in scope | **~83,650 words** | Collected 2026-02-28
+**Refresh 2026-03-09 (execution):** **188 files** in scope | **179,938 words**
+
+- Evidence artifact: `tmp/d1a_inventory_2026-03-09.csv` (path, title, words per file)
+- Method: `rg --files` over `docs/projects/veterinary-medical-records`, `docs/shared`, and `docs/README.md`
+- Note: Scope contains substantially more docs than the original 2026-02-28 baseline snapshot.
+
+**Baseline snapshot 2026-02-28:** **40 files** in scope | **~83,650 words**
 
 | Path | Title | Type | Audience | Status | Words | Notes |
 |---|---|---|---|---|---|---|
@@ -256,6 +279,25 @@ _Empty._
 
 ### D1-B — Duplicate/stale findings
 
+**Refresh 2026-03-09 (execution):** `188` files analyzed | evidence: `tmp/d1b_duplicate_stale_report_2026-03-09.json`
+
+#### Current findings (prioritized)
+
+| Type | Severity | File(s) | Evidence | Suggested action |
+|---|---|---|---|---|
+| Contradiction | **High** | `docs/projects/veterinary-medical-records/04-delivery/delivery-summary.md` | Contains legacy claims: "65 tests across 22 spec files" and "20->65 tests, 8->22 specs" while current validated baseline in this plan is `64/21`. | Update Delivery Summary metrics and headings to current baseline.
+| Contradiction | **Medium** | `docs/projects/veterinary-medical-records/04-delivery/implementation-history.md` | Iteration 12 row still references "65 E2E tests (22 specs)". | Align historical summary wording or add explicit note clarifying superseded counts.
+| Stale historical artifact | Medium | `docs/projects/veterinary-medical-records/99-archive/cto-review-verdict.md` | Historical snapshot banner present; archive doc still carries old evaluation context. | Keep archived; ensure links point to current canonical delivery docs only.
+| Stale historical artifact | Medium | `docs/projects/veterinary-medical-records/99-archive/codebase-audit.md` | Historical snapshot banner present; findings are resolved. | Keep archived; avoid using for current-state claims.
+| Stale historical artifact | Medium | `docs/projects/veterinary-medical-records/99-archive/12-factor-audit.md` | Historical snapshot banner present; backlog items resolved. | Keep archived; do not treat as active guidance.
+| Duplicate/overlap risk | Low | `delivery-summary.md` vs `implementation-history.md` | Both summarize iteration outcomes and metrics; overlap remains by design but can drift. | Keep both with strict separation: `history` timeline only, `summary` aggregate metrics only.
+
+#### Notes on automated similarity scan
+
+- A token-based near-duplicate scan was run for deterministic evidence output.
+- Result produced high false positives in templated backlog/plan files; pair scores are therefore advisory only.
+- Consolidation decisions above are based on direct textual evidence (`rg`) in active canonical docs.
+
 **4 stale** | **5 duplicate pairs** | **3 contradictions** | Collected 2026-02-28
 
 #### Stale files (content-based; all committed within 90 days but content outdated)
@@ -296,6 +338,22 @@ _Empty._
 7. **CONSOLIDATE** COMPLETED_ITER-9 with full plan file
 
 ### D1-E — QA audit findings
+
+**Refresh 2026-03-09 (execution): 5 findings** — Critical: 0, High: 2, Medium: 2, Low: 1
+
+| # | Sev | File | Finding | Suggested fix |
+|---|---|---|---|---|
+| 1 | **High** | `docs/projects/veterinary-medical-records/02-tech/architecture.md` | Quality metrics table shows `E2E specs | 64 (21 spec files)`; repository docs baseline and delivery docs use 65 test count. | Update architecture quality row to `65 tests (21 spec files)` (or explicit `E2E tests`). |
+| 2 | **High** | `docs/projects/veterinary-medical-records/02-tech/architecture.md` | Project structure says `hooks -> 8 custom hooks`; current production hooks under `frontend/src/hooks` are far higher (28 non-test modules). | Update hook count/description to avoid stale fixed number. |
+| 3 | **Med** | `docs/projects/veterinary-medical-records/02-tech/architecture.md` | Related docs link points to `refactor/delivery-summary.md`, path no longer exists in current taxonomy. | Replace with `../04-delivery/delivery-summary.md`. |
+| 4 | **Med** | `docs/projects/veterinary-medical-records/04-delivery/delivery-summary.md` | Source-of-truth link points to `../implementation/implementation-history.md`; current file sits in same folder as `implementation-history.md`. | Replace with `implementation-history.md`. |
+| 5 | **Low** | `docs/projects/veterinary-medical-records/02-tech/architecture.md` | Related docs list links `product-design.md` and `ux-design.md` relative to `02-tech`; these files live in `../01-product/`. | Update links to `../01-product/product-design.md` and `../01-product/ux-design.md`. |
+
+**Evidence sampled during audit:**
+
+- Code structure: `backend/app` contains `api`, `application`, `domain`, `infra`, `ports`; `frontend/src` contains `api`, `components`, `constants`, `extraction`, `hooks`, `lib`, `types`.
+- E2E discovery: `frontend/e2e` has `21` spec files.
+- Direct text evidence lines: `architecture.md` line with "8 custom hooks", `architecture.md` quality row with "64 (21 spec files)", and stale link `refactor/delivery-summary.md`; `delivery-summary.md` line with `../implementation/implementation-history.md`.
 
 **13 findings** — Critical: 2, High: 2, Medium: 6, Low: 3 | Collected 2026-02-28
 

@@ -2,7 +2,7 @@
 
 **Date:** 2026-02-25
 **PR:** [#150](https://github.com/isilionisilme/veterinary-medical-records/pull/150)
-**User Story:** [US-73](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/implementation-plan.md)
+**User Story:** [US-73](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/plans/implementation-plan.md)
 **Branch:** `improvement/iteration-4` → `main`
 
 ## Context

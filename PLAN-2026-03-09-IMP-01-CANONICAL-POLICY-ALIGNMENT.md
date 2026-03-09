@@ -215,7 +215,7 @@ These inconsistencies enable ambiguous execution behavior across different agent
    ```markdown
    ### Pre-PR Requirements
 
-   Before opening or updating a PR, the pre-PR commit history review hard rule defined in [way-of-working.md §5](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/shared/03-ops/way-of-working.md#5-pull-request-workflow) must be satisfied.
+   Before opening or updating a PR, the pre-PR commit history review hard rule defined in [way-of-working.md §5](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/shared/03-ops/way-of-working.md#5-pull-request-workflow) must be satisfied.
    ```
 
 3. Verify: both files reference the pre-PR review rule and the canonical definition lives in way-of-working.md.

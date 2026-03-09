@@ -1,10 +1,10 @@
 # Plan: Iteration 12 (Final) — E2E Phase 3-4 + WCAG + final polish
 
-> **Operational rules:** See [execution-rules.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/execution-rules.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
+> **Operational rules:** See [execution-rules.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/plans/completed/execution-rules.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Rama:** `improvement/iteration-12-final`
 **PR:** [#169](https://github.com/isilionisilme/veterinary-medical-records/pull/169)
-**User Story:** [US-74](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/implementation-plan.md)
+**User Story:** [US-74](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/plans/implementation-plan.md)
 **Prerequisito:** Iteration 11 merged to `main`.
 
 ## Context
@@ -485,7 +485,7 @@ Components currently **without** adequate aria/role/tabIndex coverage:
 ```markdown
 # Architecture Overview
 
-> One-page summary for evaluators. For full detail, see [technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/technical-design.md).
+> One-page summary for evaluators. For full detail, see [technical-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/plans/completed/technical-design.md).
 
 ## Tech stack
 
@@ -523,10 +523,10 @@ graph TB
 
 | Decision | Record |
 |----------|--------|
-| Hexagonal architecture | [ADR-ARCH-0001](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/adr/ADR-ARCH-0001-modular-monolith.md) |
-| SQLite as primary DB | [ADR-ARCH-0002](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/adr/ADR-ARCH-0002-sqlite-database.md) |
-| Raw SQL over ORM | [ADR-ARCH-0003](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/adr/ADR-ARCH-0003-raw-sql-repository-pattern.md) |
-| In-process async processing | [ADR-ARCH-0004](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/adr/ADR-ARCH-0004-in-process-async-processing.md) |
+| Hexagonal architecture | [ADR-ARCH-0001](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/plans/completed/adr/ADR-ARCH-0001-modular-monolith.md) |
+| SQLite as primary DB | [ADR-ARCH-0002](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/plans/completed/adr/ADR-ARCH-0002-sqlite-database.md) |
+| Raw SQL over ORM | [ADR-ARCH-0003](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/plans/completed/adr/ADR-ARCH-0003-raw-sql-repository-pattern.md) |
+| In-process async processing | [ADR-ARCH-0004](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/plans/completed/adr/ADR-ARCH-0004-in-process-async-processing.md) |
 
 ## Data flow
 
@@ -584,7 +584,7 @@ graph TB
 
 4. **Add link to `architecture.md`** in the "Architecture at a glance" section:
    ```markdown
-   For a visual overview, see [architecture.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/docs/projects/veterinary-medical-records/02-tech/architecture.md).
+   For a visual overview, see [architecture.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/plans/completed/docs/projects/veterinary-medical-records/02-tech/architecture.md).
    ```
 
 5. **Verify existing links** — All relative links in README must still resolve.

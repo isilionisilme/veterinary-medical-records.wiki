@@ -9,7 +9,7 @@ last-updated: 2026-03-02
 # Delivery Summary — `improvement/refactor`
 
 
-**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/README.md) / veterinary-medical-records / 04-delivery
+**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/README.md) / veterinary-medical-records / 04-delivery
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -55,7 +55,7 @@ last-updated: 2026-03-02
   - [Phase D — Testing depth + architecture](#phase-d--testing-depth--architecture)
   - [Operational improvements (Iter 11)](#operational-improvements-iter-11)
 - [Iteration 12 — E2E Coverage Expansion + Accessibility + Project Close-Out (Phase 19)](#iteration-12--e2e-coverage-expansion--accessibility--project-close-out-phase-19)
-  - [Phase A — E2E expansion (20→65 tests, 8→22 specs)](#phase-a--e2e-expansion-20%E2%86%9265-tests-8%E2%86%9222-specs)
+  - [Phase A — E2E expansion (20→65 tests, 8→21 specs)](#phase-a--e2e-expansion-20%E2%86%9265-tests-8%E2%86%9221-specs)
   - [Phase B — WCAG accessibility](#phase-b--wcag-accessibility)
   - [Phase C — Architecture & README](#phase-c--architecture--readme)
   - [Phase D — Documentation close-out](#phase-d--documentation-close-out)
@@ -63,7 +63,7 @@ last-updated: 2026-03-02
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 > Quantitative record of what was delivered across 7 phases + Iterations 2–9.  
-> Source of truth for execution details: [`implementation-history.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/implementation/implementation-history.md).
+> Source of truth for execution details: [[implementation-history|`implementation-history.md`]].
 
 ---
 
@@ -73,7 +73,7 @@ last-updated: 2026-03-02
 |--------|-------------------|--------|--------|--------|---------|---------|-------------------|
 | Backend tests | 263 | 317 | 372 | 372+ | 372+ | 395 | **395** |
 | Frontend tests | 168 | 226 | 263 | 263+ | 263+ | 287 | **287** |
-| E2E tests | 0 | 0 | 0 | **5 specs** | 5 specs | 20 tests (8 specs) | **64 tests (21 specs)** |
+| E2E tests | 0 | 0 | 0 | **5 specs** | 5 specs | 20 tests (8 specs) | **65 tests (21 specs)** |
 | Backend coverage | 87% | 90% | 90% | 90% | 90% (≥85% enforced) | 91% (≥85% enforced) | **91%** (≥85% enforced) |
 | Frontend coverage | ~65% | 82.6% | 85% | 85% | 85% (≥80% enforced) | ~87% (≥80% enforced) | **~87%** (≥80% enforced) |
 | CI jobs | 7 | 6 | 8 | 9 (+E2E) | 9 (path-filtered + cached) | 9 (path-filtered + cached) | 10 (+ a11y audit) |
@@ -94,7 +94,7 @@ Audited the backend against the 12-Factor App methodology. Implemented 4 of 5 to
 | Admin CLI | New `cli.py` (54 LOC): `db-schema`, `db-check`, `config-check` commands |
 | Discarded: Worker profile | SQLite single-writer prevents reliable multi-process — documented in ADR-ARCH-0002 |
 
-**Audit record:** [`12-factor-audit.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/12-factor-audit.md)
+**Audit record:** [`12-factor-audit.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/12-factor-audit.md)
 
 ---
 
@@ -137,7 +137,7 @@ Key extracted components: `PdfViewer` (831), `DocumentsSidebar` (430), `FieldEdi
 
 `App.test.tsx` (3,693 LOC monolithic suite) → redistributed across 20 per-component test files matching the new structure.
 
-**Audit record:** [`codebase-audit.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/codebase-audit.md)
+**Audit record:** [`codebase-audit.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/codebase-audit.md)
 
 ---
 
@@ -175,15 +175,15 @@ Key improvements: removed duplicated suites, added `cli.py` tests (was 0%), impr
 
 | ADR | Decision | Key trade-off |
 |-----|----------|--------------|
-| [ADR-ARCH-0001](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/adr/ADR-ARCH-0001-modular-monolith.md) | Modular monolith over microservices | Operational simplicity vs horizontal scaling |
-| [ADR-ARCH-0002](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/adr/ADR-ARCH-0002-sqlite-database.md) | SQLite over PostgreSQL | Zero-ops vs multi-process concurrency |
-| [ADR-ARCH-0003](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/adr/ADR-ARCH-0003-raw-sql-repository-pattern.md) | Raw SQL + Repository over ORM | Full SQL control vs maintenance burden |
-| [ADR-ARCH-0004](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/adr/ADR-ARCH-0004-in-process-async-processing.md) | In-process async over Celery/RQ | Zero infrastructure vs automatic retry |
+| [ADR-ARCH-0001](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/adr/ADR-ARCH-0001-modular-monolith.md) | Modular monolith over microservices | Operational simplicity vs horizontal scaling |
+| [ADR-ARCH-0002](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/adr/ADR-ARCH-0002-sqlite-database.md) | SQLite over PostgreSQL | Zero-ops vs multi-process concurrency |
+| [ADR-ARCH-0003](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/adr/ADR-ARCH-0003-raw-sql-repository-pattern.md) | Raw SQL + Repository over ORM | Full SQL control vs maintenance burden |
+| [ADR-ARCH-0004](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/adr/ADR-ARCH-0004-in-process-async-processing.md) | In-process async over Celery/RQ | Zero infrastructure vs automatic retry |
 
 ### Other documentation
 
 - [[future-improvements|`future-improvements.md`]] — 2/4/8 week roadmap (18 items traced to audits and ADRs)
-- [`docs/projects/veterinary-medical-records/02-tech/adr/index.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/adr/index.md) — ADR index linking architecture decisions
+- [`docs/projects/veterinary-medical-records/02-tech/adr/index.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/adr/index.md) — ADR index linking architecture decisions
 - Root `README.md` enriched: architecture overview, ADR links, evaluator quickstart, quality gates, delivery evidence
 - `docs/README.md` updated: evaluator-first reading order, audit trail section
 
@@ -212,7 +212,7 @@ Final verification: all 7 CI checks green, PR #145 updated, no regressions. Plan
 
 ## Iteration 2 — CTO Verdict Improvements (Phase 8)
 
-Targeted improvements from [`cto-review-verdict.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/cto-review-verdict.md) — all 5 highest-leverage items addressed.
+Targeted improvements from [`cto-review-verdict.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/cto-review-verdict.md) — all 5 highest-leverage items addressed.
 
 | # | Improvement | Step | Detail |
 |---|---|---|---|
@@ -522,11 +522,11 @@ Infrastructure: 17 new `data-testid` attributes, `e2e/helpers.ts` reusable helpe
 **PR:** #169  
 **Branch:** `improvement/iteration-12-final`
 
-Final iteration: massive E2E expansion (20→65 tests), automated accessibility auditing, architecture documentation, and project close-out documentation.
+Final iteration: massive E2E expansion (20→65 tests, 8→21 specs), automated accessibility auditing, architecture documentation, and project close-out documentation.
 
-### Phase A — E2E expansion (20→65 tests, 8→22 specs)
+### Phase A — E2E expansion (20→65 tests, 8→21 specs)
 
-Playwright E2E suite expanded from 20 tests to **65 tests across 22 spec files**, completing all 4 phases of the E2E coverage plan.
+Playwright E2E suite expanded from 20 tests to **65 tests across 21 spec files**, completing all 4 phases of the E2E coverage plan.
 
 | Spec (new) | Tests | Plan step |
 |------------|-------|-----------|
@@ -572,6 +572,6 @@ Playwright E2E suite expanded from 20 tests to **65 tests across 22 spec files**
 | Test suite | **395 backend, 287 frontend, 65 E2E** — all green |
 | Backend coverage | **91%** (enforced ≥85%) |
 | Frontend coverage | **~87%** (enforced ≥80%) |
-| E2E specs | **22 files, 65 tests** (up from 20 tests / 8 files) |
+| E2E specs | **21 files, 65 tests** (up from 20 tests / 8 files) |
 | Accessibility | axe-core WCAG 2.1 AA: 0 critical violations |
 | New docs | architecture.md, Known Limitations reframe |

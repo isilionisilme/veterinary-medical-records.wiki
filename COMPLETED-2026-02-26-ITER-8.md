@@ -2,7 +2,7 @@
 
 **Date:** 2026-02-26
 **PRs:** [#156](https://github.com/isilionisilme/veterinary-medical-records/pull/156) (PR A — CI governance), [#157](https://github.com/isilionisilme/veterinary-medical-records/pull/157) (PR B — refactor + coverage)
-**User Story:** [US-73](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/implementation-plan.md)
+**User Story:** [US-73](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/plans/implementation-plan.md)
 **Branches:** `improvement/iteration-8-ci`, `improvement/iteration-8-refactor` → `main`
 
 ## Context

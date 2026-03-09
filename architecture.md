@@ -9,7 +9,7 @@ last-updated: 2026-03-02
 # Architecture Overview
 
 
-**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/README.md) / veterinary-medical-records / 02-tech
+**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/README.md) / veterinary-medical-records / 02-tech
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -106,7 +106,7 @@ frontend/src/
 ├── components/    → workspace/, viewer/, review/, structured/, ui/, app/, toast/
 ├── constants/     → shared constants
 ├── extraction/    → candidateSuggestions, fieldValidators
-├── hooks/         → 8 custom hooks (upload, editing, sidebar, filters, split-panel, rawTextActions, reviewedEditBlocker, sourcePanelState)
+├── hooks/         → 28 production custom hooks for upload, review, rendering, sidebar, filters, and reprocessing flows
 ├── lib/           → utils, filters, validators
 └── types/         → shared TypeScript interfaces
 ```
@@ -117,14 +117,14 @@ frontend/src/
 |--------|-------|
 | Backend tests | ~395 (≥91% coverage) |
 | Frontend tests | ~287 (≥87% coverage) |
-| E2E specs | 64 (21 spec files) |
+| E2E tests | 65 (21 spec files) |
 | CI jobs | 10 (path-filtered, ~4 min) |
 | Lint errors | 0 |
 
 ## Related documentation
 
 - [[technical-design|technical-design.md]] — Full architecture, contracts, state machines (~2K lines)
-- [product-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/product-design.md) — Product intent and semantics
-- [ux-design.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/ux-design.md) — Interaction contract and confidence UX rules
-- [delivery-summary.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/02-tech/refactor/delivery-summary.md) — Quantitative delivery evidence
+- [[product-design|product-design.md]] — Product intent and semantics
+- [[ux-design|ux-design.md]] — Interaction contract and confidence UX rules
+- [[delivery-summary|delivery-summary.md]] — Quantitative delivery evidence
 - [[index|ADR index]] — All architecture decision records

@@ -31,7 +31,7 @@ Every new plan MUST include:
 1. Create plan folder: `plans/<plan-folder>/`.
 2. Create root file: `plans/<plan-folder>/PLAN_<YYYY-MM-DD>_<SLUG>.md` (matching the folder name).
 3. Title: `# Plan: <name>`
-4. Operational rules pointer: `> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/03-ops/...)`
+4. Operational rules pointer: `> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/03-ops/...)`
 5. Metadata:
    - `**Branch:**`
    - `**PR:**` — Use `Pending (PR created on explicit user request)` as placeholder.
