@@ -6,6 +6,30 @@ Navigation index for this section.
 
 ## Contents
 
+- [[arch-01-decompose-review-service|arch-01-decompose-review-service]] — **Status:** Planned
+- [[arch-02-decompose-candidate-mining|arch-02-decompose-candidate-mining]] — **Status:** Planned
+- [[arch-03-add-ci-complexity-gates|arch-03-add-ci-complexity-gates]] — **Status:** Planned
+- [[arch-04-fix-infra-application-hex-violation|arch-04-fix-infra-application-hex-violation]] — **Status:** Planned
+- [[arch-05-add-structured-logging-critical-paths|arch-05-add-structured-logging-critical-paths]] — **Status:** Planned
+- [[arch-06-create-security-architecture-documentation|arch-06-create-security-architecture-documentation]] — **Status:** Planned
+- [[arch-07-create-production-deployment-documentation|arch-07-create-production-deployment-documentation]] — **Status:** Planned
+- [[arch-08-expose-shared-functions-publicly|arch-08-expose-shared-functions-publicly]] — **Status:** Planned
+- [[arch-09-add-er-diagram-to-technical-design|arch-09-add-er-diagram-to-technical-design]] — **Status:** Planned
+- [[arch-10-write-missing-adrs|arch-10-write-missing-adrs]] — **Status:** Planned
+- [[arch-11-add-monitoring-alerting-strategy-docs|arch-11-add-monitoring-alerting-strategy-docs]] — **Status:** Planned
+- [[arch-12-add-capacity-planning-documentation|arch-12-add-capacity-planning-documentation]] — **Status:** Planned
+- [[arch-13-implement-production-authentication|arch-13-implement-production-authentication]] — **Status:** Planned
+- [[arch-14-add-content-validation-pdf-uploads|arch-14-add-content-validation-pdf-uploads]] — **Status:** Planned
+- [[arch-15-declare-pydantic-in-requirements|arch-15-declare-pydantic-in-requirements]] — **Status:** Planned
+- [[arch-16-create-re-accretion-prevention-adr|arch-16-create-re-accretion-prevention-adr]] — **Status:** Planned
+- [[arch-17-simplify-extraction-observability|arch-17-simplify-extraction-observability]] — **Status:** Planned
+- [[arch-18-extract-frontend-state-management|arch-18-extract-frontend-state-management]] — **Status:** Planned
+- [[arch-19-create-operational-runbooks|arch-19-create-operational-runbooks]] — **Status:** Planned
+- [[arch-20-add-metrics-collection-infrastructure|arch-20-add-metrics-collection-infrastructure]] — **Status:** Planned
+- [[arch-21-add-rate-limiting-write-endpoints|arch-21-add-rate-limiting-write-endpoints]] — **Status:** Planned
+- [[arch-22-parameterize-pragma-table-info|arch-22-parameterize-pragma-table-info]] — **Status:** Planned
+- [[arch-23-add-configuration-reference-docs|arch-23-add-configuration-reference-docs]] — **Status:** Planned
+- [[arch-24-replace-wildcard-re-export|arch-24-replace-wildcard-re-export]] — **Status:** Planned
 - [[imp-01-canonical-operational-execution-policy-alignment|imp-01-canonical-operational-execution-policy-alignment]] — **Status:** Planned
 - [[imp-02-router-and-doc-updates-contract-synchronization|imp-02-router-and-doc-updates-contract-synchronization]] — **Status:** Planned
 - [[imp-03-plan-execution-guard-enforcement-local-ci|imp-03-plan-execution-guard-enforcement-local-ci]] — **Status:** Planned
@@ -87,6 +111,7 @@ Navigation index for this section.
 - [[us-76-functional-l1-l2-l3-local-validation-pipeline-on-w|us-76-functional-l1-l2-l3-local-validation-pipeline-on-w]] — **Status:** Implemented
 - [[us-77-canonical-documentation-as-source-of-truth-with-au|us-77-canonical-documentation-as-source-of-truth-with-au]] — **Status:** Implemented
 - [[us-78-enhanced-processing-history-ui-for-evaluator-obser|us-78-enhanced-processing-history-ui-for-evaluator-obser]] — **Status:** Planned
+- [[us-79-architecture-health-evaluation-with-quantified-metr|us-79-architecture-health-evaluation-with-quantified-metr]] — **Status:** In Progress
 
 ## Governance
 

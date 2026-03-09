@@ -6,6 +6,7 @@ Defines how we operate and validate quality.
 
 ## Contents
 
+- [[architecture-audit-process|architecture-audit-process]] — This document defines when to run architecture audits, which audit depth to choose, and how to execute each audit type consistently.
 - [[execution-rules|execution-rules]] — This file is kept for compatibility. Canonical operational behavior lives in
 - [[manual-qa-regression-checklist|manual-qa-regression-checklist]] — Purpose: user-centered manual regression checklist grouped by shared environment to minimize context switching between test cases.
 - [[plan-creation|plan-creation]] — Create a plan when work requires coordinated multi-step delivery, multiple checkpoints, explicit hard-gates, or multi-agent handoffs.
