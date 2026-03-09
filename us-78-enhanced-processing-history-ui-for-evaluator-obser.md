@@ -2,7 +2,7 @@
 
 **Status:** Planned
 
-**Plan:** [[PLAN-2026-03-07-PROCESSING-HISTORY-UI|PLAN_2026-03-07_PROCESSING-HISTORY-UI.md]]
+**Plan:** [PLAN_2026-03-07_PROCESSING-HISTORY-UI.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/PLAN_2026-03-07_PROCESSING-HISTORY-UI.md)
 
 **User Story**
 As an evaluator, I want to see a clear, informative processing history with state badges, durations, and per-run raw text access so that I can verify the system preserves all processing runs and artifacts end-to-end.
@@ -33,7 +33,7 @@ As an evaluator, I want to see a clear, informative processing history with stat
 
 - Tech: Processing history endpoint contract: [[technical-design|`docs/projects/veterinary-medical-records/02-tech/technical-design.md`]] Appendix B3.1.
 - Tech: Run artifacts endpoint: [[technical-design|`docs/projects/veterinary-medical-records/02-tech/technical-design.md`]] Appendix B3.2.
-- Execution plan: [[PLAN-2026-03-07-PROCESSING-HISTORY-UI|`docs/projects/veterinary-medical-records/04-delivery/plans/PLAN_2026-03-07_PROCESSING-HISTORY-UI.md`]].
+- Execution plan: [`docs/projects/veterinary-medical-records/04-delivery/plans/PLAN_2026-03-07_PROCESSING-HISTORY-UI.md`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/PLAN_2026-03-07_PROCESSING-HISTORY-UI.md).
 
 **Test Expectations**
 

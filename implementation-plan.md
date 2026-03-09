@@ -518,7 +518,7 @@ Establish modular architecture, comprehensive test coverage, production hardenin
 - [[imp-02-router-and-doc-updates-contract-synchronization|IMP-02 — Router and DOC_UPDATES Contract Synchronization]] (Planned)
 - [[imp-03-plan-execution-guard-enforcement-local-ci|IMP-03 — Plan Execution Guard Enforcement (Local + CI)]] (Planned)
 - [[imp-04-active-plan-migration-and-global-index-cleanup|IMP-04 — Active Plan Migration and Global Index Cleanup]] (Planned)
-- [[imp-05-plan-root-file-naming-alignment|IMP-05 — Plan Root File Naming Alignment]] (Planned)
+- [[imp-05-plan-root-file-naming-alignment|IMP-05 — Plan Root File Naming Alignment]] (Implemented)
 
 ---
 

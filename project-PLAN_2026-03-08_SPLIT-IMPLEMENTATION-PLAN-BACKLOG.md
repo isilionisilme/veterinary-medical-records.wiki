@@ -6,7 +6,7 @@ Navigation index for this section.
 
 ## Contents
 
-- [[PLAN-MASTER|PLAN_MASTER]] — **Branch:** `codex/veterinary-medical-records/docs/split-implementation-plan-backlog` **PR:** `#239` **User Story:** `US-67` (documentation...
+- [[PLAN-2026-03-08-SPLIT-IMPLEMENTATION-PLAN-BACKLOG|PLAN_2026-03-08_SPLIT-IMPLEMENTATION-PLAN-BACKLOG]] — **Branch:** `codex/veterinary-medical-records/docs/split-implementation-plan-backlog` **PR:** `#239` **User Story:** `US-67` (documentation...
 
 ## Governance
 
