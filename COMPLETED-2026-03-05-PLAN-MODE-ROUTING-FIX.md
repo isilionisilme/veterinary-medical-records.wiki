@@ -1,10 +1,10 @@
 # Plan: Plan-Mode Routing Fix
 
-> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/03-ops/plan-execution-protocol.md) for agent execution protocol, SCOPE BOUNDARY template, commit-task schema, and handoff rules.
+> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/03-ops/plan-execution-protocol.md) for agent execution protocol, SCOPE BOUNDARY template, commit-task schema, and handoff rules.
 
 **Branch:** `docs/plan-mode-routing-fix`
 **PR:** [#207](https://github.com/isilionisilme/veterinary-medical-records/pull/207)
-**User Story:** [US-77](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/plans/implementation-plan.md)
+**User Story:** [US-77](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/implementation-plan.md)
 **Prerequisite:** `main` estable.
 **Worktree:** `D:/Git/veterinary-medical-records`
 **CI Mode:** 2 — Pipeline depth-1 gate

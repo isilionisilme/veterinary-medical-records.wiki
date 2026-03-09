@@ -1,10 +1,10 @@
 # Plan: Architecture Audit 2026-03-09
 
-> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/03-ops/plan-execution-protocol.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
+> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/03-ops/plan-execution-protocol.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Branch:** `codex/veterinary-medical-records/docs/architecture-review-2026-03`
 **PR:** Pending (PR created on explicit user request)
-**User Story:** [US-79 — Architecture health evaluation with quantified metrics and remediation path](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/plans/Backlog/us-79-architecture-health-evaluation-with-quantified-metr.md)
+**User Story:** [US-79 — Architecture health evaluation with quantified metrics and remediation path](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/Backlog/us-79-architecture-health-evaluation-with-quantified-metr.md)
 **Prerequisite:** None
 **Worktree:** `D:\Git\veterinary-medical-records`
 **CI Mode:** `3) End-of-plan gate` — docs-only plan, CI checked before PR

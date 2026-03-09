@@ -1,6 +1,6 @@
 # Plan: Golden Loop - `weight` (fuentes mixtas global + visitas)
 
-> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/03-ops/plan-execution-protocol.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
+> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/03-ops/plan-execution-protocol.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Branch:** `codex/veterinary-medical-records/improvement/golden-loop-weight`  
 **PR:** pendiente  

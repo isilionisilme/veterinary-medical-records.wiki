@@ -2,7 +2,7 @@
 
 **Rama:** `chore/fix-preflight-l3-powershell`
 **PR:** [#200](https://github.com/isilionisilme/veterinary-medical-records/pull/200)
-**User Story:** [US-76](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/plans/implementation-plan.md)
+**User Story:** [US-76](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/implementation-plan.md)
 **Tipo:** `chore/ci`
 
 ## Context

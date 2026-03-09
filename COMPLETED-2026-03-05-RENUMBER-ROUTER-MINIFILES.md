@@ -1,10 +1,10 @@
 # Plan: Renumber Router Mini-files
 
-> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/03-ops/plan-execution-protocol.md) for agent execution protocol, SCOPE BOUNDARY template, commit-task schema, and handoff rules.
+> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/03-ops/plan-execution-protocol.md) for agent execution protocol, SCOPE BOUNDARY template, commit-task schema, and handoff rules.
 
 **Rama:** `chore/router-directionality-protection`
 **PR:** [#205](https://github.com/isilionisilme/veterinary-medical-records/pull/205)
-**User Story:** [US-77](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/plans/implementation-plan.md)
+**User Story:** [US-77](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/implementation-plan.md)
 **Prerequisito:** ENGINEERING_PLAYBOOK eliminado.
 **Worktree:** `D:/Git/veterinary-medical-records`
 **CI Mode:** `1) Strict step gate`

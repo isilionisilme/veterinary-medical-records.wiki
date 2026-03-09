@@ -2,7 +2,7 @@
 
 > **Operational rules:** See [[plan-execution-protocol|plan-execution-protocol.md]] for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
-**Backlog item:** [imp-06-localize-core-patient-ui-field-labels-to-spanish.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/Backlog/imp-06-localize-core-patient-ui-field-labels-to-spanish.md)
+**Backlog item:** [imp-06-localize-core-patient-ui-field-labels-to-spanish.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/Backlog/imp-06-localize-core-patient-ui-field-labels-to-spanish.md)
 **Branch:** `codex/veterinary-medical-records/docs/imp-06-ui-labels-es`
 **PR:** pendiente
 **Prerequisite:** `main` actualizado y tests verdes

@@ -1,6 +1,6 @@
 # Plan: Autocalculo de edad desde fecha de nacimiento
 
-> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/03-ops/plan-execution-protocol.md) for execution protocol and hard-gates.
+> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/03-ops/plan-execution-protocol.md) for execution protocol and hard-gates.
 
 **Branch:** `codex/veterinary-medical-records/feature/age-autocalc-implementation`
 **PR:** Pending (PR created on explicit user request)

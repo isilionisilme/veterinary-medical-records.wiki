@@ -1,10 +1,10 @@
 # Plan: Plan Root File Naming Alignment (IMP-05)
 
-> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/03-ops/plan-execution-protocol.md)
+> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/03-ops/plan-execution-protocol.md)
 
 **Branch:** `codex/veterinary-medical-records/chore/plan-root-file-naming-alignment`
 **PR:** [#240](https://github.com/isilionisilme/veterinary-medical-records/pull/240)
-**User Story:** [IMP-05](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/plans/Backlog/imp-05-plan-root-file-naming-alignment.md)
+**User Story:** [IMP-05](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/Backlog/imp-05-plan-root-file-naming-alignment.md)
 **Prerequisite:** None (IMP-01 dependency is soft — different sections of the same canonical docs)
 **Worktree:** `d:/Git/veterinary-medical-records`
 **CI Mode:** `1. Strict step gate`

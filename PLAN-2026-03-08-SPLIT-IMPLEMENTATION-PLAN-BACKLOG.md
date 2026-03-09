@@ -1,6 +1,6 @@
 # Plan: Split Implementation Plan into Backlog Item Files
 
-> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/plans/03-ops/plan-execution-protocol.md) for execution protocol, hard gates, and completion integrity.
+> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/03-ops/plan-execution-protocol.md) for execution protocol, hard gates, and completion integrity.
 
 **Branch:** `codex/veterinary-medical-records/docs/split-implementation-plan-backlog`  
 **PR:** `#239`  
@@ -236,11 +236,11 @@ Options presented to user at plan approval:
 3. Remove all `## US-*` and `## IMP-*` detail sections (the entire block from each heading to the next, approximately lines 657–3181).
 4. In each `## Release N` section, where US/IMP items are listed:
    - Convert each item reference to a link pointing to its `Backlog/` file.
-   - Example: `US-01 — Upload document (API)` → `[US-01 — Upload document (API)](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/plans/completed/PLAN_2026-03-08_SPLIT-IMPLEMENTATION-PLAN-BACKLOG/Backlog/us-01-upload-document-api.md)`
+   - Example: `US-01 — Upload document (API)` → `[US-01 — Upload document (API)](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/PLAN_2026-03-08_SPLIT-IMPLEMENTATION-PLAN-BACKLOG/Backlog/us-01-upload-document-api.md)`
 5. After the last release section, add a brief pointer:
    ```
    ---
-   > For detailed User Story and Improvement specifications, see [Backlog Index](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/veterinary-medical-records/04-delivery/plans/completed/PLAN_2026-03-08_SPLIT-IMPLEMENTATION-PLAN-BACKLOG/Backlog/README.md).
+   > For detailed User Story and Improvement specifications, see [Backlog Index](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/plans/completed/PLAN_2026-03-08_SPLIT-IMPLEMENTATION-PLAN-BACKLOG/Backlog/README.md).
    ```
 6. Verify: no `## US-*` or `## IMP-*` headings remain in the file. Release sections still list all items with working links.
 

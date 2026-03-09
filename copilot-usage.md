@@ -9,7 +9,7 @@ last-updated: 2026-03-02
 # Copilot Usage Metrics — veterinary-medical-records
 
 
-**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/docs/projects/README.md) / veterinary-medical-records / 04-delivery
+**Breadcrumbs:** [[Home|Docs]] / [Projects](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/README.md) / veterinary-medical-records / 04-delivery
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -31,7 +31,7 @@ This document summarizes the **real GitHub Copilot usage** for this project duri
 the February 2026 development period, consolidated from 11 personal accounts.
 
 For a general explanation of the benchmarks system, see
-[docs/shared/02-tech/llm-benchmarks.md](https://github.com/isilionisilme/veterinary-medical-records/blob/docs/d4r-consolidation-corrections-refresh/shared/02-tech/llm-benchmarks.md).
+[docs/shared/02-tech/llm-benchmarks.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/shared/02-tech/llm-benchmarks.md).
 
 ---
 
