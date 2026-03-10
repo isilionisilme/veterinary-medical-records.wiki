@@ -6,9 +6,9 @@ Navigation index for this section.
 
 ## Contents
 
+- [[project-completed|completed]] — Stores completed plan records.
 - [[arch-01-decompose-review-service|arch-01-decompose-review-service]] — **Status:** Planned
 - [[arch-02-decompose-candidate-mining|arch-02-decompose-candidate-mining]] — **Status:** Planned
-- [[arch-03-add-ci-complexity-gates|arch-03-add-ci-complexity-gates]] — **Status:** Planned
 - [[arch-04-fix-infra-application-hex-violation|arch-04-fix-infra-application-hex-violation]] — **Status:** Planned
 - [[arch-05-add-structured-logging-critical-paths|arch-05-add-structured-logging-critical-paths]] — **Status:** Planned
 - [[arch-06-create-security-architecture-documentation|arch-06-create-security-architecture-documentation]] — **Status:** Planned

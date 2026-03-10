@@ -560,7 +560,7 @@ Address the highest-impact architecture findings: decompose God Modules, add CI 
 - Security architecture and production deployment documentation
 
 ### Items (in order)
-- [[arch-03-add-ci-complexity-gates|ARCH-03 — Add CI Complexity Gates]] (Planned)
+- [ARCH-03 — Add CI Complexity Gates](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/Backlog/arch-03-add-ci-complexity-gates.md) (Planned)
 - [[arch-01-decompose-review-service|ARCH-01 — Decompose `review_service.py`]] (Planned)
 - [[arch-02-decompose-candidate-mining|ARCH-02 — Decompose `candidate_mining.py`]] (Planned)
 - [[arch-06-create-security-architecture-documentation|ARCH-06 — Create Security Architecture Documentation]] (Planned)
