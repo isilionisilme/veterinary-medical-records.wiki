@@ -1,6 +1,6 @@
 # ARCH-08 — Expose `_shared` Functions Publicly
 
-**Status:** Planned
+**Status:** Done
 
 **Type:** Architecture Improvement (code principles)
 

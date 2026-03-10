@@ -13,7 +13,6 @@ Navigation index for this section.
 - [[arch-05-add-structured-logging-critical-paths|arch-05-add-structured-logging-critical-paths]] — **Status:** Planned
 - [[arch-06-create-security-architecture-documentation|arch-06-create-security-architecture-documentation]] — **Status:** Planned
 - [[arch-07-create-production-deployment-documentation|arch-07-create-production-deployment-documentation]] — **Status:** Planned
-- [[arch-08-expose-shared-functions-publicly|arch-08-expose-shared-functions-publicly]] — **Status:** Planned
 - [[arch-09-add-er-diagram-to-technical-design|arch-09-add-er-diagram-to-technical-design]] — **Status:** Planned
 - [[arch-10-write-missing-adrs|arch-10-write-missing-adrs]] — **Status:** Planned
 - [[arch-11-add-monitoring-alerting-strategy-docs|arch-11-add-monitoring-alerting-strategy-docs]] — **Status:** Planned

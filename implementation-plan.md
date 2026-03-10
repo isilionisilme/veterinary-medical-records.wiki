@@ -581,7 +581,7 @@ Fix remaining hexagonal violations, improve code hygiene, add missing ADRs, clos
 
 ### Items (in order)
 - [[arch-04-fix-infra-application-hex-violation|ARCH-04 — Fix infra→application Dependency Violation]] (Planned)
-- [[arch-08-expose-shared-functions-publicly|ARCH-08 — Expose `_shared` Functions Publicly]] (Planned)
+- [[arch-08-expose-shared-functions-publicly|ARCH-08 — Expose `_shared` Functions Publicly]] (Done)
 - [[arch-15-declare-pydantic-in-requirements|ARCH-15 — Explicitly Declare pydantic in requirements.txt]] (Planned)
 - [[arch-22-parameterize-pragma-table-info|ARCH-22 — Parameterize PRAGMA table_info Call]] (Planned)
 - [[arch-24-replace-wildcard-re-export|ARCH-24 — Replace Wildcard Re-export with Explicit Imports]] (Planned)
