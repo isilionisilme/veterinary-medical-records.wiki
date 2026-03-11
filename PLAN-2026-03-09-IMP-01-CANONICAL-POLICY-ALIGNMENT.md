@@ -1,6 +1,6 @@
 # Plan: Canonical Operational Execution Policy Alignment (IMP-01)
 
-> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/03-ops/plan-execution-protocol.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
+> **Operational rules:** See [[plan-execution-protocol|plan-execution-protocol.md]] for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Branch:** `codex/veterinary-medical-records/docs/imp-01-canonical-policy-alignment`
 **PR:** [#241](https://github.com/isilionisilme/veterinary-medical-records/pull/241)
@@ -10,7 +10,7 @@
 **CI Mode:** `1) Strict step gate`
 **Agents:** Planning agent (plan authoring) → Execution agent (implementation)
 **Automation Mode:** `Supervisado`
-**Iteration:** pending
+**Iteration:** Done
 
 ---
 

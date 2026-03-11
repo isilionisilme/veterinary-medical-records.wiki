@@ -1,6 +1,6 @@
 # ARCH-04 — Fix infra→application Dependency Violation
 
-**Status:** Planned
+**Status:** Done
 
 **Type:** Architecture Improvement (hexagonal architecture)
 

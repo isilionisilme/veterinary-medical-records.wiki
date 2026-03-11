@@ -580,7 +580,7 @@ Fix remaining hexagonal violations, improve code hygiene, add missing ADRs, clos
 - Production authentication, dependency hygiene, and security patterns
 
 ### Items (in order)
-- [[arch-04-fix-infra-application-hex-violation|ARCH-04 — Fix infra→application Dependency Violation]] (Planned)
+- [ARCH-04 — Fix infra→application Dependency Violation](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/Backlog/arch-04-fix-infra-application-hex-violation.md) (Planned)
 - [[arch-08-expose-shared-functions-publicly|ARCH-08 — Expose `_shared` Functions Publicly]] (Done)
 - [[arch-15-declare-pydantic-in-requirements|ARCH-15 — Explicitly Declare pydantic in requirements.txt]] (Planned)
 - [[arch-22-parameterize-pragma-table-info|ARCH-22 — Parameterize PRAGMA table_info Call]] (Planned)
