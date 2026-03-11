@@ -6,8 +6,8 @@ Navigation index for this section.
 
 ## Contents
 
-- [[architecture-review-2026-03-09|architecture-review-2026-03-09]] — **Status:** Final **Date:** 2026-03-09 **Scope:** Full re-audit (not delta) **Depth:** Exhaustive **Stack:** FastAPI 0.115.14 (Python...
-- [[improvement-backlog-2026-03-09|improvement-backlog-2026-03-09]] — **Generated:** 2026-03-09 **Baseline audit:** 2026-02-23 **Total items:** 24 **Distribution:** 5 Immediate, 10 Short-term, 9 Strategic
+- [[architecture-review-2026-03-09|architecture-review-2026-03-09]] — **Table of Contents** _generated with [DocToc](https://github.com/thlorenz/doctoc)_
+- [[improvement-backlog-2026-03-09|improvement-backlog-2026-03-09]] — **Table of Contents** _generated with [DocToc](https://github.com/thlorenz/doctoc)_
 
 ## Governance
 
