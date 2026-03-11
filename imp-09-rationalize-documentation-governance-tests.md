@@ -111,8 +111,8 @@ Update the corresponding documentation so contributors can tell the difference b
   - Mitigation: run only the focused documentation-governance test subset.
 
 **Dependencies**
-- Closely related to [IMP-02 — Router and DOC_UPDATES Contract Synchronization](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/Backlog/completed/completed/imp-02-router-and-doc-updates-contract-synchronization.md).
-- Closely related to [IMP-08 — Documentation Contract Enforcement for Docs-Only PRs](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/Backlog/completed/imp-08-documentation-contract-enforcement-for-docs-only-prs.md).
+- Closely related to [[imp-02-router-and-doc-updates-contract-synchronization|IMP-02 — Router and DOC_UPDATES Contract Synchronization]].
+- Closely related to [[imp-08-documentation-contract-enforcement-for-docs-only-prs|IMP-08 — Documentation Contract Enforcement for Docs-Only PRs]].
 - Depends on keeping the plan execution protocol and DOC_UPDATES workflow as the current policy source of truth.
 
 ---
