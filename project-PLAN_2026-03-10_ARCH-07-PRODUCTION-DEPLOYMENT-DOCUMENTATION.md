@@ -6,7 +6,7 @@ Navigation index for this section.
 
 ## Contents
 
-- [[PLAN-2026-03-10-ARCH-07-PRODUCTION-DEPLOYMENT-DOCUMENTATION|PLAN_2026-03-10_ARCH-07-PRODUCTION-DEPLOYMENT-DOCUMENTATION]] — **Branch:** `refactor/arch-07` **PR:** Pending (PR created on explicit user request) **Backlog item:**...
+- [[PLAN-2026-03-10-ARCH-07-PRODUCTION-DEPLOYMENT-DOCUMENTATION-PLAN-2026-03-10-ARCH-07-PRODUCTION-DEPLOYMENT-DOCUMENTATION|PLAN_2026-03-10_ARCH-07-PRODUCTION-DEPLOYMENT-DOCUMENTATION]] — **Branch:** `refactor/arch-07` **PR:** Pending (PR created on explicit user request) **Backlog item:**...
 
 ## Governance
 

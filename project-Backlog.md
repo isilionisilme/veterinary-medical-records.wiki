@@ -7,7 +7,6 @@ Navigation index for this section.
 ## Contents
 
 - [[project-completed|completed]] — Stores completed plan records.
-- [[arch-01-decompose-review-service|arch-01-decompose-review-service]] — **Status:** Planned
 - [[arch-02-decompose-candidate-mining|arch-02-decompose-candidate-mining]] — **Status:** Planned
 - [[arch-04-fix-infra-application-hex-violation|arch-04-fix-infra-application-hex-violation]] — **Status:** Planned
 - [[arch-05-add-structured-logging-critical-paths|arch-05-add-structured-logging-critical-paths]] — **Status:** Planned
@@ -29,9 +28,6 @@ Navigation index for this section.
 - [[arch-22-parameterize-pragma-table-info|arch-22-parameterize-pragma-table-info]] — **Status:** Planned
 - [[arch-23-add-configuration-reference-docs|arch-23-add-configuration-reference-docs]] — **Status:** Planned
 - [[arch-24-replace-wildcard-re-export|arch-24-replace-wildcard-re-export]] — **Status:** Planned
-- [[imp-01-canonical-operational-execution-policy-alignment|imp-01-canonical-operational-execution-policy-alignment]] — **Status:** Planned
-- [[imp-02-router-and-doc-updates-contract-synchronization|imp-02-router-and-doc-updates-contract-synchronization]] — **Status:** Planned
-- [[imp-03-plan-execution-guard-enforcement-local-ci|imp-03-plan-execution-guard-enforcement-local-ci]] — **Status:** Planned
 - [[imp-04-active-plan-migration-and-global-index-cleanup|imp-04-active-plan-migration-and-global-index-cleanup]] — **Status:** Planned
 - [[imp-05-plan-root-file-naming-alignment|imp-05-plan-root-file-naming-alignment]] — **Status:** Implemented
 - [[imp-06-preflight-wrapper-integrity-and-l3-entrypoint-hardening|imp-06-preflight-wrapper-integrity-and-l3-entrypoint-hardening]] — **Status:** Planned

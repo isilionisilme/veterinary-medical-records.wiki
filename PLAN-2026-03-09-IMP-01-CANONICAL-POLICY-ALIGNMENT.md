@@ -1,10 +1,10 @@
 # Plan: Canonical Operational Execution Policy Alignment (IMP-01)
 
-> **Operational rules:** See [[plan-execution-protocol|plan-execution-protocol.md]] for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
+> **Operational rules:** See [plan-execution-protocol.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/03-ops/plan-execution-protocol.md) for agent execution protocol, SCOPE BOUNDARY template, commit conventions, and handoff messages.
 
 **Branch:** `codex/veterinary-medical-records/docs/imp-01-canonical-policy-alignment`
 **PR:** [#241](https://github.com/isilionisilme/veterinary-medical-records/pull/241)
-**Backlog item:** [[imp-01-canonical-operational-execution-policy-alignment|imp-01-canonical-operational-execution-policy-alignment.md]]
+**Backlog item:** [imp-01-canonical-operational-execution-policy-alignment.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/Backlog/imp-01-canonical-operational-execution-policy-alignment.md)
 **Prerequisite:** None
 **Worktree:** `D:/Git/veterinary-medical-records`
 **CI Mode:** `1) Strict step gate`
@@ -215,7 +215,7 @@ These inconsistencies enable ambiguous execution behavior across different agent
    ```markdown
    ### Pre-PR Requirements
 
-   Before opening or updating a PR, the pre-PR commit history review hard rule defined in [way-of-working.md §5](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/shared/03-ops/way-of-working.md#5-pull-request-workflow) must be satisfied.
+   Before opening or updating a PR, the pre-PR commit history review hard rule defined in [way-of-working.md §5](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/shared/03-ops/way-of-working.md#5-pull-request-workflow) must be satisfied.
    ```
 
 3. Verify: both files reference the pre-PR review rule and the canonical definition lives in way-of-working.md.
@@ -275,7 +275,7 @@ Pending plan approval.
 
 ## Acceptance Criteria
 
-From [[imp-01-canonical-operational-execution-policy-alignment|IMP-01 backlog item]]:
+From [IMP-01 backlog item](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/Backlog/imp-01-canonical-operational-execution-policy-alignment.md):
 
 1. Canonical policy no longer requires `CT-*`/`commit-task` for automatic commits.
 2. Commit/push/PR behavior by mode is documented once and without contradictions.

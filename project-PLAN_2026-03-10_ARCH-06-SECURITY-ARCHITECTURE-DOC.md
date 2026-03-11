@@ -6,7 +6,7 @@ Navigation index for this section.
 
 ## Contents
 
-- [[PLAN-2026-03-10-ARCH-06-SECURITY-ARCHITECTURE-DOC|PLAN_2026-03-10_ARCH-06-SECURITY-ARCHITECTURE-DOC]] — **Branch:** `refactor/arch-06` **PR:** Pending (PR created on explicit user request) **Backlog item:**...
+- [[PLAN-2026-03-10-ARCH-06-SECURITY-ARCHITECTURE-DOC-PLAN-2026-03-10-ARCH-06-SECURITY-ARCHITECTURE-DOC|PLAN_2026-03-10_ARCH-06-SECURITY-ARCHITECTURE-DOC]] — **Branch:** `refactor/arch-06` **PR:** Pending (PR created on explicit user request) **Backlog item:**...
 
 ## Governance
 

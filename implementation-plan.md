@@ -527,9 +527,9 @@ Establish modular architecture, comprehensive test coverage, production hardenin
 - [[us-68-identify-the-source-worktree-of-each-branch-at-a-g|US-68 — Identify the source worktree of each branch at a glance]] (Implemented 2026-03-06)
 - [[us-67-auditable-navigable-and-consistent-project-documen|US-67 — Auditable, navigable, and consistent project documentation]]
 - [[us-79-architecture-health-evaluation-with-quantified-metr|US-79 — Architecture health evaluation with quantified metrics and remediation path]] (In Progress)
-- [[imp-01-canonical-operational-execution-policy-alignment|IMP-01 — Canonical Operational Execution Policy Alignment]] (Planned)
-- [[imp-02-router-and-doc-updates-contract-synchronization|IMP-02 — Router and DOC_UPDATES Contract Synchronization]] (Planned)
-- [[imp-03-plan-execution-guard-enforcement-local-ci|IMP-03 — Plan Execution Guard Enforcement (Local + CI)]] (Planned)
+- [[imp-01-canonical-operational-execution-policy-alignment|IMP-01 — Canonical Operational Execution Policy Alignment]] (Implemented)
+- [[imp-02-router-and-doc-updates-contract-synchronization|IMP-02 — Router and DOC_UPDATES Contract Synchronization]] (Implemented)
+- [[imp-03-plan-execution-guard-enforcement-local-ci|IMP-03 — Plan Execution Guard Enforcement (Local + CI)]] (Implemented)
 - [[imp-04-active-plan-migration-and-global-index-cleanup|IMP-04 — Active Plan Migration and Global Index Cleanup]] (Planned)
 - [[imp-05-plan-root-file-naming-alignment|IMP-05 — Plan Root File Naming Alignment]] (Implemented)
 - [[imp-06-preflight-wrapper-integrity-and-l3-entrypoint-hardening|IMP-06 — Preflight Wrapper Integrity and L3 Entrypoint Hardening]] (Planned)
@@ -561,7 +561,7 @@ Address the highest-impact architecture findings: decompose God Modules, add CI 
 
 ### Items (in order)
 - [ARCH-03 — Add CI Complexity Gates](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/Backlog/arch-03-add-ci-complexity-gates.md) (Planned)
-- [[arch-01-decompose-review-service|ARCH-01 — Decompose `review_service.py`]] (Planned)
+- [[arch-01-decompose-review-service|ARCH-01 — Decompose `review_service.py`]] (Implemented)
 - [[arch-02-decompose-candidate-mining|ARCH-02 — Decompose `candidate_mining.py`]] (Planned)
 - [[arch-06-create-security-architecture-documentation|ARCH-06 — Create Security Architecture Documentation]] (Planned)
 - [[arch-07-create-production-deployment-documentation|ARCH-07 — Create Production Deployment Documentation]] (Planned)
