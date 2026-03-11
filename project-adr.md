@@ -11,6 +11,7 @@ Stores architecture decision records.
 - [[ADR-ARCH-0003-raw-sql-repository-pattern|ADR-ARCH-0003-raw-sql-repository-pattern]] — **Table of Contents** _generated with [DocToc](https://github.com/thlorenz/doctoc)_
 - [[ADR-ARCH-0004-in-process-async-processing|ADR-ARCH-0004-in-process-async-processing]] — **Table of Contents** _generated with [DocToc](https://github.com/thlorenz/doctoc)_
 - [[ADR-ARCH-0005-complexity-gate-thresholds|ADR-ARCH-0005-complexity-gate-thresholds]] — The architecture review from 2026-03-09 identified sustained re-accretion risk in backend complexity hotspots. The current backend contains...
+- [[ADR-ARCH-0007-re-accretion-prevention-governance|ADR-ARCH-0007-re-accretion-prevention-governance]] — The architecture review from 2026-03-09 identified a repeatable regression pattern: files decomposed during the Feb 2026 cleanup...
 
 ## Governance
 

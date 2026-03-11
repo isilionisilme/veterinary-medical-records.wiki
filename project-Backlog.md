@@ -17,7 +17,6 @@ Navigation index for this section.
 - [[arch-13-implement-production-authentication|arch-13-implement-production-authentication]] — **Status:** Planned
 - [[arch-14-add-content-validation-pdf-uploads|arch-14-add-content-validation-pdf-uploads]] — **Status:** Planned
 - [[arch-15-declare-pydantic-in-requirements|arch-15-declare-pydantic-in-requirements]] — **Status:** Planned
-- [[arch-16-create-re-accretion-prevention-adr|arch-16-create-re-accretion-prevention-adr]] — **Status:** Planned
 - [[arch-17-simplify-extraction-observability|arch-17-simplify-extraction-observability]] — **Status:** Planned
 - [[arch-18-extract-frontend-state-management|arch-18-extract-frontend-state-management]] — **Status:** Planned
 - [[arch-19-create-operational-runbooks|arch-19-create-operational-runbooks]] — **Status:** Planned

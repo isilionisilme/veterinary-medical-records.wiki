@@ -3,7 +3,7 @@ title: "Architecture Decision Records (ADR) Index"
 type: reference
 status: active
 audience: all
-last-updated: 2026-03-09
+last-updated: 2026-03-11
 ---
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
@@ -23,13 +23,14 @@ This directory stores architecture decisions that shape the current system desig
 
 ## ADR table
 
-| ID                                                            | Title                                                | Status   | Date       |
-| ------------------------------------------------------------- | ---------------------------------------------------- | -------- | ---------- |
-| [[ADR-ARCH-0001-modular-monolith|ADR-ARCH-0001]]            | Modular Monolith over Microservices                  | Accepted | 2026-02-24 |
-| [[ADR-ARCH-0002-sqlite-database|ADR-ARCH-0002]]             | SQLite as Primary Database                           | Accepted | 2026-02-24 |
-| [[ADR-ARCH-0003-raw-sql-repository-pattern|ADR-ARCH-0003]]  | Raw SQL with Repository Pattern (No ORM)             | Accepted | 2026-02-24 |
-| [[ADR-ARCH-0004-in-process-async-processing|ADR-ARCH-0004]] | In-Process Async Processing (No External Task Queue) | Accepted | 2026-02-24 |
-| [[ADR-ARCH-0005-complexity-gate-thresholds|ADR-ARCH-0005]]  | Complexity Gate Thresholds for CI Enforcement        | Accepted | 2026-03-10 |
+| ID                                                                   | Title                                                | Status   | Date       |
+| -------------------------------------------------------------------- | ---------------------------------------------------- | -------- | ---------- |
+| [[ADR-ARCH-0001-modular-monolith|ADR-ARCH-0001]]                   | Modular Monolith over Microservices                  | Accepted | 2026-02-24 |
+| [[ADR-ARCH-0002-sqlite-database|ADR-ARCH-0002]]                    | SQLite as Primary Database                           | Accepted | 2026-02-24 |
+| [[ADR-ARCH-0003-raw-sql-repository-pattern|ADR-ARCH-0003]]         | Raw SQL with Repository Pattern (No ORM)             | Accepted | 2026-02-24 |
+| [[ADR-ARCH-0004-in-process-async-processing|ADR-ARCH-0004]]        | In-Process Async Processing (No External Task Queue) | Accepted | 2026-02-24 |
+| [[ADR-ARCH-0005-complexity-gate-thresholds|ADR-ARCH-0005]]         | Complexity Gate Thresholds for CI Enforcement        | Accepted | 2026-03-10 |
+| [[ADR-ARCH-0007-re-accretion-prevention-governance|ADR-ARCH-0007]] | Re-accretion Prevention Governance                   | Accepted | 2026-03-11 |
 
 ## Usage
 

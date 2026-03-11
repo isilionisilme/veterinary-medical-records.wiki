@@ -588,7 +588,7 @@ Fix remaining hexagonal violations, improve code hygiene, add missing ADRs, clos
 - [[arch-05-add-structured-logging-critical-paths|ARCH-05 — Add Structured Logging to Critical Paths]] (Planned)
 - [[arch-09-add-er-diagram-to-technical-design|ARCH-09 — Add ER Diagram to technical-design.md]] (Planned)
 - [[arch-10-write-missing-adrs|ARCH-10 — Write Missing ADRs]] (Planned)
-- [[arch-16-create-re-accretion-prevention-adr|ARCH-16 — Create Re-accretion Prevention ADR]] (Planned)
+- [ARCH-16 — Create Re-accretion Prevention ADR](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records/04-delivery/Backlog/arch-16-create-re-accretion-prevention-adr.md) (Planned)
 - [[arch-11-add-monitoring-alerting-strategy-docs|ARCH-11 — Add Monitoring/Alerting Strategy Documentation]] (Planned)
 - [[arch-13-implement-production-authentication|ARCH-13 — Implement Production Authentication]] (Planned)
 
