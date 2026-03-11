@@ -86,6 +86,8 @@ This directory contains the consolidated backlog for veterinary-medical-records.
 | IMP-04 | Active Plan Migration and Global Index Cleanup | Release 17 | [[imp-04-active-plan-migration-and-global-index-cleanup|imp-04-active-plan-migration-and-global-index-cleanup.md]] |
 | IMP-05 | Plan Root File Naming Alignment | Release 17 | [[imp-05-plan-root-file-naming-alignment|imp-05-plan-root-file-naming-alignment.md]] |
 | IMP-08 | Documentation Contract Enforcement for Docs-Only PRs | Release 17 | [[imp-08-documentation-contract-enforcement-for-docs-only-prs|imp-08-documentation-contract-enforcement-for-docs-only-prs.md]] |
+| IMP-09 | Rationalize Documentation Governance Tests | Release 22 | [[imp-09-rationalize-documentation-governance-tests|imp-09-rationalize-documentation-governance-tests.md]] |
+| IMP-13 | Operational Runbook Architecture | Release 22 | [[imp-13-operational-runbook-architecture|imp-13-operational-runbook-architecture.md]] |
 | ARCH-01 | Decompose `review_service.py` | Release 19 | [[arch-01-decompose-review-service|arch-01-decompose-review-service.md]] |
 | ARCH-02 | Decompose `candidate_mining.py` | Release 19 | [[arch-02-decompose-candidate-mining|arch-02-decompose-candidate-mining.md]] |
 | ARCH-03 | Add CI Complexity Gates | Release 19 | [[arch-03-add-ci-complexity-gates|completed/arch-03-add-ci-complexity-gates.md]] |
