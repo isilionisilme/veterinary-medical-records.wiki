@@ -31,7 +31,6 @@ Navigation index for this section.
 - [[imp-06-preflight-wrapper-integrity-and-l3-entrypoint-hardening|imp-06-preflight-wrapper-integrity-and-l3-entrypoint-hardening]] — **Status:** Planned
 - [[imp-07-ci-parity-guard-local-vs-remote|imp-07-ci-parity-guard-local-vs-remote]] — **Status:** Planned
 - [[imp-08-documentation-contract-enforcement-for-docs-only-prs|imp-08-documentation-contract-enforcement-for-docs-only-prs]] — **Status:** Planned
-- [[imp-09-rationalize-documentation-governance-tests|imp-09-rationalize-documentation-governance-tests]] — **Status:** Planned
 - [[imp-13-operational-runbook-architecture|imp-13-operational-runbook-architecture]] — **Status:** Planned
 - [[imp-14-runbook-contract-completeness|imp-14-runbook-contract-completeness]] — **Status:** Planned
 - [[Backlog-README|README]] — This directory contains the consolidated backlog for veterinary-medical-records. Each user story and improvement has a dedicated file...
