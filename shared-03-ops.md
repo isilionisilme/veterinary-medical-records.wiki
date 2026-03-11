@@ -6,7 +6,7 @@ Defines how we operate and validate quality.
 
 ## Contents
 
-- [[way-of-working|way-of-working]] — This document defines the **mandatory operational workflow** for all contributors (human and AI). It covers the full lifecycle: starting...
+- [[way-of-working|way-of-working]] — **Table of Contents** _generated with [DocToc](https://github.com/thlorenz/doctoc)_
 
 ## Governance
 

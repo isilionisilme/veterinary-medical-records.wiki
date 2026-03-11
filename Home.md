@@ -1,6 +1,6 @@
 ---
 title: "Wiki — Documentation Index"
-type: index
+type: reference
 status: active
 audience: all
 last-updated: 2026-03-02
@@ -8,12 +8,10 @@ last-updated: 2026-03-02
 
 # Wiki — Documentation Index
 
-
 **Breadcrumbs:** Docs
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
 
 - [Folder structure](#folder-structure)
 - [Sitemap](#sitemap)
@@ -31,7 +29,8 @@ last-updated: 2026-03-02
 Human-oriented index for all canonical documentation in this repository.
 
 ## Folder structure
-```
+
+```text
 docs/
 ├── shared/           ← standards and guidelines shared across all projects
 ├── projects/         ← per-initiative documentation
@@ -63,6 +62,7 @@ docs/
   - `03-ops/plan-execution-protocol.md`
   - `03-ops/plan-e2e-test-coverage.md`
   - `04-delivery/copilot-usage.md`
+  - `04-delivery/changelog-2026-03-09.md`
   - `04-delivery/delivery-summary.md`
   - `04-delivery/future-improvements.md`
   - `04-delivery/implementation-history.md`
@@ -78,8 +78,10 @@ docs/
 
 Standards that apply across all initiatives:
 
-- [[coding-standards|coding-standards.md]] — code style, architecture, contracts, naming, and technical standards.
-- [[documentation-guidelines|documentation-guidelines.md]] — documentation rules, change classification, and verification.
+- [[coding-standards|coding-standards.md]] — code style, architecture, contracts, naming, and technical
+  standards.
+- [[documentation-guidelines|documentation-guidelines.md]] — documentation rules, change
+  classification, and verification.
 - [[way-of-working|way-of-working.md]] — branch→commit→PR→review→merge lifecycle and working agreements.
 - [[ux-guidelines|ux-guidelines.md]] — global UX principles.
 - [[brand-guidelines|brand-guidelines.md]] — global brand rules.
@@ -87,18 +89,27 @@ Standards that apply across all initiatives:
 
 ## Projects
 
-- [veterinary-medical-records](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records) — AI-assisted veterinary clinical records processing.
+- [veterinary-medical-records](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/veterinary-medical-records) — AI-assisted veterinary clinical records
+  processing.
 
 See [projects/README.md](https://github.com/isilionisilme/veterinary-medical-records/blob/main/docs/projects/README.md) for the full initiative listing.
 
 ## Evaluator first-pass (recommended, 10-15 min)
 
 1. [[-README|README.md]] — Docker-first quickstart, smoke path, and repository overview.
-2. [[product-design|product-design.md]] — problem framing and intended outcomes.
-3. [[technical-design|technical-design.md]] — architecture, contracts, and invariants.
-4. [[index|ADR index]] — architecture decision records and trade-off rationale.
-5. [[ux-design|ux-design.md]] — review workflow and UX interaction guarantees.
-6. [[backend-implementation|backend-implementation.md]] and [[frontend-implementation|frontend-implementation.md]] — implementation details.
+2. [[product-design|product-design.md]] — problem framing and intended
+   outcomes.
+3. [[technical-design|technical-design.md]] — architecture, contracts, and
+   invariants.
+4. [[index|ADR index]] — architecture decision records and trade-off
+   rationale.
+5. [[ux-design|ux-design.md]] — review workflow and UX interaction
+   guarantees.
+6. [[backend-implementation|backend-implementation.md]] and
+   [[frontend-implementation|frontend-implementation.md]] — implementation
+   details.
+7. [[delivery-summary|delivery-summary.md]] — current delivery scope,
+   release framing, and follow-up references.
 
 ## Tooling (optional)
 
@@ -110,17 +121,23 @@ If documents conflict, resolve in this order:
 
 1. [[technical-design|technical-design.md]] — contracts and invariants
 2. [[ux-design|ux-design.md]] — interaction contract
-3. [[product-design|product-design.md]] — system meaning and governance boundary
+3. [[product-design|product-design.md]] — system meaning and governance
+   boundary
 4. [[implementation-plan|implementation-plan.md]] — release sequencing
-5. [[Backlog-README|Backlog/README.md]] and backlog item files — story scope and acceptance criteria
-6. [[backend-implementation|backend-implementation.md]] and [[frontend-implementation|frontend-implementation.md]] — implementation notes
+5. [[Backlog-README|Backlog/README.md]] and backlog item files — story
+   scope and acceptance criteria
+6. [[backend-implementation|backend-implementation.md]] and
+   [[frontend-implementation|frontend-implementation.md]] — implementation
+   notes
 
 Shared docs (`docs/shared/*`) apply globally within their scope.
 
 ## Contribution and quality gates
 
-For daily development and pull-request readiness checks, use the local quality-gate commands listed in [README.md](-README#local-quality-gates-before-pushing).
+For daily development and pull-request readiness checks, use the local quality-gate commands listed in
+[README.md](-README#local-quality-gates-before-pushing).
 
 ## Dependency justification (Technical Design Appendix E3)
 
-PDF text extraction uses **PyMuPDF** because it provides strong extraction quality for "digital text" PDFs with a small dependency footprint and straightforward integration.
+PDF text extraction uses **PyMuPDF** because it provides strong extraction quality for "digital text" PDFs with a small
+dependency footprint and straightforward integration.

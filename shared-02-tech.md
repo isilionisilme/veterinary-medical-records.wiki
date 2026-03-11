@@ -6,8 +6,8 @@ Defines how the system is built.
 
 ## Contents
 
-- [[coding-standards|coding-standards]] — These standards define the **mandatory technical rules** for all code in this project. They apply to every approved implementation and must...
-- [[documentation-guidelines|documentation-guidelines]] — Documentation is a **code quality requirement**. All contributors (human and AI) must treat documentation as part of the deliverable and...
+- [[coding-standards|coding-standards]] — **Table of Contents** _generated with [DocToc](https://github.com/thlorenz/doctoc)_
+- [[documentation-guidelines|documentation-guidelines]] — **Table of Contents** _generated with [DocToc](https://github.com/thlorenz/doctoc)_
 - [[llm-benchmarks|llm-benchmarks]] — The LLM Benchmarks system measures **AI-assistant resource consumption** in projects that use GitHub Copilot (or similar LLM-based...
 
 ## Governance
