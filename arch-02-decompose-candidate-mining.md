@@ -1,6 +1,6 @@
 # ARCH-02 — Decompose `candidate_mining.py`
 
-**Status:** Planned
+**Status:** Done
 
 **Type:** Architecture Improvement (code quality)
 

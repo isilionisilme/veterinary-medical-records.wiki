@@ -7,7 +7,6 @@ Navigation index for this section.
 ## Contents
 
 - [[project-completed|completed]] — Stores completed plan records.
-- [[arch-02-decompose-candidate-mining|arch-02-decompose-candidate-mining]] — **Status:** Planned
 - [[arch-05-add-structured-logging-critical-paths|arch-05-add-structured-logging-critical-paths]] — **Status:** Planned
 - [[arch-06-create-security-architecture-documentation|arch-06-create-security-architecture-documentation]] — **Status:** Planned
 - [[arch-07-create-production-deployment-documentation|arch-07-create-production-deployment-documentation]] — **Status:** Planned
