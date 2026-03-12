@@ -12,6 +12,8 @@
 **Related item ID:** `AUDIT-01-T5`
 **Prerequisite:** None (independent track)
 
+**Implementation Report:** [[IMPLEMENTATION-REPORT-2026-03-12-AUDIT-01-T5-BACKEND-CONFIG-DI|IMPLEMENTATION_REPORT_2026-03-12_AUDIT-01-T5-BACKEND-CONFIG-DI]]
+
 ---
 
 ## TL;DR
