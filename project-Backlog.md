@@ -36,6 +36,7 @@ Navigation index for this section.
 - [[imp-08-documentation-contract-enforcement-for-docs-only-prs|imp-08-documentation-contract-enforcement-for-docs-only-prs]] — **Status:** Planned
 - [[imp-13-operational-runbook-architecture|imp-13-operational-runbook-architecture]] — **Status:** Planned
 - [[imp-14-runbook-contract-completeness|imp-14-runbook-contract-completeness]] — **Status:** Planned
+- [[imp-17-frontend-console-noise-enforcement|imp-17-frontend-console-noise-enforcement]] — **Status:** Planned
 - [[Backlog-README|README]] — This directory contains the consolidated backlog for veterinary-medical-records. Each user story and improvement has a dedicated file...
 - [[us-01-upload-document-api|us-01-upload-document-api]] — **Status**: Implemented (2026-02-16)
 - [[us-02-view-document-status|us-02-view-document-status]] — **Status**: Implemented (2026-02-16)
