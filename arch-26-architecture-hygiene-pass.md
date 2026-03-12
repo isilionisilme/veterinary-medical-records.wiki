@@ -33,4 +33,4 @@ After the ARCH-01 decomposition, three anti-patterns remain that an architecture
 - ARCH-01 (Done) — decomposition must be merged first.
 
 **Plan**
-[[PLAN-2026-03-12-ARCH-HYGIENE-PASS|PLAN_2026-03-12_ARCH-HYGIENE-PASS.md]]
+[[PLAN-2026-03-12-ARCH-26-ARCH-HYGIENE-PASS|PLAN_2026-03-12_ARCH-26_ARCH-HYGIENE-PASS.md]]
