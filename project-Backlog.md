@@ -26,6 +26,9 @@ Navigation index for this section.
 - [[arch-23-add-configuration-reference-docs|arch-23-add-configuration-reference-docs]] — **Status:** Planned
 - [[arch-24-replace-wildcard-re-export|arch-24-replace-wildcard-re-export]] — **Status:** Planned
 - [[arch-25-delta-loc-complexity-gate|arch-25-delta-loc-complexity-gate]] — **Status:** Planned
+- [[arch-26-architecture-hygiene-pass|arch-26-architecture-hygiene-pass]] — **Status:** Planned
+- [[arch-27-regression-tests-visit-scoping|arch-27-regression-tests-visit-scoping]] — **Status:** Planned
+- [[arch-28-remove-backlog-guard-rules|arch-28-remove-backlog-guard-rules]] — **Status:** Planned
 - [[imp-04-active-plan-migration-and-global-index-cleanup|imp-04-active-plan-migration-and-global-index-cleanup]] — **Status:** Planned
 - [[imp-05-plan-root-file-naming-alignment|imp-05-plan-root-file-naming-alignment]] — **Status:** Implemented
 - [[imp-06-preflight-wrapper-integrity-and-l3-entrypoint-hardening|imp-06-preflight-wrapper-integrity-and-l3-entrypoint-hardening]] — **Status:** Planned
