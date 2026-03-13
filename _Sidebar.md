@@ -16,4 +16,4 @@
 ### Shared
 - [[Coding Standards|shared/02-tech/coding-standards]]
 - [[Documentation Guidelines|shared/02-tech/documentation-guidelines]]
-- [[Way of Working|shared/03-ops/way-of-working]]
+- [[Engineering Playbook|shared/02-tech/Engineering_Playbook]]
