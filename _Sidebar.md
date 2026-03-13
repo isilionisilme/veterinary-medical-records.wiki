@@ -2,7 +2,7 @@
 
 - [[Home]]
 
-### Project
+#### Project
 - [[Product Design|projects/veterinary-medical-records/01-product/product-design]]
 - [[Architecture|projects/veterinary-medical-records/02-tech/architecture]]
 - [[Technical Design|projects/veterinary-medical-records/02-tech/technical-design]]
