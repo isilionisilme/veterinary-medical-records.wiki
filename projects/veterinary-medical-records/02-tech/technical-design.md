@@ -170,17 +170,13 @@ last-updated: 2026-03-02
 # Technical Design — Instructions for Implementation
 
 > **How to read this page**
->
 > This is the largest canonical document in the repository (~2 100 lines). It is organized in three layers:
->
 > | Layer                   | Sections             | What you find there                                                                                                                                                     |
 > | ----------------------- | -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 > | **Design decisions**    | §1 – §15 (main body) | System overview, architecture, processing model, data rules, confidence contract, error handling, security, and known limitations. Start here for the "why" and "what". |
 > | **Normative contracts** | Appendix A           | State model, invariants, concurrency rules, and governance contracts. Authoritative — implementation must conform.                                                      |
 > | **Operational detail**  | Appendices B – E     | Data model (B2), API surface (B3), step model (C), interpretation schema (D), and extraction libraries (E). Reference these when implementing a specific subsystem.     |
->
 > **Reading paths:**
->
 > - _New contributor:_ read §1 – §3 for orientation, then jump to the appendix relevant to your task.
 > - _Reviewing a PR:_ use the TOC to locate the authoritative section, then check the corresponding appendix contract.
 > - _AI assistant:_ read the full document; implement exactly what is described and nothing more.
@@ -2661,3 +2657,4 @@ The repository must include a short justification (e.g., in [`README.md`](../../
 
 - Why PyMuPDF was chosen for extraction,
 - Why langdetect was chosen for language detection.
+

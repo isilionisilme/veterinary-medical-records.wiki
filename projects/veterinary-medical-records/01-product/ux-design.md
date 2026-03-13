@@ -51,16 +51,13 @@ It complements the global UX principles defined in
 [`docs/shared/01-product/ux-guidelines.md`](../../../shared/01-product/ux-guidelines.md).
 
 > **How to read this page**
->
 > | Part               | Sections | Focus                                                           |
 > | ------------------ | -------- | --------------------------------------------------------------- |
 > | **Roles & goals**  | §1 – §2  | Who the users are, what confidence means in UX terms.           |
 > | **Review flow**    | §3 – §4  | Veterinarian review steps, rendering rules, confidence tooltip. |
 > | **System effects** | §5 – §7  | Structural effects on UX, sensitive changes, reviewer model.    |
 > | **Boundaries**     | §8 – §9  | Separation of responsibilities and final rule.                  |
->
 > **Authority boundaries:**
->
 > - Product meaning and strategy → [product-design.md](product-design.md)
 > - Implementation details → [frontend-implementation.md](../02-tech/frontend-implementation.md) / [backend-implementation.md](../02-tech/backend-implementation.md)
 
@@ -495,3 +492,4 @@ It does not define:
 If a UX decision cannot be resolved using this document and
 [`docs/shared/01-product/ux-guidelines.md`](../../../shared/01-product/ux-guidelines.md), it must be escalated to
 Product Design.
+

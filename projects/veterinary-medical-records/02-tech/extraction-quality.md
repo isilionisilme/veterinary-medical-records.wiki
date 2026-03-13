@@ -54,15 +54,8 @@ title: "Extraction Quality" type: reference status: active audience: all last-up
 
 # Extraction Quality
 
-> **Canonical source of truth.** This document is the single authoritative reference for extraction quality rules,
 > guardrails, and observability policies in this project.
->
-> **Governance:**
->
-> - This file is a canonical document maintained by humans.
 > - Derived router modules are generated from this canonical source.
-> - Flow is **canonical → router only**. Router files MUST NOT be edited directly.
-> - Any direct edit to a router file may be overwritten during the next regeneration cycle.
 
 ---
 
@@ -331,3 +324,4 @@ Promote goal fields from candidates to structured interpretation only when:
 - `reason_for_visit` — anchor coverage pending
 - `clinical_record_number` — MVP coverage pass pending
 - `coat_color`, `hair_length`, `repro_status` — MVP schema fields pending coverage pass
+

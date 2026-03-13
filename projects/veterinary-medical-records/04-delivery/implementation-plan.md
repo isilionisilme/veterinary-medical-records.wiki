@@ -13,7 +13,6 @@ last-updated: 2026-03-08
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-
 - [Introduction](#introduction)
   - [Purpose](#purpose)
   - [How to use this document](#how-to-use-this-document)
@@ -619,3 +618,4 @@ Complete remaining architecture improvements: capacity planning, content validat
 ---
 
 > For detailed User Story and Improvement specifications, see [Backlog Index](Backlog/README.md).
+

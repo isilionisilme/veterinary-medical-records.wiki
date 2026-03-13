@@ -8,10 +8,6 @@ last-updated: 2026-03-02
 
 # UX Guidelines — Shared Principles
 
-> **Canonical source of truth.** This file is a canonical document maintained by humans.
-> Derived router files are auto-generated from this canonical source. Flow is **canonical → router only**.
-> Router files MUST NOT be edited directly.
-
 **Breadcrumbs:** [Docs](../../README.md) / Shared / 01-product
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
@@ -169,3 +165,4 @@ implementing.
 This document defines **principles and boundaries**, not product behavior.
 
 If a concrete UX decision cannot be resolved using only the rules above, it does **not** belong here.
+

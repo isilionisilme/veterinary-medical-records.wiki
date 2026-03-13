@@ -38,15 +38,8 @@ title: "Documentation Guidelines" type: reference status: active audience: all l
 
 # Documentation Guidelines
 
-> **Canonical source of truth.** This document is the single authoritative reference for all documentation standards and
 > practices in this project.
->
-> **Governance:**
->
-> - This file is a canonical document maintained by humans.
 > - Derived router modules are generated from this canonical source.
-> - Flow is **canonical → router only**. Router files MUST NOT be edited directly.
-> - Any direct edit to a router file may be overwritten during the next regeneration cycle.
 
 ---
 
@@ -231,3 +224,4 @@ Before considering a documentation change complete, verify:
 - [ ] Documentation and implementation are consistent.
 - [ ] Docstrings match current behavior of the code they describe.
 - [ ] No outdated comments remain.
+

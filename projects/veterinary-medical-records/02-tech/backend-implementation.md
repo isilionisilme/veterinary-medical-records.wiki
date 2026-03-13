@@ -74,19 +74,15 @@ README.
 ## Purpose
 
 > **How to read this page**
->
 > This document is **implementation guidance**, not a design authority. It translates the
 > [Technical Design](technical-design.md) into backend responsibilities.
->
 > | Part               | Sections                               | Focus                                                   |
 > | ------------------ | -------------------------------------- | ------------------------------------------------------- |
 > | **Architecture**   | Architecture, Persistence, Filesystem  | Module layering, SQLite model, filesystem paths.        |
 > | **Execution**      | Processing execution model, Step model | Async runner, scheduler, retry/timeout, step tracking.  |
 > | **Data contracts** | Structured interpretation schema, API  | Schema storage, calibration, review events, API wiring. |
 > | **Quality**        | Logging, Testing                       | Structured logs, unit/integration test expectations.    |
->
 > **Authority boundaries:**
->
 > - System design, contracts, and invariants → [technical-design.md](technical-design.md) (Appendices A–E)
 > - Product meaning → [product-design.md](../01-product/product-design.md)
 > - Frontend implementation → [frontend-implementation.md](frontend-implementation.md)
@@ -535,3 +531,4 @@ If an implementation decision is not explicitly covered by:
 - this document,
 
 **STOP and clarify before implementing.** No implicit behavior is allowed.
+

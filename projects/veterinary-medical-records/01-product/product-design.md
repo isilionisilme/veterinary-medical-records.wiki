@@ -51,19 +51,15 @@ last-updated: 2026-03-02
 ## Note for readers
 
 > **How to read this page**
->
 > This document defines the **product meaning** — what the system does and why — without prescribing
 > implementation or UI layout.
->
 > | Part                      | Sections                                                     | Focus                                                                                                                         |
 > | ------------------------- | ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
 > | **Strategy & philosophy** | §1 – §4                                                      | Core product strategy, human-in-the-loop philosophy, confidence principles, structural signals, and critical concepts.        |
 > | **Conceptual model**      | "Conceptual Model: Local Schema, Global Schema, and Mapping" | How interpretation data is understood at product level — schemas, mapping, confidence semantics, calibration, and governance. |
 > | **MVP field spec**        | "Global Schema", "Medical Record MVP panel semantics"        | Canonical field list and panel rendering contract for the Medical Record MVP.                                                 |
 > | **Governance**            | §5 – §7                                                      | Separation of responsibilities, learning principles, and the final product rule.                                              |
->
 > **Authority boundaries:**
->
 > - UX layout, labels, and interaction patterns → [ux-design.md](ux-design.md)
 > - Architecture, persistence, and API contracts → [technical-design.md](../02-tech/technical-design.md)
 > - Implementation scope and sequencing → [implementation-plan.md](../04-delivery/implementation-plan.md)
@@ -566,3 +562,4 @@ If a decision cannot be justified using:
 - or Technical Design,
 
 **STOP and clarify before proceeding.**
+

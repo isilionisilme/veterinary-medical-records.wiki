@@ -43,19 +43,15 @@ last-updated: 2026-03-02
 ## Purpose
 
 > **How to read this page**
->
 > This document is **implementation guidance** for frontend work. It describes _how_ to build the UI,
 > not _what_ it should mean or _how_ it should behave.
->
 > | Part                  | Sections                                                                      | Focus                                                      |
 > | --------------------- | ----------------------------------------------------------------------------- | ---------------------------------------------------------- |
 > | **Stack & structure** | Frontend Stack, Project Structure, Architecture                               | Technology choices, directory layout, module organization. |
 > | **Core features**     | PDF Review, Review Rendering, Continuous Scroll, File-Type Support, Highlight | PDF rendering, evidence navigation, progressive highlight. |
 > | **Contracts**         | Confidence Rendering, API Integration, Sequencing                             | Confidence UX contract, API wiring, implementation order.  |
 > | **Quality**           | Testing Strategy                                                              | E2E and unit test expectations.                            |
->
 > **Authority boundaries:**
->
 > - UX semantics and workflow rules → [ux-design.md](../01-product/ux-design.md)
 > - Product meaning and governance → [product-design.md](../01-product/product-design.md)
 > - Backend API contracts → [technical-design.md](technical-design.md) Appendix B3
@@ -413,3 +409,4 @@ validate them through Vitest in the test job.
 <!-- markdownlint-disable-next-line MD013 -->
 
 Repository operations recommendation: protect `main` and require both `quality` and `frontend_test_build` checks before merge.
+

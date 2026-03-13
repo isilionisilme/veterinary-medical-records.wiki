@@ -578,7 +578,6 @@ Only STOP and ask for confirmation if the repository state is unsafe or ambiguou
 
 By default, this procedure deletes only local state (local branches and stashes). Do not delete remote branches unless explicitly requested.
 
-
 ## Code Reviews
 
 Apply the following rules by default to every future code review in this repo unless explicitly overridden.
@@ -761,3 +760,4 @@ For all changes:
 - Always prefer completing a smaller, well-defined user story over partially implementing a larger one.
 - Validate every implementation explicitly against the Definition of Done.
 - Do not bypass reviews, tests, or workflow rules to accelerate delivery.
+

@@ -8,12 +8,10 @@ last-updated: 2026-03-02
 
 # Delivery Summary — `improvement/refactor`
 
-
 **Breadcrumbs:** [Docs](../../../README.md) / [Projects](../../README.md) / veterinary-medical-records / 04-delivery
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
 
 - [At a glance](#at-a-glance)
 - [Phase 1 — Architecture audit (12-Factor)](#phase-1--architecture-audit-12-factor)
@@ -575,3 +573,4 @@ Playwright E2E suite expanded from 20 tests to **65 tests across 22 spec files**
 | E2E specs | **22 files, 65 tests** (up from 20 tests / 8 files) |
 | Accessibility | axe-core WCAG 2.1 AA: 0 critical violations |
 | New docs | architecture.md, Known Limitations reframe |
+

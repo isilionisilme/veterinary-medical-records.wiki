@@ -8,10 +8,6 @@ last-updated: 2026-03-02
 
 # Barkibu — Brand Guidelines (Project Canonical)
 
-> **Canonical source of truth.** This file is a canonical document maintained by humans.
-> Derived router files are auto-generated from this canonical source. Flow is **canonical → router only**.
-> Router files MUST NOT be edited directly.
-
 **Breadcrumbs:** [Docs](../../README.md) / Shared / 01-product
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
@@ -222,3 +218,4 @@ Avoid:
 - "Carga asistiva de documentos"
 - "Revisión asistida editorial veterinario"
 - Over-explaining obvious actions with long helper sentences
+

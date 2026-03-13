@@ -44,15 +44,8 @@ title: "Coding Standards" type: reference status: active audience: all last-upda
 
 # Coding Standards
 
-> **Canonical source of truth.** This document is the single authoritative reference for all technical coding standards
 > in this project.
->
-> **Governance:**
->
-> - This file is a canonical document maintained by humans.
 > - Derived router modules are generated from this canonical source.
-> - Flow is **canonical → router only**. Router files MUST NOT be edited directly.
-> - Any direct edit to a router file may be overwritten during the next regeneration cycle.
 
 ---
 
@@ -258,3 +251,4 @@ Simplicity principle:
 - Prefer removing complexity over adding abstraction.
 - Prefer small, high-impact fixes over large refactors.
 - Do not propose new dependencies or architectural patterns unless explicitly required.
+

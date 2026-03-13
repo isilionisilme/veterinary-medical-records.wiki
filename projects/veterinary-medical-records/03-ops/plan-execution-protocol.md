@@ -1,13 +1,7 @@
 # Plan Execution Protocol
 
-> **Canonical source of truth.**
 > This document is the single authoritative reference for how AI agents execute plan steps in this project.
->
-> **Governance:**
-> - This file is a canonical document maintained by humans.
 > - Router modules are derived outputs generated from this canonical source.
-> - Flow is **canonical → router only**. Router files MUST NOT be edited directly.
-> - Any direct edit to a router file may be overwritten during the next regeneration cycle.
 
 ---
 
@@ -743,4 +737,5 @@ If the requested story is not yet scheduled in any release, schedule it in the R
 - Story appears in **Backlog Index** with the correct release assignment.
 - Formatting and section structure remain consistent with existing stories.
 - No unrelated documentation edits are bundled.
+
 

@@ -8,12 +8,10 @@ last-updated: 2026-03-02
 
 # Known Limitations & Future Directions
 
-
 **Breadcrumbs:** [Docs](../../../README.md) / [Projects](../../README.md) / veterinary-medical-records / 04-delivery
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
 
 - [Completed improvements (summary)](#completed-improvements-summary)
 - [Known limitations — conscious trade-offs](#known-limitations--conscious-trade-offs)
@@ -116,3 +114,4 @@ If this project were taken to production, the first priorities would be:
 ---
 
 _This document was reframed from an active backlog to a permanent "known limitations" reference as part of Iteration 12 project close-out (2026-02-27)._
+
