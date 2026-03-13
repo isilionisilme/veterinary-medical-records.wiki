@@ -6,14 +6,11 @@ This wiki contains curated project documentation for technical evaluation.
 ### 01 Product
 - [[UX Guidelines|shared/01-product/ux-guidelines]]
 - [[Brand Guidelines|shared/01-product/brand-guidelines]]
-### 02 Tech
+
+### 02 Ops
 - [[Coding Standards|shared/02-tech/coding-standards]]
 - [[Engineering Playbook|shared/02-tech/Engineering_Playbook]]
-
-### 03 Ops
 - [[Documentation Guidelines|shared/02-tech/documentation-guidelines]]
-
-### 04 Delivery
 
 ## Project Documentation
 
