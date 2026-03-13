@@ -1,7 +1,7 @@
-## Documentation
+## 
 
 - [[Home]]
-- [Shared Documentation](https://github.com/isilionisilme/veterinary-medical-records/wiki/Shared)
+## Shared Documentation
 	- [01-product](https://github.com/isilionisilme/veterinary-medical-records/wiki/shared-01-product)
 	- [02-tech](https://github.com/isilionisilme/veterinary-medical-records/wiki/shared-02-tech)
 	- [03-ops](https://github.com/isilionisilme/veterinary-medical-records/wiki/shared-03-ops)
