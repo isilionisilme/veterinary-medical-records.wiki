@@ -1,16 +1,19 @@
-## Documentation
+## Navigation
 
 - [[Home]]
-- [Shared Documentation](https://github.com/isilionisilme/veterinary-medical-records/wiki/Shared)
-  - [01-product](https://github.com/isilionisilme/veterinary-medical-records/wiki/shared-01-product)
-  - [02-tech](https://github.com/isilionisilme/veterinary-medical-records/wiki/shared-02-tech)
-  - [03-ops](https://github.com/isilionisilme/veterinary-medical-records/wiki/shared-03-ops)
-  - [04-delivery](https://github.com/isilionisilme/veterinary-medical-records/wiki/shared-04-delivery)
-  - [99-archive](https://github.com/isilionisilme/veterinary-medical-records/wiki/shared-99-archive)
-- [[Projects]]
-  - [2026-03-02 Veterinary Medical Records](https://github.com/isilionisilme/veterinary-medical-records/wiki/veterinary-medical-records)
-    - [01-product](https://github.com/isilionisilme/veterinary-medical-records/wiki/project-01-product)
-    - [02-tech](https://github.com/isilionisilme/veterinary-medical-records/wiki/project-02-tech)
-    - [03-ops](https://github.com/isilionisilme/veterinary-medical-records/wiki/project-03-ops)
-    - [04-delivery](https://github.com/isilionisilme/veterinary-medical-records/wiki/project-04-delivery)
-    - [99-archive](https://github.com/isilionisilme/veterinary-medical-records/wiki/project-99-archive)
+
+### Project
+- [[Product Design|projects/veterinary-medical-records/01-product/product-design]]
+- [[Architecture|projects/veterinary-medical-records/02-tech/architecture]]
+- [[Technical Design|projects/veterinary-medical-records/02-tech/technical-design]]
+- [[Backend Implementation|projects/veterinary-medical-records/02-tech/backend-implementation]]
+- [[Frontend Implementation|projects/veterinary-medical-records/02-tech/frontend-implementation]]
+- [[Deployment|projects/veterinary-medical-records/02-tech/deployment]]
+- [[Manual QA Checklist|projects/veterinary-medical-records/03-ops/manual-qa-regression-checklist]]
+- [[E2E Coverage Plan|projects/veterinary-medical-records/03-ops/plan-e2e-test-coverage]]
+- [[Delivery Summary|projects/veterinary-medical-records/04-delivery/delivery-summary]]
+
+### Shared
+- [[Coding Standards|shared/02-tech/coding-standards]]
+- [[Documentation Guidelines|shared/02-tech/documentation-guidelines]]
+- [[Way of Working|shared/03-ops/way-of-working]]
