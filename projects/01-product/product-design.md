@@ -8,7 +8,7 @@
 > | Part                      | Sections           | Focus                                                                             |
 > | ------------------------- | ------------------ | --------------------------------------------------------------------------------- |
 > | **Strategy & philosophy** | §1 – §4            | Product strategy, human-in-the-loop philosophy, confidence, structural signals.   |
-> | **Conceptual model**      | §5                 | Schemas, mapping, confidence semantics, calibration, and governance.              |
+> | **Conceptual model**      | §5                 | Product concepts, confidence meaning, gradual learning, and governance boundaries. |
 > | **UX vision**             | §6                 | User roles, review flow, confidence visibility.                                   |
 > | **Governance**            | §7 – §9            | Separation of responsibilities, learning principles, and the final product rule.  |
 >
@@ -100,7 +100,7 @@ Some human actions carry **system-level meaning** beyond a single document. A st
 
 Structural signals are accumulated over time, evaluated in aggregate, and never trigger automatic system changes.
 
-When structural signals indicate a potential need for intervention, they may enter a `pending_review` state — an internal system state that never blocks veterinary workflows, never affects past documents, and never triggers implicit reprocessing. Any decision derived from structural signals applies **prospectively only**.
+When those signals indicate a potential need for intervention, they inform governance decisions for future behavior only. They never block veterinary workflows, never rewrite past interpretations, and never create hidden operational burden for clinicians.
 
 ### Critical concepts
 
@@ -114,31 +114,31 @@ Some system-level changes (schema key add/remove/rename, key remapping, changes 
 
 ---
 
-## 5. Conceptual Model: Local Schema, Global Schema, and Mapping
+## 5. Conceptual Model: From Document Interpretation to Shared Meaning
 
-This conceptual model defines how interpretation data is understood at product level. It does not prescribe storage
-tables or transport contracts.
+At product level, the goal is simple: turn one document's interpretation into something clinicians can review quickly
+and the system can understand consistently over time.
 
-- **Local Schema (per document/run):** the structured interpretation for one case/run, with evidence + confidence,
-  editable without friction.
-- **Global Schema (canonical):** the standardized field set the system recognizes and presents consistently across
-  documents; it evolves safely and prospectively.
-- **Mapping:** "this local field/value maps to this global key in this context" — context includes document type,
-  language, layout fingerprint, and similar operational conditions.
+- **Local Schema:** the structured interpretation for one document, including the extracted meaning and the context
+  needed to review it.
+- **Global Schema:** the shared vocabulary the product uses to present similar concepts consistently across documents.
+- **Mapping:** the product-level relationship between a document-specific interpretation and that shared vocabulary.
+
+This section explains the meaning of the model, not its storage shape, API contract, or learning mechanics.
 
 ```mermaid
 flowchart LR
     subgraph "Per document/run"
-        LS["Local Schema<br>fields + evidence + confidence"]
+        LS["Local Schema<br>document interpretation"]
     end
     subgraph "System-wide"
-        GS["Global Schema<br>canonical field set"]
+        GS["Global Schema<br>shared product vocabulary"]
     end
 
-    LS -- "mapping<br>(context-aware)" --> GS
+    LS -- "mapping" --> GS
 
-    VET["Veterinarian<br>corrections"] -.->|"weak signal"| CAL["Calibration<br>field_mapping_confidence"]
-    CAL -.->|"updates over time"| GS
+    VET["Veterinarian<br>review and corrections"] -.->|"learning signal"| CAL["Gradual product<br>learning"]
+    CAL -.->|"improves consistency<br>over time"| GS
 
     style LS fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
     style GS fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
@@ -146,41 +146,41 @@ flowchart LR
     style CAL fill:#2d333b,stroke:#30363d,color:#e6edf3
 ```
 
-### Confidence semantics
+### Confidence at product level
 
-- `candidate_confidence` indicates extraction certainty for a single run — not cross-document stability.
-- `field_mapping_confidence` is a proxy for operational stability in context — not medical truth.
-- Safety asymmetry: `field_mapping_confidence` decreases fast on contradiction, increases slowly on consistency.
-- Confidence guides attention and defaults over time but must never block veterinary workflow.
+- `candidate_confidence` expresses how certain the system is about one interpretation in one run.
+- `field_mapping_confidence` expresses how stable a mapping appears across similar situations over time.
+- Neither confidence measure represents medical truth; both are operational signals that help users understand where
+  closer review may be needed.
+- Confidence guides attention and prioritization, but it must never block veterinary work or replace judgment.
 
-### Calibration & propagation
+### Learning at product level
 
-- `field_mapping_confidence` propagates continuously as reviewed documents arrive, with smoothing to avoid abrupt
-  oscillations.
-- Policy actions (suggestion promotion/demotion, review prioritization) fire only at thresholds with hysteresis and
-  minimum volume.
-- Implicit review signal: when a veterinarian marks a document reviewed and a field remains unchanged, this counts as
-  a weak positive signal. No explicit per-field confirmation is required.
-- Global Schema keys/order do not change automatically; only `field_mapping_confidence` and policy state may change.
+- Reviewed documents contribute to gradual improvement, so repeated human review work becomes long-term product value.
+- The product should learn conservatively from repeated patterns, not overreact to isolated corrections.
+- Review should stay lightweight for veterinarians; the system may learn from normal review activity without asking for
+  extra feedback steps.
+- Shared meaning may improve over time, but product-wide changes must remain controlled and auditable.
 
-### Governance safeguards
+### Governance at product level
 
-- `pending_review` means "captured as a structural signal", not blocked workflow.
-- Global schema changes are prospective only and never silently rewrite history.
-- Any change affecting money, coverage, or medical/legal interpretation must not auto-promote.
+- Product-wide meaning evolves prospectively only; it must never silently rewrite past documents.
+- High-risk concepts and high-impact consequences require explicit governance review before affecting broader behavior.
+- Any change affecting money, coverage, or medical/legal interpretation must remain human-controlled.
 
-### Visit grouping (MVP)
+### Visit interpretation in MVP
 
 - A **visit** is one care episode identified primarily by `visit_date`, with optional admission/discharge dates and
   reason.
-- Clinical concepts are **visit-scoped**, grouped under `visits[].fields[]` in the canonical contract.
-- The UI must not infer or heuristic-group visits — grouping comes from the structured payload.
+- Clinical concepts are **visit-scoped**: the product treats them as belonging to a specific care episode rather than
+  to the record as a whole.
+- The UI should reflect the structure provided by the interpretation, not invent its own visit grouping logic.
 - MVP excludes cross-document deduplication and longitudinal visit tracking.
 - Review completion is **document-level**: `Mark as reviewed` applies to the full document including all visits.
 
-> **Specification-level detail** (learnable units, signal weighting, policy states, Global Schema canonical field
-> list, Medical Record MVP panel semantics, CRITICAL_KEYS, and historical schema reference) is preserved in
-> [specs/product-design-full.md](product-design-full).
+> **Specification-level detail** (canonical field inventory, learning mechanics, policy states, panel semantics,
+> and historical schema reference) is preserved in [specs/product-design-full.md](product-design-full). Technical
+> contracts and implementation mechanics remain in [technical-design.md](technical-design).
 
 ---
 
@@ -206,7 +206,7 @@ flowchart LR
     S1["1. View doc +<br>interpretation +<br>confidence"] --> S2["2. Attention guided<br>by confidence"]
     S2 --> S3["3. Edit/correct<br>locally"]
     S3 --> S4["4. Mark as<br>reviewed"]
-    S4 -.->|"implicit signal"| SYS["System<br>calibration"]
+    S4 -.->|"lightweight signal"| SYS["System<br>learning"]
 
     style S1 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
     style S2 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
@@ -217,7 +217,8 @@ flowchart LR
 
 The veterinarian sees the original document, structured interpretation, and confidence indicators together — never
 split across screens. Low-confidence fields stand out visually; corrections apply immediately to the current
-document. A single `Mark as reviewed` action completes review and implicitly signals mapping stability. No
+document. A single `Mark as reviewed` action completes review and can contribute to system learning without adding
+extra workflow steps. No
 governance terminology is exposed in veterinarian UX.
 
 ### Confidence visibility
