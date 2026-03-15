@@ -11,6 +11,7 @@
 - **projects/**
   - **01-product/**
     - [product-design](product-design)
+    - [user-guide](user-guide)
     - **specs/**
       - [product-specs](product-specs)
       - [product-design-full](product-design-full)

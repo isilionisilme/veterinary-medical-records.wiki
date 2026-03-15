@@ -5,11 +5,10 @@ This wiki contains curated project documentation for technical evaluation.
 
 | Evaluation axis | Recommended path |
 |---|---|
+| **First steps** | [Deployment](deployment) → [User Guide](user-guide) |
 | **Architecture & design** | [Architecture](architecture) → [Technical Design](technical-design) → [ADRs](adr-index) |
-| **Development best practices** | [Deployment](deployment) → [Event Architecture](event-architecture) → [Extraction Quality](extraction-quality) |
+| **Key documentation** | [Product Design](product-design) → [Event Architecture](event-architecture) → [Extraction Quality](extraction-quality) |
 | **Iterative & incremental approach** | [Implementation Plan](implementation-plan) → [Implementation History](implementation-history) → [Quality Audit History](quality-audit-history) → [Future Improvements](future-improvements) |
-
-> **Quick start:** see the repo README for Docker commands and URLs.
 
 ---
 
@@ -18,6 +17,7 @@ This wiki contains curated project documentation for technical evaluation.
 ### 01 Product
 
 - [Product Design](product-design) — vision, strategy, human-in-the-loop philosophy, conceptual model
+- [User Guide](user-guide) — what the app does and how to try it
 - [Product Specifications](product-specs) — full product design, UX design, design system
 
 ### 02 Tech

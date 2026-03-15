@@ -8,6 +8,7 @@
 
 **01 Product**
 - [Product Design](product-design)
+- [User Guide](user-guide)
 - [Product Specs](product-specs)
 
 **02 Tech**
