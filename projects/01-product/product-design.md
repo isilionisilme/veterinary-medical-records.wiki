@@ -178,6 +178,82 @@ accessible via tooltips. The rule: confidence guides _where to look first_, not 
 
 ---
 
+## 5b. Reviewer Experience (Future)
+
+This section describes the governance workflow from the reviewer's perspective — what they see and do, and how
+system-level meaning evolves under human oversight. The reviewer never touches individual documents; they work
+with **aggregated patterns** surfaced by the system.
+
+> This role is not implemented in the MVP. Structural signals are stored during MVP but reserved for this
+> future workflow (see [Safety in MVP](#safety-in-mvp)).
+
+### Step 1 — Dashboard of aggregated candidates
+
+The reviewer opens a dashboard showing **candidates** — mappings or field evolution proposals grouped by pattern,
+context, and accumulated evidence. Each candidate includes representative examples, consistency metrics, and an
+impact classification (e.g. clinical, financial, structural). The reviewer never sees raw corrections; they see
+distilled patterns that have crossed the system's evidence threshold.
+
+### Step 2 — Evaluate evidence and impact
+
+For each candidate, the reviewer inspects:
+
+- **Evidence summary** — how many corrections, across how many documents, clinics, and time periods.
+- **Consistency metrics** — how uniform the pattern is (a 95 % consistency across 200 documents is stronger than
+  100 % across 5).
+- **Impact classification** — the system categorizes the candidate by sensitivity (clinical data, financial data,
+  structural change). Higher-impact candidates require stricter thresholds and cannot be auto-promoted.
+
+### Step 3 — Decide: approve, reject, or adjust
+
+The reviewer makes one of three choices:
+
+- **Approve** — the mapping or field change is applied to the Global Schema **prospectively**. Past documents are
+  never rewritten.
+- **Reject** — the candidate is dismissed. The system stops accumulating evidence for that specific pattern.
+- **Adjust** — the reviewer modifies naming, placement, or classification before approving (common for field
+  proposals where veterinarians created the value but not the taxonomy).
+
+### Step 4 — Field proposals
+
+When veterinarians consistently create values for fields that do not exist in the Global Schema, the system
+captures these as **field proposals**. Field proposals always require reviewer approval — the reviewer decides
+naming, placement, and classification. Approved fields enter the Global Schema with a neutral policy state
+and begin accumulating their own confidence from that point forward.
+
+### Step 5 — Extraction performance monitoring
+
+The reviewer uses aggregated correction and confidence data to observe which extraction strategies perform well
+and which need attention. The system surfaces per-mapping accept/edit ratios and confidence trends. This
+visibility is **diagnostic only** — it informs human prioritization but never triggers automatic changes.
+
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
+flowchart LR
+    R1["1. Review<br>candidates"] --> R2["2. Evaluate<br>evidence"]
+    R2 --> R3["3. Approve /<br>reject / adjust"]
+    R3 --> R4["4. Field<br>proposals"]
+    R4 --> R5["5. Monitor<br>performance"]
+    R3 -.->|"prospective update"| GS["Global<br>Schema"]
+
+    style R1 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style R2 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style R3 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style R4 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style R5 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style GS fill:#f8fafc,stroke:#cbd5e1,color:#475569
+```
+
+### Separation of responsibilities
+
+- **Veterinarians** — resolve individual documents, correct and validate locally, never manage system behavior.
+- **Reviewers** — oversee system-level meaning, review aggregated patterns, never participate in document workflows.
+
+This separation is intentional, asymmetric, and non-negotiable. No user is responsible for both document resolution
+and system governance within the same workflow.
+
+---
+
 ## 6. Confidence as a Product Signal
 
 Confidence is a **signal about interpretation stability**, not a decision or a truth claim.
