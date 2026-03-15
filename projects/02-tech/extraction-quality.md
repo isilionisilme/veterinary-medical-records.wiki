@@ -33,7 +33,7 @@ This document captures the quality rules that govern field acceptance.
 
 ## 2. Field Guardrails
 
-> Schema reference: canonical field list in [product-design.md](../01-product/product-design.md),
+> Schema reference: canonical field list in [product-design.md](product-design),
 > enforced at runtime by [`global_schema_contract.json`](../../../shared/global_schema_contract.json).
 
 ```mermaid

@@ -137,8 +137,8 @@ This creates a two-tier control model:
 
 ## Related Decisions
 
-- [ADR-complexity-gate-thresholds: Complexity Gate Thresholds for CI Enforcement](ADR-complexity-gate-thresholds.md)
-- [ADR-modular-monolith: Modular Monolith over Microservices](ADR-modular-monolith.md)
-- [Architecture Review 2026-03-09](../audits/architecture-review-2026-03-09.md)
-- [ARCH-03 backlog item](../../04-delivery/Backlog/completed/arch-03-add-ci-complexity-gates.md)
+- [ADR-complexity-gate-thresholds: Complexity Gate Thresholds for CI Enforcement](ADR-complexity-gate-thresholds)
+- [ADR-modular-monolith: Modular Monolith over Microservices](ADR-modular-monolith)
+- [Architecture Review 2026-03-09](architecture-review-2026-03-09)
+- [ARCH-03 backlog item](arch-03-add-ci-complexity-gates)
 

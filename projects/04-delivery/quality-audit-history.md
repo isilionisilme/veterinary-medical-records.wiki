@@ -201,4 +201,4 @@ Repository-only read-only assessment. **15/15 findings resolved** — including 
 
 ## Audit Process
 
-For the methodology used to trigger and execute these audits, see [Architecture Audit Process](../03-ops/architecture-audit-process.md).
+For the methodology used to trigger and execute these audits, see [Architecture Audit Process](architecture-audit-process).

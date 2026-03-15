@@ -7,7 +7,7 @@ audience: all
 
 # Product Design — Document Interpretation & Layout Evolution
 
-**Breadcrumbs:** [Docs](../../../README.md) / [Projects](../../README.md) / veterinary-medical-records / 01-product
+**Breadcrumbs:** [Docs](../../../README.md) / [Projects](README) / veterinary-medical-records / 01-product
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -59,9 +59,9 @@ audience: all
 > | **MVP field spec**        | "Global Schema", "Medical Record MVP panel semantics"        | Canonical field list and panel rendering contract for the Medical Record MVP.                                                 |
 > | **Governance**            | §5 – §7                                                      | Separation of responsibilities, learning principles, and the final product rule.                                              |
 > **Authority boundaries:**
-> - UX layout, labels, and interaction patterns → [ux-design.md](ux-design.md)
-> - Architecture, persistence, and API contracts → [technical-design.md](../02-tech/technical-design.md)
-> - Implementation scope and sequencing → [implementation-plan.md](../04-delivery/implementation-plan.md)
+> - UX layout, labels, and interaction patterns → [ux-design.md](ux-design)
+> - Architecture, persistence, and API contracts → [technical-design.md](technical-design)
+> - Implementation scope and sequencing → [implementation-plan.md](implementation-plan)
 
 This repository includes a minimal summary of the product approach for technical context only.
 
@@ -375,7 +375,7 @@ flowchart LR
 - **Visita** means one care episode identified primarily by `visit_date`, with optional `admission_date`,
   `discharge_date`, and `reason_for_visit`.
 - Clinical concepts are **visit-scoped**. In `canonical contract`, they are grouped under `visits[].fields[]` as defined
-  in [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](../02-tech/technical-design.md) Appendix D9.
+  in [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix D9.
 - The UI must not infer or heuristic-group visits. Grouping comes from the structured payload (`visits[]`).
 - MVP excludes cross-document deduplication, merge/reconciliation, and longitudinal visit tracking.
 - Review completion remains **document-level**: `Mark as reviewed` applies to the full document, including all its
@@ -428,14 +428,14 @@ E) Información del informe
 Visit-level fields:
 
 - Visit-level clinical data is canonical in `canonical contract` under `visits[]` and `visits[].fields[]` (see Appendix
-  D9 in [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](../02-tech/technical-design.md)).
+  D9 in [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design)).
 - Visit fields are not part of the document-level top-level list above.
 
 Panel boundary (Medical Record MVP):
 
 - Non-clinical claim concepts are not part of this canonical panel field-set by definition.
 - Classification and taxonomy boundaries are defined by contract metadata in
-  [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](../02-tech/technical-design.md), not by frontend
+  [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design), not by frontend
   denylists.
 
 Product compatibility rule:
@@ -447,7 +447,7 @@ Product compatibility rule:
 
 Historical continuity note: Appendix D7.4 keeps the same closed CRITICAL_KEYS set defined in the historical Global
 Schema. For Medical Record canonical contract critical/taxonomy semantics, the normative authority is
-[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](../02-tech/technical-design.md) Appendix D9.
+[`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) Appendix D9.
 
 ## Medical Record MVP panel semantics (US-44)
 
@@ -460,7 +460,7 @@ Schema. For Medical Record canonical contract critical/taxonomy semantics, the n
 - Panel section order is fixed: `Centro Veterinario` -> `Paciente` -> `Propietario` -> `Visitas` -> `Notas internas` ->
   `Otros campos detectados` -> `Información del informe`.
 - Labels/copy and empty-states for this panel are defined in
-  [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](ux-design.md).
+  [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](ux-design).
 - `owner_id` is not part of Medical Record panel semantics; owner address is represented by `owner_address`.
 - NHC is part of `Centro Veterinario` panel semantics and must render with label `NHC` and tooltip
   `Número de historial clínico`.
@@ -469,11 +469,11 @@ Schema. For Medical Record canonical contract critical/taxonomy semantics, the n
 
 ### Authority / cross-doc
 
-- [`docs/projects/veterinary-medical-records/01-product/product-design.md`](product-design.md) defines panel meaning and
+- [`docs/projects/veterinary-medical-records/01-product/product-design.md`](product-design) defines panel meaning and
   scope (clinical Medical Record view).
-- [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](ux-design.md) defines layout, labels, and empty
+- [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](ux-design) defines layout, labels, and empty
   states.
-- [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](../02-tech/technical-design.md) defines canonical
+- [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) defines canonical
   payload contracts (`schema_contract` visit-grouped), field taxonomy, and explicit `other/unmapped` contract bucket.
 
 ## Appendix: Historical Global Schema Reference (Non-normative)

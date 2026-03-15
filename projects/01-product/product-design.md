@@ -20,11 +20,11 @@ audience: all
 > | **Governance**            | §7 – §9            | Separation of responsibilities, learning principles, and the final product rule.  |
 >
 > **Authority boundaries:**
-> - UX interaction contract (full detail) → [specs/ux-design.md](specs/ux-design.md)
-> - Visual design system → [specs/design-system.md](specs/design-system.md)
-> - Architecture, persistence, and API contracts → [technical-design.md](../02-tech/technical-design.md)
-> - Implementation scope and sequencing → [implementation-plan.md](../04-delivery/implementation-plan.md)
-> - Full product specification (all detail preserved) → [specs/product-design-full.md](specs/product-design-full.md)
+> - UX interaction contract (full detail) → [specs/ux-design.md](ux-design)
+> - Visual design system → [specs/design-system.md](design-system)
+> - Architecture, persistence, and API contracts → [technical-design.md](technical-design)
+> - Implementation scope and sequencing → [implementation-plan.md](implementation-plan)
+> - Full product specification (all detail preserved) → [specs/product-design-full.md](product-design-full)
 
 ---
 
@@ -183,7 +183,7 @@ flowchart LR
 
 > **Specification-level detail** (learnable units, signal weighting, policy states, Global Schema canonical field
 > list, Medical Record MVP panel semantics, CRITICAL_KEYS, and historical schema reference) is preserved in
-> [specs/product-design-full.md](specs/product-design-full.md).
+> [specs/product-design-full.md](product-design-full).
 
 ---
 
@@ -229,10 +229,10 @@ Confidence is shown as a **qualitative signal** (visual weight, emphasis) at a g
 accessible via tooltips. The rule: confidence guides _where to look first_, not _what to decide_.
 
 > **Full UX contract** (rendering rules, label tables, tooltip breakdown, empty states, reviewer interaction model,
-> sensitive changes policy) → [specs/ux-design.md](specs/ux-design.md)
+> sensitive changes policy) → [specs/ux-design.md](ux-design)
 >
 > **Visual design system** (CSS tokens, component primitives, accessibility rules) →
-> [specs/design-system.md](specs/design-system.md)
+> [specs/design-system.md](design-system)
 
 ---
 

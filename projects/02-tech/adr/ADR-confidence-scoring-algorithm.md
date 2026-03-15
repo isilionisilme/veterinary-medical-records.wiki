@@ -124,6 +124,6 @@ Adopt **Option A: deterministic composed confidence** with this structure:
 
 ## Related Decisions
 
-- [ADR-raw-sql-repository-pattern: Raw SQL with Repository Pattern](ADR-raw-sql-repository-pattern.md)
-- [ADR-in-process-async-processing: In-Process Async Processing](ADR-in-process-async-processing.md)
-- [ADR-frontend-stack-react-tanstack-query-vite: Frontend Stack (React + TanStack Query + Vite)](ADR-frontend-stack-react-tanstack-query-vite.md)
+- [ADR-raw-sql-repository-pattern: Raw SQL with Repository Pattern](ADR-raw-sql-repository-pattern)
+- [ADR-in-process-async-processing: In-Process Async Processing](ADR-in-process-async-processing)
+- [ADR-frontend-stack-react-tanstack-query-vite: Frontend Stack (React + TanStack Query + Vite)](ADR-frontend-stack-react-tanstack-query-vite)

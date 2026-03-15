@@ -109,6 +109,6 @@ Adopt **Option A: SQLite** as primary datastore for current scope.
 
 ## Related Decisions
 
-- [ADR-modular-monolith: Modular Monolith over Microservices](ADR-modular-monolith.md)
-- [ADR-raw-sql-repository-pattern: Raw SQL with Repository Pattern](ADR-raw-sql-repository-pattern.md)
-- [ADR-in-process-async-processing: In-Process Async Processing](ADR-in-process-async-processing.md)
+- [ADR-modular-monolith: Modular Monolith over Microservices](ADR-modular-monolith)
+- [ADR-raw-sql-repository-pattern: Raw SQL with Repository Pattern](ADR-raw-sql-repository-pattern)
+- [ADR-in-process-async-processing: In-Process Async Processing](ADR-in-process-async-processing)

@@ -99,4 +99,4 @@ Adopt **Option A: human-readable structured logging** with no metrics endpoint f
 
 ## Related Decisions
 
-- [ADR-modular-monolith: Modular Monolith over Microservices](ADR-modular-monolith.md)
+- [ADR-modular-monolith: Modular Monolith over Microservices](ADR-modular-monolith)

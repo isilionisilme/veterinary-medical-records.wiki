@@ -58,7 +58,7 @@ Adopt **Option A: bootstrap DDL at startup** for current project scope.
 
 1. `backend/app/infra/sqlite_document_repository.py` executes `CREATE TABLE IF NOT EXISTS` statements at connection initialization — idempotent and self-contained.
 2. The schema has not changed since the initial design; migration tooling would add complexity without demonstrated benefit.
-3. The repository protocol ([ADR-raw-sql-repository-pattern](ADR-raw-sql-repository-pattern.md)) isolates all DDL behind the infrastructure layer, so introducing Alembic later requires changes only in `infra/`.
+3. The repository protocol ([ADR-raw-sql-repository-pattern](ADR-raw-sql-repository-pattern)) isolates all DDL behind the infrastructure layer, so introducing Alembic later requires changes only in `infra/`.
 
 ## Consequences
 
@@ -83,5 +83,5 @@ Adopt **Option A: bootstrap DDL at startup** for current project scope.
 
 ## Related Decisions
 
-- [ADR-sqlite-database: SQLite as Primary Database](ADR-sqlite-database.md)
-- [ADR-raw-sql-repository-pattern: Raw SQL with Repository Pattern](ADR-raw-sql-repository-pattern.md)
+- [ADR-sqlite-database: SQLite as Primary Database](ADR-sqlite-database)
+- [ADR-raw-sql-repository-pattern: Raw SQL with Repository Pattern](ADR-raw-sql-repository-pattern)

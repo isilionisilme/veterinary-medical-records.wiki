@@ -9,7 +9,7 @@ audience: contributor
 
 # Note for readers
 
-**Breadcrumbs:** [Docs](../../../README.md) / [Projects](../../README.md) / veterinary-medical-records / 02-tech
+**Breadcrumbs:** [Docs](../../../README.md) / [Projects](README) / veterinary-medical-records / 02-tech
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -420,7 +420,7 @@ The pipeline is **observable** and **step-based**.
 - API requests must **never block** waiting for processing to complete.
 - Processing is executed internally (in-process worker or equivalent). This document describes an in-process execution
   model; story-specific scope boundaries live in
-  [`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](../04-delivery/implementation-plan.md).
+  [`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](implementation-plan).
 
 ---
 
@@ -498,7 +498,7 @@ UI and API MUST prevent conflicting edits while processing is active. If a clien
 
 ### 6.2 Storage
 
-- Primary database: **SQLite** ([ADR-sqlite-database](adr/ADR-sqlite-database.md))
+- Primary database: **SQLite** ([ADR-sqlite-database](ADR-sqlite-database))
 - Large artifacts (original uploaded files, raw extracted text):
   - stored in the filesystem
   - referenced from the database
@@ -524,7 +524,7 @@ UI and API MUST prevent conflicting edits while processing is active. If a clien
   [Appendix D](#appendix-d--structured-interpretation-schema-canonical-normative)).
 - Confidence is a stored **attention signal** only.
 - The meaning/governance of confidence in veterinarian workflows is defined in
-  [`docs/projects/veterinary-medical-records/01-product/product-design.md`](../01-product/product-design.md).
+  [`docs/projects/veterinary-medical-records/01-product/product-design.md`](product-design).
 
 ### Context (Deterministic)
 
@@ -717,7 +717,7 @@ hardening is introduced, it should be defined via a dedicated user story and upd
 ## 11. Scope Ownership
 
 Story-specific scope boundaries are defined per user story in
-[`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](../04-delivery/implementation-plan.md)
+[`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](implementation-plan)
 (Scope Clarification). This Technical Design defines the technical contracts and invariants needed to implement those
 stories.
 
@@ -762,11 +762,11 @@ For a production deployment in a regulated veterinary domain, the following woul
    (per-user quotas, adaptive limits) would be a production evolution.
 4. **Audit logging** of access events on protected resources.
 5. **Streaming upload with early size rejection** to prevent memory-based DoS (see
-   [future-improvements.md](../04-delivery/future-improvements.md) item #9).
+   [future-improvements.md](future-improvements) item #9).
 
 The current architecture supports this evolution: the hexagonal design and explicit port/adapter boundaries allow
 inserting an auth adapter without modifying domain or application layers. See
-[future-improvements.md](../04-delivery/future-improvements.md) item #15 for the roadmap entry.
+[future-improvements.md](future-improvements) item #15 for the roadmap entry.
 
 ---
 
@@ -774,7 +774,7 @@ inserting an auth adapter without modifying domain or application layers. See
 
 | #   | Limitation                                                             | Impact                                                                                                                                   | Mitigation / Roadmap                                                                                                                                         |
 | --- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 1   | Single-process model — API and scheduler share one event loop          | No horizontal scaling for processing                                                                                                     | [ADR-in-process-async-processing](adr/ADR-in-process-async-processing.md); optional worker profile in [Known Limitations](../04-delivery/future-improvements.md) #14 |
+| 1   | Single-process model — API and scheduler share one event loop          | No horizontal scaling for processing                                                                                                     | [ADR-in-process-async-processing](ADR-in-process-async-processing); optional worker profile in [Known Limitations](future-improvements) #14 |
 | 2   | SQLite — single-writer constraint                                      | Write contention under concurrent uploads                                                                                                | WAL mode + busy timeout applied (Iteration 2); PostgreSQL adapter in roadmap (#17)                                                                           |
 | 3   | Minimal authentication boundary                                        | Root endpoints remain open; token auth is optional and static                                                                            | Optional bearer-token auth implemented (Iteration 3, [§13](#13-security-boundary)); full authN/authZ is a production evolution                               |
 | 4   | `AppWorkspace.tsx` at ~2,200 LOC (down from ~5,800)                    | Core orchestrator still large; 28 hooks + 3 panel components extracted (−62%)                                                            | Decomposition across Iterations 3, 7, 8, 13, 14; remaining LOC is render orchestration — further splits yield diminishing returns                            |
@@ -2271,11 +2271,11 @@ Rules (technical, authoritative):
 
 Source of truth for `CRITICAL_KEYS`:
 
-- Defined in [`docs/projects/veterinary-medical-records/01-product/product-design.md`](../01-product/product-design.md)
+- Defined in [`docs/projects/veterinary-medical-records/01-product/product-design.md`](product-design)
   (product authority).
 - The complete Global Schema key list, fixed ordering, section grouping, repeatability rules, and cross-key fallback
   rules (including `document_date` fallback to `visit_date`) are also governed by
-  [`docs/projects/veterinary-medical-records/01-product/product-design.md`](../01-product/product-design.md).
+  [`docs/projects/veterinary-medical-records/01-product/product-design.md`](product-design).
 
 ---
 
@@ -2601,7 +2601,7 @@ Sufficient evidence boundary for assigned VisitGroup creation (US-45, determinis
 - Frontend consumers MUST render Medical Record structure from contract metadata only; they MUST NOT infer
   grouping/classification heuristically.
 - UX labels/copy are defined in
-  [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](../01-product/ux-design.md); this appendix
+  [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](ux-design); this appendix
   defines contract semantics only.
 
 ---
@@ -2652,7 +2652,7 @@ Rules:
 
 ## E3. Dependency Justification (Repository Requirement)
 
-The repository must include a short justification (e.g., in [`README.md`](../../README.md) or an ADR) explaining:
+The repository must include a short justification (e.g., in [`README.md`](README) or an ADR) explaining:
 
 - Why PyMuPDF was chosen for extraction,
 - Why langdetect was chosen for language detection.

@@ -13,8 +13,8 @@ audience: all
 **Purpose**
 This document defines how work is planned, delivered, and reviewed in this project.
 
-For technical coding rules see [Coding Standards](coding-standards.md).
-For documentation rules see [Documentation Guidelines](documentation-guidelines.md).
+For technical coding rules see [Coding Standards](coding-standards).
+For documentation rules see [Documentation Guidelines](documentation-guidelines).
 
 ---
 

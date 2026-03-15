@@ -93,4 +93,4 @@ Adopt **Option A: single Python version (3.11) CI** with no deploy previews.
 
 ## Related Decisions
 
-- [ADR-complexity-gate-thresholds: Complexity Gate Thresholds for CI Enforcement](ADR-complexity-gate-thresholds.md)
+- [ADR-complexity-gate-thresholds: Complexity Gate Thresholds for CI Enforcement](ADR-complexity-gate-thresholds)

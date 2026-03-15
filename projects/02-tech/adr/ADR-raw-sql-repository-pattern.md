@@ -107,6 +107,6 @@ Adopt **Option A: Raw SQL in infrastructure repositories implementing port inter
 
 ## Related Decisions
 
-- [ADR-modular-monolith: Modular Monolith over Microservices](ADR-modular-monolith.md)
-- [ADR-sqlite-database: SQLite as Primary Database](ADR-sqlite-database.md)
-- [ADR-in-process-async-processing: In-Process Async Processing](ADR-in-process-async-processing.md)
+- [ADR-modular-monolith: Modular Monolith over Microservices](ADR-modular-monolith)
+- [ADR-sqlite-database: SQLite as Primary Database](ADR-sqlite-database)
+- [ADR-in-process-async-processing: In-Process Async Processing](ADR-in-process-async-processing)

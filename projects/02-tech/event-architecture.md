@@ -203,9 +203,9 @@ Key rules:
 
 | Document                                                          | Relationship                              |
 | ----------------------------------------------------------------- | ----------------------------------------- |
-| [technical-design.md](technical-design.md)                        | State contracts (Appendix A1), processing rules (§3) |
-| [architecture.md](architecture.md)                                | System diagram and layer overview         |
-| [extraction-quality.md](extraction-quality.md)                    | Quality evaluation details                |
-| [ADR-in-process-async-processing](adr/ADR-in-process-async-processing.md)| Why in-process async (no Celery/RQ)       |
-| [ADR-confidence-scoring-algorithm](adr/ADR-confidence-scoring-algorithm.md)| Confidence scoring algorithm design       |
+| [technical-design.md](technical-design)                        | State contracts (Appendix A1), processing rules (§3) |
+| [architecture.md](architecture)                                | System diagram and layer overview         |
+| [extraction-quality.md](extraction-quality)                    | Quality evaluation details                |
+| [ADR-in-process-async-processing](ADR-in-process-async-processing)| Why in-process async (no Celery/RQ)       |
+| [ADR-confidence-scoring-algorithm](ADR-confidence-scoring-algorithm)| Confidence scoring algorithm design       |
 

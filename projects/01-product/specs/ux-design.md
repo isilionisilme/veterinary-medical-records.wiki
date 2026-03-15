@@ -55,8 +55,8 @@ It complements the global UX principles defined in
 > | **System effects** | §5 – §7  | Structural effects on UX, sensitive changes, reviewer model.    |
 > | **Boundaries**     | §8 – §9  | Separation of responsibilities and final rule.                  |
 > **Authority boundaries:**
-> - Product meaning and strategy → [product-design.md](product-design.md)
-> - Implementation details → [frontend-implementation.md](../02-tech/frontend-implementation.md) / [backend-implementation.md](../02-tech/backend-implementation.md)
+> - Product meaning and strategy → [product-design.md](product-design)
+> - Implementation details → [frontend-implementation.md](frontend-implementation) / [backend-implementation.md](backend-implementation)
 
 All UI and interaction decisions for this project must comply with this document. If a design choice conflicts with
 these rules, it must be reconsidered.
@@ -265,7 +265,7 @@ Schema-aware rendering mode (deterministic):
 
 - Medical Record MVP panel uses a single canonical structured contract (non-versioned).
 - Render the fixed section order above, with **Visitas** sourced from `visits[]` (per
-  [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](../02-tech/technical-design.md), Appendix D9).
+  [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design), Appendix D9).
 - Required document-level placeholders (for example NHC when missing) are driven by `medical_record_view.field_slots[]`
   in Appendix D9, not by UI hardcoding.
 - No heuristics grouping in UI; grouping comes from `visits[]` in the canonical contract.
@@ -341,7 +341,7 @@ Otros campos detectados:
 - This section is a contract-driven bucket for explicit unmapped/other items only; no UI-side classification.
 - If the contract does not expose an explicit unmapped bucket (for example `unmapped_fields[]` / `other_fields[]`),
   implementation is blocked until technical alignment is defined in
-  [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](../02-tech/technical-design.md).
+  [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design).
 
 Información del informe:
 

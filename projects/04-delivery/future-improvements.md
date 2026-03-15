@@ -21,13 +21,13 @@ These items were evaluated and intentionally deferred. Each links to its authori
 
 | # | Limitation | Decision record |
 |---|---|---|
-| 14 | No dedicated Compose worker profile | [ADR-in-process-async-processing](../../02-tech/adr/ADR-in-process-async-processing.md) |
-| 16 | No persistent event tracing or Prometheus metrics | [ADR-structured-logging-no-metrics](../../02-tech/adr/ADR-structured-logging-no-metrics.md) |
-| 17 | No PostgreSQL adapter | [ADR-sqlite-database](../../02-tech/adr/ADR-sqlite-database.md) + [ADR-raw-sql-repository-pattern](../../02-tech/adr/ADR-raw-sql-repository-pattern.md) |
-| 18 | No schema migration tooling (Alembic) | [ADR-bootstrap-schema-no-migrations](../../02-tech/adr/ADR-bootstrap-schema-no-migrations.md) |
+| 14 | No dedicated Compose worker profile | [ADR-in-process-async-processing](ADR-in-process-async-processing) |
+| 16 | No persistent event tracing or Prometheus metrics | [ADR-structured-logging-no-metrics](ADR-structured-logging-no-metrics) |
+| 17 | No PostgreSQL adapter | [ADR-sqlite-database](ADR-sqlite-database) + [ADR-raw-sql-repository-pattern](ADR-raw-sql-repository-pattern) |
+| 18 | No schema migration tooling (Alembic) | [ADR-bootstrap-schema-no-migrations](ADR-bootstrap-schema-no-migrations) |
 | 21 | WCAG 2.1 AA limited to critical violations | Iteration 12 resolved critical path (axe-core + aria-labels); moderate/minor deferred — see [technical-design.md §14](../../02-tech/technical-design.md#14-known-limitations) |
-| 23 | Human-readable logs, no `/metrics` endpoint | [ADR-structured-logging-no-metrics](../../02-tech/adr/ADR-structured-logging-no-metrics.md) |
-| 24 | Single Python version CI, no deploy previews | [ADR-ci-single-python-version](../../02-tech/adr/ADR-ci-single-python-version.md) |
+| 23 | Human-readable logs, no `/metrics` endpoint | [ADR-structured-logging-no-metrics](ADR-structured-logging-no-metrics) |
+| 24 | Single Python version CI, no deploy previews | [ADR-ci-single-python-version](ADR-ci-single-python-version) |
 
 ---
 

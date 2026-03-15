@@ -150,7 +150,7 @@ implementation and must be followed consistently by all contributors (human and 
 - Avoid generic names like `manager`, `helper`, `utils` — name by responsibility.
 
 > **Scope note:** This section covers **code and artifact naming only** (modules, classes, variables, database objects, endpoints).
-> Git naming conventions — branch names, commit messages, and pull request titles — are defined in [Way of Working](../03-ops/way-of-working.md).
+> Git naming conventions — branch names, commit messages, and pull request titles — are defined in [Way of Working](way-of-working).
 
 ### API and endpoints
 

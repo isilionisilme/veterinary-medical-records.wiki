@@ -2,8 +2,8 @@
 
 > Incremental delivery timeline organized by release. Each release delivers a coherent capability to end users or development teams.
 >
-> For the full release plan with user stories and acceptance criteria, see [implementation-plan.md](implementation-plan.md).
-> For known trade-offs and deferred items, see [future-improvements.md](future-improvements.md).
+> For the full release plan with user stories and acceptance criteria, see [implementation-plan.md](implementation-plan).
+> For known trade-offs and deferred items, see [future-improvements.md](future-improvements).
 
 ---
 
@@ -30,7 +30,7 @@
 | 1 — Document upload & access | Allow users to upload documents and access them reliably, establishing a stable and observable foundation | File-type validation, persistent storage, status lifecycle |
 | 2 — Automatic processing | Automatically process uploaded PDF documents in a non-blocking way, with full traceability and safe reprocessing | Append-only processing history, classified error states |
 | 3 — Extraction transparency | Make visible and explainable what the system has read, before any interpretation is applied | Progressive disclosure — available on demand, never in the way |
-| 4 — Assisted review in context | Enable veterinarians to review the system's interpretation in context, side-by-side with the original document | Per-field confidence scores ([ADR](../02-tech/adr/ADR-confidence-scoring-algorithm.md)), search & filters, resizable panels |
+| 4 — Assisted review in context | Enable veterinarians to review the system's interpretation in context, side-by-side with the original document | Per-field confidence scores ([ADR](ADR-confidence-scoring-algorithm)), search & filters, resizable panels |
 | 5 — Editing & corrections | Allow veterinarians to correct structured data naturally, while capturing append-only correction signals — without changing their workflow | Top-5 candidate suggestions, edit audit trail, confidence tooltips |
 | 6 — Visit-grouped review | See extracted data organized by veterinary visit, matching the clinical document structure | Deterministic visit grouping driven by schema contract |
 | 7 — Safe editing experience | Make field editing robust and predictable, preventing data loss and ensuring correct modification semantics | Unsaved-change warnings, per-field reset, confidence auto-refresh |
@@ -59,4 +59,4 @@
 | 18 | Enhance the frontend to provide evaluators with clear, informative processing history | Current processing history is functional |
 | 21 | Complete remaining architecture improvements: capacity planning, content validation, frontend state management, runtime observability, operational runbooks | Future operational maturity — not blocking current delivery |
 
-> Detailed rationale for each trade-off in [future-improvements.md](future-improvements.md).
+> Detailed rationale for each trade-off in [future-improvements.md](future-improvements).

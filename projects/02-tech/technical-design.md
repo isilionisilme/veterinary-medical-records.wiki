@@ -9,7 +9,7 @@ audience: all
 
 > Key contracts and invariants that govern the system.
 > This document distils the authoritative rules from the
-> [full implementation spec](specs/technical-design-full.md) used to drive
+> [full implementation spec](technical-design-full) used to drive
 > AI-assisted development.
 
 ---
@@ -77,7 +77,7 @@ erDiagram
 
 ## 2. Processing Pipeline
 
-Two-step pipeline executed in-process ([ADR-in-process-async-processing](adr/ADR-in-process-async-processing.md)).
+Two-step pipeline executed in-process ([ADR-in-process-async-processing](ADR-in-process-async-processing)).
 
 | Step             | Library    | Output                     |
 | ---------------- | ---------- | -------------------------- |
@@ -254,7 +254,7 @@ All errors return `{ error_code, message, details? }`. Key HTTP codes: 400 `INVA
 
 | # | Limitation | Mitigation |
 |---|-----------|------------|
-| 1 | Single-process (API + scheduler share one loop) | [ADR-in-process-async-processing](adr/ADR-in-process-async-processing.md); worker profile in roadmap |
+| 1 | Single-process (API + scheduler share one loop) | [ADR-in-process-async-processing](ADR-in-process-async-processing); worker profile in roadmap |
 | 2 | SQLite single-writer | WAL mode + busy timeout; PostgreSQL adapter in roadmap |
 | 3 | Minimal auth boundary | Optional bearer token; full authN/authZ is production evolution |
 | 4 | `AppWorkspace.tsx` ~2,200 LOC | 28 hooks + 3 panels extracted (-62%); remaining LOC is render orchestration |
@@ -289,9 +289,9 @@ All errors return `{ error_code, message, details? }`. Key HTTP codes: 400 `INVA
 
 ## Related documents
 
-- [Full implementation spec](specs/technical-design-full.md) -- 2,600-line authoritative spec with Appendices A-E
-- [Backend implementation notes](specs/backend-implementation.md) -- Pre-development backend design spec
-- [Frontend implementation notes](specs/frontend-implementation.md) -- Pre-development frontend design spec
-- [architecture.md](architecture.md) -- One-page system overview
-- [extraction-quality.md](extraction-quality.md) -- Field guardrails and quality strategy
-- [ADR index](adr/index.md) -- Architecture decision records
+- [Full implementation spec](technical-design-full) -- 2,600-line authoritative spec with Appendices A-E
+- [Backend implementation notes](backend-implementation) -- Pre-development backend design spec
+- [Frontend implementation notes](frontend-implementation) -- Pre-development frontend design spec
+- [architecture.md](architecture) -- One-page system overview
+- [extraction-quality.md](extraction-quality) -- Field guardrails and quality strategy
+- [ADR index](index) -- Architecture decision records

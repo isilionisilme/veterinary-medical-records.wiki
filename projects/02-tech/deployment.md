@@ -112,8 +112,8 @@ limits are deliberate architectural choices, not oversights.
 
 | Constraint              | Limit                     | Rationale                                                                                        |
 | ----------------------- | ------------------------- | ------------------------------------------------------------------------------------------------ |
-| Single-process model    | 1 API + 1 scheduler thread| [ADR-in-process-async-processing](adr/ADR-in-process-async-processing.md) — no external task queue |
-| SQLite single-writer    | ~50 concurrent writes/s   | [ADR-sqlite-database](adr/ADR-sqlite-database.md) — WAL + busy_timeout mitigate              |
+| Single-process model    | 1 API + 1 scheduler thread| [ADR-in-process-async-processing](ADR-in-process-async-processing) — no external task queue |
+| SQLite single-writer    | ~50 concurrent writes/s   | [ADR-sqlite-database](ADR-sqlite-database) — WAL + busy_timeout mitigate              |
 | No horizontal scaling   | 1 container per service   | Monolith by design; worker profile documented in ADR-0004                                        |
 | Max upload size         | 20 MB per file            | Validated at API layer; configurable                                                             |
 | Rate limits             | 10 uploads/min            | Via `slowapi`; configurable via env vars                                                         |
@@ -121,15 +121,15 @@ limits are deliberate architectural choices, not oversights.
 **Production path:** The modular-monolith architecture is designed so each
 bounded context can migrate independently — swap SQLite for PostgreSQL, extract
 the processing scheduler to Celery/RQ workers, add connection pooling and
-streaming uploads. See [ADR-modular-monolith](adr/ADR-modular-monolith.md)
+streaming uploads. See [ADR-modular-monolith](ADR-modular-monolith)
 for the full migration path.
 
 ## 6. Related Documents
 
 | Document                                                     | Relationship                               |
 | ------------------------------------------------------------ | ------------------------------------------ |
-| [architecture.md](architecture.md)                           | System overview and tech stack             |
-| [technical-design.md](technical-design.md)                   | Data persistence and processing rules      |
-| [ADR-modular-monolith](adr/ADR-modular-monolith.md)       | Why single-process monolith                |
-| [ADR-in-process-async-processing](adr/ADR-in-process-async-processing.md) | Why in-process scheduler (no Celery) |
+| [architecture.md](architecture)                           | System overview and tech stack             |
+| [technical-design.md](technical-design)                   | Data persistence and processing rules      |
+| [ADR-modular-monolith](ADR-modular-monolith)       | Why single-process monolith                |
+| [ADR-in-process-async-processing](ADR-in-process-async-processing) | Why in-process scheduler (no Celery) |
 

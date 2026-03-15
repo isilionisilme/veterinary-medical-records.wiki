@@ -9,7 +9,7 @@ audience: contributor
 
 # Frontend Implementation Notes
 
-**Breadcrumbs:** [Docs](../../../README.md) / [Projects](../../README.md) / veterinary-medical-records / 02-tech
+**Breadcrumbs:** [Docs](../../../README.md) / [Projects](README) / veterinary-medical-records / 02-tech
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -51,10 +51,10 @@ audience: contributor
 > | **Contracts**         | Confidence Rendering, API Integration, Sequencing                             | Confidence UX contract, API wiring, implementation order.  |
 > | **Quality**           | Testing Strategy                                                              | E2E and unit test expectations.                            |
 > **Authority boundaries:**
-> - UX semantics and workflow rules → [ux-design.md](../01-product/ux-design.md)
-> - Product meaning and governance → [product-design.md](../01-product/product-design.md)
-> - Backend API contracts → [technical-design.md](technical-design.md) Appendix B3
-> - Backend implementation → [backend-implementation.md](backend-implementation.md)
+> - UX semantics and workflow rules → [ux-design.md](ux-design)
+> - Product meaning and governance → [product-design.md](product-design)
+> - Backend API contracts → [technical-design.md](technical-design) Appendix B3
+> - Backend implementation → [backend-implementation.md](backend-implementation)
 
 This document describes **how the frontend should be implemented** to satisfy the UX and backend contracts defined
 elsewhere in the repository documentation. Reading order, document authority, and cross-document precedence are defined
@@ -92,7 +92,7 @@ The frontend is implemented using:
   required to satisfy accessibility or interaction requirements, and justify any new dependency.
 
 - **Lean design system contract** Follow
-  [`docs/projects/veterinary-medical-records/01-product/design-system.md`](../01-product/design-system.md) for tokens, primitives,
+  [`docs/projects/veterinary-medical-records/01-product/design-system.md`](design-system) for tokens, primitives,
   wrappers, and guard rules.
 
 - **TanStack Query**  
@@ -195,7 +195,7 @@ This ensures:
 ## Review Rendering Backbone (Global Schema)
 
 Rendering authority for the full key universe, ordering, section grouping, repeatability, and fallback rules is
-[`docs/projects/veterinary-medical-records/01-product/product-design.md`](../01-product/product-design.md) (Global Schema).
+[`docs/projects/veterinary-medical-records/01-product/product-design.md`](product-design) (Global Schema).
 
 Frontend implementation guidance:
 
@@ -236,7 +236,7 @@ assign it to `GlobalWorkerOptions.workerSrc`.
 ### Paging and navigation rules
 
 - Evidence `page` values are **1-based** (as defined in
-  [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design.md)). Keep viewer navigation
+  [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design)). Keep viewer navigation
   1-based.
 - "Next" / "Previous" scroll within the viewer's scroll container only (no global page scroll hijacking).
 - Track active page based on scroll position (IntersectionObserver), keeping the page index in sync with what is
@@ -265,7 +265,7 @@ Frontend implications:
 ## Additional File Types
 
 Format expansion is handled by dedicated user stories in
-[`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](../04-delivery/implementation-plan.md) (US-19 and
+[`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](implementation-plan) (US-19 and
 US-20).
 
 ---
@@ -291,8 +291,8 @@ If matching fails:
 ## Confidence Rendering
 
 Confidence is rendered as **visual attention signals**, not as control mechanisms. Confidence semantics are
-owned by [`docs/projects/veterinary-medical-records/01-product/product-design.md`](../01-product/product-design.md), and interaction
-behavior is owned by [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](../01-product/ux-design.md).
+owned by [`docs/projects/veterinary-medical-records/01-product/product-design.md`](product-design), and interaction
+behavior is owned by [`docs/projects/veterinary-medical-records/01-product/ux-design.md`](ux-design).
 
 Frontend representation:
 
@@ -347,9 +347,9 @@ Server state is managed exclusively via **TanStack Query**.
 ### Contract authority (backend)
 
 - Endpoint paths, payload shapes, and error semantics are owned by
-  [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design.md) (Appendix B3/B3.2).
+  [`docs/projects/veterinary-medical-records/02-tech/technical-design.md`](technical-design) (Appendix B3/B3.2).
 - This document references contracts for implementation convenience only; if any conflict exists,
-  [`technical-design.md`](technical-design.md) wins.
+  [`technical-design.md`](technical-design) wins.
 
 ### Error handling (authoritative rule)
 
@@ -379,7 +379,7 @@ No custom caching or duplication of server state logic is introduced.
 ## Sequencing (Authority)
 
 Implementation sequencing and scope are owned by
-[`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](../04-delivery/implementation-plan.md). This document
+[`docs/projects/veterinary-medical-records/04-delivery/implementation-plan.md`](implementation-plan). This document
 must not introduce or reorder stories; it only provides implementation notes within each story.
 
 ---

@@ -111,6 +111,6 @@ Adopt **Option A: React + TanStack Query + Vite** as the frontend runtime stack.
 
 ## Related Decisions
 
-- [ADR-modular-monolith: Modular Monolith over Microservices](ADR-modular-monolith.md)
-- [ADR-in-process-async-processing: In-Process Async Processing](ADR-in-process-async-processing.md)
-- [ADR-complexity-gate-thresholds: Complexity Gate Thresholds for CI Enforcement](ADR-complexity-gate-thresholds.md)
+- [ADR-modular-monolith: Modular Monolith over Microservices](ADR-modular-monolith)
+- [ADR-in-process-async-processing: In-Process Async Processing](ADR-in-process-async-processing)
+- [ADR-complexity-gate-thresholds: Complexity Gate Thresholds for CI Enforcement](ADR-complexity-gate-thresholds)

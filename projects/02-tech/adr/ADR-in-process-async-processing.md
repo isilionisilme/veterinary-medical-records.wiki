@@ -109,6 +109,6 @@ Adopt **Option A: In-process async scheduler with persistent run states in DB**.
 
 ## Related Decisions
 
-- [ADR-modular-monolith: Modular Monolith over Microservices](ADR-modular-monolith.md)
-- [ADR-sqlite-database: SQLite as Primary Database](ADR-sqlite-database.md)
-- [ADR-raw-sql-repository-pattern: Raw SQL with Repository Pattern](ADR-raw-sql-repository-pattern.md)
+- [ADR-modular-monolith: Modular Monolith over Microservices](ADR-modular-monolith)
+- [ADR-sqlite-database: SQLite as Primary Database](ADR-sqlite-database)
+- [ADR-raw-sql-repository-pattern: Raw SQL with Repository Pattern](ADR-raw-sql-repository-pattern)

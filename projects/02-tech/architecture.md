@@ -7,7 +7,7 @@ audience: all
 
 # Architecture Overview
 
-> One-page summary. For contracts and invariants see [technical-design.md](technical-design.md).
+> One-page summary. For contracts and invariants see [technical-design.md](technical-design).
 
 ## Tech stack
 
@@ -15,7 +15,7 @@ audience: all
 | ------------ | ---------------------------------------- | --------------------------------------------------------------------------------------- |
 | Frontend     | React 18 + TypeScript 5 + Tailwind CSS 3 | Type-safe SPA with utility-first styling                                                |
 | Backend      | Python 3.11 + FastAPI 0.115              | Async-first framework, auto-generated OpenAPI                                           |
-| Database     | SQLite (WAL mode)                        | Zero-config, ACID, portable — see [ADR-sqlite-database](adr/ADR-sqlite-database.md) |
+| Database     | SQLite (WAL mode)                        | Zero-config, ACID, portable — see [ADR-sqlite-database](ADR-sqlite-database) |
 | PDF parsing  | PyMuPDF 1.24                             | High-fidelity text extraction with built-in fallback                                    |
 | Unit testing | Vitest 4 + Pytest                        | Fast, parallel test runners for both stacks                                             |
 | E2E testing  | Playwright 1.58                          | Cross-browser automation with trace/video on failure                                    |
@@ -51,8 +51,8 @@ graph LR
 
 There are no external integrations, message queues, or third-party services.
 The system is fully self-contained by design
-([ADR-modular-monolith](adr/ADR-modular-monolith.md),
-[ADR-in-process-async-processing](adr/ADR-in-process-async-processing.md)).
+([ADR-modular-monolith](ADR-modular-monolith),
+[ADR-in-process-async-processing](ADR-in-process-async-processing)).
 
 ## System diagram
 
@@ -92,10 +92,10 @@ graph TB
 
 | Decision                     | Rationale                                                         | Record                                                            |
 | ---------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- |
-| Modular monolith             | Single deploy, clear boundaries, Docker-first                     | [ADR-modular-monolith](adr/ADR-modular-monolith.md)            |
-| SQLite as primary DB         | Zero-config, ACID, portable; PostgreSQL migration path documented | [ADR-sqlite-database](adr/ADR-sqlite-database.md)             |
-| Raw SQL + repository pattern | Explicit queries, no ORM abstraction leaks                        | [ADR-raw-sql-repository-pattern](adr/ADR-raw-sql-repository-pattern.md)  |
-| In-process async processing  | No external queue for MVP; worker profile path documented         | [ADR-in-process-async-processing](adr/ADR-in-process-async-processing.md) |
+| Modular monolith             | Single deploy, clear boundaries, Docker-first                     | [ADR-modular-monolith](ADR-modular-monolith)            |
+| SQLite as primary DB         | Zero-config, ACID, portable; PostgreSQL migration path documented | [ADR-sqlite-database](ADR-sqlite-database)             |
+| Raw SQL + repository pattern | Explicit queries, no ORM abstraction leaks                        | [ADR-raw-sql-repository-pattern](ADR-raw-sql-repository-pattern)  |
+| In-process async processing  | No external queue for MVP; worker profile path documented         | [ADR-in-process-async-processing](ADR-in-process-async-processing) |
 
 ## Data flow
 
@@ -228,9 +228,9 @@ operational runbooks (backup, DB maintenance, failure modes).
 
 ## Related documentation
 
-- [technical-design.md](technical-design.md) — Contracts, state machines, API surface
-- [product-design.md](../01-product/product-design.md) — Product intent and semantics
-- [ux-design.md](../01-product/ux-design.md) — Interaction contract and confidence UX rules
-- [implementation-history.md](../04-delivery/implementation-history.md) — Incremental delivery timeline and metrics
-- [ADR index](adr/index.md) — All architecture decision records
+- [technical-design.md](technical-design) — Contracts, state machines, API surface
+- [product-design.md](product-design) — Product intent and semantics
+- [ux-design.md](ux-design) — Interaction contract and confidence UX rules
+- [implementation-history.md](implementation-history) — Incremental delivery timeline and metrics
+- [ADR index](index) — All architecture decision records
 

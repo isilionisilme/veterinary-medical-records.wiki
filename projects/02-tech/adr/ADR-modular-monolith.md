@@ -117,6 +117,6 @@ This yields strong architectural clarity while avoiding premature distributed-sy
 
 ## Related Decisions
 
-- [ADR-sqlite-database: SQLite as Primary Database](ADR-sqlite-database.md)
-- [ADR-raw-sql-repository-pattern: Raw SQL with Repository Pattern](ADR-raw-sql-repository-pattern.md)
-- [ADR-in-process-async-processing: In-Process Async Processing](ADR-in-process-async-processing.md)
+- [ADR-sqlite-database: SQLite as Primary Database](ADR-sqlite-database)
+- [ADR-raw-sql-repository-pattern: Raw SQL with Repository Pattern](ADR-raw-sql-repository-pattern)
+- [ADR-in-process-async-processing: In-Process Async Processing](ADR-in-process-async-processing)

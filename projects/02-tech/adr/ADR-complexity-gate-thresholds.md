@@ -81,6 +81,6 @@ Warnings do not fail CI. Failures block the local preflight and the pull request
 - `.github/workflows/ci.yml`
 
 ## Related Decisions
-- [ADR-modular-monolith: Modular Monolith over Microservices](ADR-modular-monolith.md)
-- [ADR-in-process-async-processing: In-Process Async Processing](ADR-in-process-async-processing.md)
-- [ARCH-03 backlog item](../../04-delivery/Backlog/arch-03-add-ci-complexity-gates.md)
+- [ADR-modular-monolith: Modular Monolith over Microservices](ADR-modular-monolith)
+- [ADR-in-process-async-processing: In-Process Async Processing](ADR-in-process-async-processing)
+- [ARCH-03 backlog item](arch-03-add-ci-complexity-gates)
