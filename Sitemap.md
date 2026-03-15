@@ -1,57 +1,61 @@
-# Sitemapo
+# Sitemap
 
-Mapa de páginas de la wiki por estructura de carpetas.
+## PENDIENTES
 
-## Estructura
+- _Sidebar.md
+- Home.md
+- Sitemap.md
+
+- product-design.md
+- quality-audit-history.md
+
 
 - [[Home|Home]]
+- [[_Sidebar|_Sidebar]]
+- [[Sitemap|Sitemap]]
 - **projects/**
-  - **veterinary-medical-records/**
-    - **01-product/**
-      - [[design-system|projects/veterinary-medical-records/01-product/design-system]]
-      - [[product-design|projects/veterinary-medical-records/01-product/product-design]]
-      - [[ux-design|projects/veterinary-medical-records/01-product/ux-design]]
-    - **02-tech/**
-      - [[ADR-ARCH-0001-modular-monolith|projects/veterinary-medical-records/02-tech/ADR-ARCH-0001-modular-monolith]]
-      - [[ADR-ARCH-0002-sqlite-database|projects/veterinary-medical-records/02-tech/ADR-ARCH-0002-sqlite-database]]
-      - [[ADR-ARCH-0003-raw-sql-repository-pattern|projects/veterinary-medical-records/02-tech/ADR-ARCH-0003-raw-sql-repository-pattern]]
-      - [[ADR-ARCH-0004-in-process-async-processing|projects/veterinary-medical-records/02-tech/ADR-ARCH-0004-in-process-async-processing]]
-      - [[ADR-ARCH-0005-complexity-gate-thresholds|projects/veterinary-medical-records/02-tech/ADR-ARCH-0005-complexity-gate-thresholds]]
-      - [[ADR-ARCH-0006-frontend-stack-react-tanstack-query-vite|projects/veterinary-medical-records/02-tech/ADR-ARCH-0006-frontend-stack-react-tanstack-query-vite]]
-      - [[ADR-ARCH-0007-re-accretion-prevention-governance|projects/veterinary-medical-records/02-tech/ADR-ARCH-0007-re-accretion-prevention-governance]]
-      - [[ADR-ARCH-0008-confidence-scoring-algorithm|projects/veterinary-medical-records/02-tech/ADR-ARCH-0008-confidence-scoring-algorithm]]
-      - [[architecture|projects/veterinary-medical-records/02-tech/architecture]]
-      - [[backend-implementation|projects/veterinary-medical-records/02-tech/backend-implementation]]
-      - [[deployment|projects/veterinary-medical-records/02-tech/deployment]]
-      - [[event-architecture|projects/veterinary-medical-records/02-tech/event-architecture]]
-      - [[extraction-quality|projects/veterinary-medical-records/02-tech/extraction-quality]]
-      - [[frontend-implementation|projects/veterinary-medical-records/02-tech/frontend-implementation]]
-      - [[index|projects/veterinary-medical-records/02-tech/index]]
-      - [[technical-design|projects/veterinary-medical-records/02-tech/technical-design]]
-    - **03-ops/**
-      - [[architecture-audit-process|projects/veterinary-medical-records/03-ops/architecture-audit-process]]
-      - [[execution-rules|projects/veterinary-medical-records/03-ops/execution-rules]]
-      - [[manual-qa-regression-checklist|projects/veterinary-medical-records/03-ops/manual-qa-regression-checklist]]
-      - [[plan-creation|projects/veterinary-medical-records/03-ops/plan-creation]]
-      - [[plan-e2e-test-coverage|projects/veterinary-medical-records/03-ops/plan-e2e-test-coverage]]
-      - [[plan-execution-protocol|projects/veterinary-medical-records/03-ops/plan-execution-protocol]]
-    - **04-delivery/**
-      - [[delivery-summary|projects/veterinary-medical-records/04-delivery/delivery-summary]]
-      - [[future-improvements|projects/veterinary-medical-records/04-delivery/future-improvements]]
-      - [[implementation-history|projects/veterinary-medical-records/04-delivery/implementation-history]]
-      - [[implementation-plan|projects/veterinary-medical-records/04-delivery/implementation-plan]]
-    - **99-archive/**
-      - [[12-factor-audit|projects/veterinary-medical-records/99-archive/12-factor-audit]]
-      - [[codebase-audit|projects/veterinary-medical-records/99-archive/codebase-audit]]
-      - [[cto-review-verdict|projects/veterinary-medical-records/99-archive/cto-review-verdict]]
+  - **01-product/**
+    - [[design-system|projects/01-product/design-system]]
+    - [[product-design|projects/01-product/product-design]]
+    - [[ux-design|projects/01-product/ux-design]]
+  - **02-tech/**
+    - [[architecture|projects/02-tech/architecture]]
+    - [[backend-implementation|projects/02-tech/backend-implementation]]
+    - [[deployment|projects/02-tech/deployment]]
+    - [[event-architecture|projects/02-tech/event-architecture]]
+    - [[extraction-quality|projects/02-tech/extraction-quality]]
+    - [[frontend-implementation|projects/02-tech/frontend-implementation]]
+    - [[technical-design|projects/02-tech/technical-design]]
+    - [[ADRs|projects/02-tech/adr/index]]
+      - [[ADR-modular-monolith|projects/02-tech/adr/ADR-modular-monolith]]
+      - [[ADR-sqlite-database|projects/02-tech/adr/ADR-sqlite-database]]
+      - [[ADR-raw-sql-repository-pattern|projects/02-tech/adr/ADR-raw-sql-repository-pattern]]
+      - [[ADR-in-process-async-processing|projects/02-tech/adr/ADR-in-process-async-processing]]
+      - [[ADR-complexity-gate-thresholds|projects/02-tech/adr/ADR-complexity-gate-thresholds]]
+      - [[ADR-frontend-stack-react-tanstack-query-vite|projects/02-tech/adr/ADR-frontend-stack-react-tanstack-query-vite]]
+      - [[ADR-re-accretion-prevention-governance|projects/02-tech/adr/ADR-re-accretion-prevention-governance]]
+      - [[ADR-confidence-scoring-algorithm|projects/02-tech/adr/ADR-confidence-scoring-algorithm]]
+      - [[ADR-bootstrap-schema-no-migrations|projects/02-tech/adr/ADR-bootstrap-schema-no-migrations]]
+      - [[ADR-structured-logging-no-metrics|projects/02-tech/adr/ADR-structured-logging-no-metrics]]
+      - [[ADR-ci-single-python-version|projects/02-tech/adr/ADR-ci-single-python-version]]
+    - **specs/** _(pre-development implementation specifications)_
+      - [[technical-design-full|projects/02-tech/specs/technical-design-full]]
+      - [[backend-implementation|projects/02-tech/specs/backend-implementation]]
+      - [[frontend-implementation|projects/02-tech/specs/frontend-implementation]]
+  - **03-ops/**
+    - [[architecture-audit-process|projects/03-ops/architecture-audit-process]]
+    - [[manual-qa-regression-checklist|projects/03-ops/manual-qa-regression-checklist]]
+    - [[plan-e2e-test-coverage|projects/03-ops/plan-e2e-test-coverage]]
+  - **04-delivery/**
+    - [[implementation-plan|projects/04-delivery/implementation-plan]]
+    - [[implementation-history|projects/04-delivery/implementation-history]]
+    - [[quality-audit-history|projects/04-delivery/quality-audit-history]]
+    - [[future-improvements|projects/04-delivery/future-improvements]]
 - **shared/**
   - **01-product/**
     - [[brand-guidelines|shared/01-product/brand-guidelines]]
     - [[ux-guidelines|shared/01-product/ux-guidelines]]
-  - **02-tech/**
-    - [[coding-standards|shared/02-tech/coding-standards]]
-    - [[documentation-guidelines|shared/02-tech/documentation-guidelines]]
-    - [[Engineering_Playbook|shared/02-tech/Engineering_Playbook]]
   - **03-ops/**
-  - **04-delivery/**
-  - **99-archive/**
+    - [[coding-standards|shared/03-ops/coding-standards]]
+    - [[documentation-guidelines|shared/03-ops/documentation-guidelines]]
+    - [[way-of-working|shared/03-ops/way-of-working]]

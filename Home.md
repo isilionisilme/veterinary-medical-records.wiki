@@ -8,7 +8,7 @@ This wiki contains curated project documentation for technical evaluation.
 - [[UX Guidelines|shared/01-product/ux-guidelines]]
 - [[Coding Standards|shared/02-tech/coding-standards]]
 - [[Documentation Guidelines|shared/02-tech/documentation-guidelines]]
-- [[Engineering Playbook|shared/02-tech/Engineering_Playbook]]
+- [[Way of Working|shared/03-ops/way-of-working]]
 
 ## Project Documentation
 
@@ -31,22 +31,15 @@ This wiki contains curated project documentation for technical evaluation.
 
 ### 03 Ops
 
-- [[Architecture Audit Process|projects/veterinary-medical-records/03-ops/architecture-audit-process]]
-- [[Execution Rules|projects/veterinary-medical-records/03-ops/execution-rules]]
+- [[Architecture Audit Process|projects/03-ops/architecture-audit-process]]
 - [[Manual QA Regression Checklist|projects/veterinary-medical-records/03-ops/manual-qa-regression-checklist]]
-- [[Plan Creation|projects/veterinary-medical-records/03-ops/plan-creation]]
 - [[Plan E2E Test Coverage|projects/veterinary-medical-records/03-ops/plan-e2e-test-coverage]]
-- [[Plan Execution Protocol|projects/veterinary-medical-records/03-ops/plan-execution-protocol]]
 
 ### 04 Delivery
 
-- [[Delivery Summary|projects/veterinary-medical-records/04-delivery/delivery-summary]]
 - [[Implementation History|projects/veterinary-medical-records/04-delivery/implementation-history]]
 - [[Implementation Plan|projects/veterinary-medical-records/04-delivery/implementation-plan]]
+- [[Quality Audit History|projects/veterinary-medical-records/04-delivery/quality-audit-history]]
 - [[Future Improvements|projects/veterinary-medical-records/04-delivery/future-improvements]]
 
-### 99 Archive
 
-- [[12-Factor Audit|projects/veterinary-medical-records/99-archive/12-factor-audit]]
-- [[Codebase Audit|projects/veterinary-medical-records/99-archive/codebase-audit]]
-- [[CTO Review Verdict|projects/veterinary-medical-records/99-archive/cto-review-verdict]]
