@@ -6,33 +6,33 @@
 ## Project Documentation
 
 **01 Product**
-- [Product Design](projects/01-product/product-design.md)
-- [Specs](projects/01-product/specs/index.md)
+- [Product Design](product-design)
+- [Product Specs](product-specs)
 
 **02 Tech**
-- [Architecture](projects/02-tech/architecture.md)
-- [Technical Design](projects/02-tech/technical-design.md)
-- [Extraction Quality](projects/02-tech/extraction-quality.md)
-- [Event Architecture](projects/02-tech/event-architecture.md)
-- [Deployment](projects/02-tech/deployment.md)
-- [ADRs](projects/02-tech/adr/index.md)
-- [Specs](projects/02-tech/specs/index.md)
+- [Architecture](architecture)
+- [Technical Design](technical-design)
+- [Extraction Quality](extraction-quality)
+- [Event Architecture](event-architecture)
+- [Deployment](deployment)
+- [ADRs](adr-index)
+- [Tech Specs](tech-specs)
 
 **03 Ops**
-- [Manual QA Checklist](projects/03-ops/manual-qa-regression-checklist.md)
-- [E2E Test Coverage](projects/03-ops/plan-e2e-test-coverage.md)
-- [Architecture Audit](projects/03-ops/architecture-audit-process.md)
+- [Manual QA Checklist](manual-qa-regression-checklist)
+- [E2E Test Coverage](plan-e2e-test-coverage)
+- [Architecture Audit](architecture-audit-process)
 
 **04 Delivery**
-- [Implementation Plan](projects/04-delivery/implementation-plan.md)
-- [Implementation History](projects/04-delivery/implementation-history.md)
-- [Quality Audit History](projects/04-delivery/quality-audit-history.md)
-- [Future Improvements](projects/04-delivery/future-improvements.md)
+- [Implementation Plan](implementation-plan)
+- [Implementation History](implementation-history)
+- [Quality Audit History](quality-audit-history)
+- [Future Improvements](future-improvements)
 
 ## Shared
 
-- [UX Guidelines](shared/01-product/ux-guidelines.md)
-- [Brand Guidelines](shared/01-product/brand-guidelines.md)
-- [Way of Working](shared/03-ops/way-of-working.md)
-- [Coding Standards](shared/03-ops/coding-standards.md)
-- [Documentation Guidelines](shared/03-ops/documentation-guidelines.md)
+- [UX Guidelines](ux-guidelines)
+- [Brand Guidelines](brand-guidelines)
+- [Way of Working](way-of-working)
+- [Coding Standards](coding-standards)
+- [Documentation Guidelines](documentation-guidelines)
