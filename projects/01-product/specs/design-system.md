@@ -171,7 +171,7 @@ Project wrappers standardize repeated review UI patterns:
 - `Section` / `SectionHeader`: report-like section container and heading row.
 - `FieldRow` / `FieldBlock`: label/value row and grouped field block with right-aligned status cluster.
 - `ConfidenceDot`: semantic confidence indicator with tooltip (may include a compact breakdown; adjustment text supports
-  positive/negative/neutral treatment).
+  positive/negative/neutral treatment). Implemented as `renderConfidenceIndicator()` in `ReviewFieldParts.tsx`.
 - `CriticalBadge`: consistent critical marker.
 - `RepeatableList`: list container for repeatable values.
 - `DocumentStatusChip` (`DocumentStatusCluster` compatibility alias): compact, reusable status chip for document

@@ -235,7 +235,7 @@ Technical guardrails:
 ## 2. Architecture
 
 - Implement a **modular monolith**.
-- Use a layered architecture:
+- Use a hexagonal (ports-and-adapters) architecture:
   - `domain`
   - `application`
   - `ports`

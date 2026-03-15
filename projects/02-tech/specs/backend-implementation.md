@@ -81,7 +81,7 @@ Run instructions live in the repository root [`README.md`](README).
 
 ### Layering (mandatory)
 
-Use a modular-monolith layered architecture:
+Use a modular-monolith hexagonal (ports-and-adapters) architecture:
 
 ```mermaid
 graph TD
