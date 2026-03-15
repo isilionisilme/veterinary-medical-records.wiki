@@ -11,9 +11,9 @@
 
 | Metric | Value |
 |--------|-------|
-| Backend tests | 761 (91% coverage, ≥85% enforced) |
+| Backend tests | ~820 (>90% coverage, ≥85% enforced) |
 | Frontend tests | 356 across 56 spec files (~87% coverage, ≥80% enforced) |
-| E2E tests | 66 across 21 Playwright specs |
+| E2E tests | ~80 across 21 Playwright specs |
 | CI pipeline | 13 jobs (lint, test, coverage gates, security audit, E2E) |
 | Lint issues | 0 (ESLint + Prettier + ruff enforced in CI and pre-commit) |
 | Accessibility | axe-core WCAG 2.1 AA: 0 critical violations |
