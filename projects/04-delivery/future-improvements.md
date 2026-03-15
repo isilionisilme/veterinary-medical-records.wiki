@@ -28,9 +28,11 @@ These items were evaluated and intentionally deferred. Each links to its authori
 
 If this project were taken to production, the first priorities would be:
 
-1. **PostgreSQL migration** — Replace SQLite for multi-process write concurrency and connection pooling. The repository protocol makes this a clean swap.
-2. **Authentication + RBAC** — Expand the token boundary to role-based access (veterinarian, admin, auditor). OAuth2/OIDC integration for clinic systems.
-3. **Observability stack** — Structured logging (structlog), distributed tracing (OpenTelemetry), and Prometheus metrics for SLA monitoring.
-4. **Background worker** — Extract processing pipeline to a dedicated worker via Compose profile or task queue (Celery/ARQ), enabling horizontal scaling independent of API response times.
+1. **Authentication + RBAC** — Expand the current token boundary to role-based access (veterinarian, admin, auditor), with OAuth2/OIDC integration for clinic systems.
+2. **PostgreSQL migration** — Replace SQLite for multi-process write concurrency, connection pooling, and production-grade operational tooling.
+3. **Secrets management + transport security** — Move credentials to a secret manager, enforce key rotation and TLS end-to-end, and harden upload boundaries with payload/rate limits and content scanning.
+4. **Observability stack** — Add structured logging (structlog), distributed tracing (OpenTelemetry), and Prometheus metrics for SLA monitoring and incident response.
+5. **Background worker hardening** — Extract processing to a dedicated worker (Compose profile or queue such as Celery/ARQ) with idempotency, retries/backoff, timeouts, and dead-letter handling.
+6. **Backups, disaster recovery, and data governance** — Define tested backup/restore procedures (RPO/RTO), immutable audit trails, and retention/deletion policies for medical-document data.
 
 ---
