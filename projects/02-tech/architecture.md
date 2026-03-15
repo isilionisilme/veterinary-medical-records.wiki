@@ -90,6 +90,54 @@ graph TB
 | Raw SQL + repository pattern | Explicit queries, no ORM abstraction leaks                        | [ADR-raw-sql-repository-pattern](ADR-raw-sql-repository-pattern)  |
 | In-process async processing  | No external queue for MVP; worker profile path documented         | [ADR-in-process-async-processing](ADR-in-process-async-processing) |
 
+## Target architecture (beyond exercise scope)
+
+The modular monolith implements a subset of a larger logical architecture designed for a production veterinary claims system. The full design includes 10 components organised around an event-driven backbone:
+
+```mermaid
+graph TB
+    subgraph ExerciseScope["Exercise Scope — Modular Monolith"]
+        API["1. Claim API /<br/>Orchestrator"]
+        SM["2. Claim State<br/>Machine"]
+        EB["3. Event Bus /<br/>Queue"]
+        ING["4. Document Ingestion<br/>& Canonicalisation"]
+        EXT["5. Extraction<br/>Service"]
+        UI["8. Veterinary Tool /<br/>Claims UI"]
+    end
+
+    POL["6. Policy Context Resolver<br/>+ Deterministic Rules Engine"]
+    RAG["7. Assistive Reasoning<br/>Service (RAG)"]
+    FB["9. Feedback &<br/>Evaluation Loop"]
+    AN["10. Analytics &<br/>Data Pipelines"]
+
+    UI -->|"Create / Update"| API
+    API -->|"Trigger workflow"| SM
+    SM -->|"Publish workflow"| EB
+    EB -->|"Deliver workflow"| ING
+    ING -->|"Publish document"| EXT
+    EXT -->|"Deliver extracted claim"| UI
+    EB -->|"Publish deterministic decision"| POL
+    POL -->|"Resolve policy & rules"| EXT
+    POL -->|"Escalate for interpretative reasoning"| RAG
+    RAG -->|"Deliver assistive suggestions"| UI
+    UI -->|"Publish decision feedback"| FB
+    FB -->|"Publish quality & outcome metrics"| AN
+
+    style ExerciseScope fill:#161b22,stroke:#da3633,color:#e6edf3,stroke-width:2px
+    style API fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style SM fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style EB fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style ING fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style EXT fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style UI fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style POL fill:#2d333b,stroke:#30363d,color:#8b949e
+    style RAG fill:#2d333b,stroke:#30363d,color:#8b949e
+    style FB fill:#2d333b,stroke:#30363d,color:#8b949e
+    style AN fill:#2d333b,stroke:#30363d,color:#8b949e
+```
+
+Components inside the red boundary (1-5, 8) are implemented in the exercise as modules within the monolith. Components outside (6, 7, 9, 10) represent the production evolution — policy engine, RAG-assisted reasoning, feedback loop, and analytics pipelines. The modular monolith preserves module boundaries that map directly to these future services, making the transition incremental rather than a rewrite.
+
 ## Data flow
 
 1. **Upload** → PDF stored on disk, metadata in SQLite, processing queued in-process

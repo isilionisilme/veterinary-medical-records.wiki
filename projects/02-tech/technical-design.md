@@ -70,6 +70,18 @@ erDiagram
 - Artifacts are immutable and run-scoped.
 - Exactly one interpretation version is active per run; edits create a new version in a single transaction.
 
+### Persistence strategy
+
+**Intent:** persist the minimum set of artifacts required to make the system debuggable, auditable, and safe for human-in-the-loop workflows.
+
+| When | What is persisted | Why |
+|------|-------------------|-----|
+| On upload | Document metadata + initial lifecycle state | Traceability from the moment a file enters the system |
+| After each pipeline step | Produced artifacts + state transition | Crash recovery — any step can be replayed from the last persisted artifact |
+| On human edit | New interpretation version (append-only) | Auditability — no silent overwrites; before/after always available |
+
+**Storage mapping (conceptual):** domain concepts map to two persistence boundaries — relational (SQLite, future PostgreSQL) for metadata, state, interpretations, and field change logs; file system for raw PDFs and extraction artifacts. This separation keeps large binary payloads out of the database while preserving transactional integrity for domain data.
+
 ---
 
 ## 2. Processing Pipeline
