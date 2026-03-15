@@ -5,12 +5,15 @@
 > This document defines the **product meaning** — what the system does and why — without prescribing
 > implementation or UI layout.
 >
-> | Part                      | Sections           | Focus                                                                             |
-> | ------------------------- | ------------------ | --------------------------------------------------------------------------------- |
-> | **Strategy & philosophy** | §1 – §4            | Product strategy, human-in-the-loop philosophy, confidence, structural signals.   |
-> | **Conceptual model**      | §5                 | Product concepts, confidence meaning, gradual learning, and governance boundaries. |
-> | **UX vision**             | §6                 | User roles, review flow, confidence visibility.                                   |
-> | **Governance**            | §7 – §9            | Separation of responsibilities, learning principles, and the final product rule.  |
+> | Part                        | Sections | Focus                                                              |
+> | --------------------------- | -------- | ------------------------------------------------------------------ |
+> | **Problem & goal**          | §1 – §3  | What problem we solve, for whom, and what success looks like.      |
+> | **Product principles**      | §4       | The four rules that govern every product decision.                 |
+> | **Veterinarian experience** | §5       | Step-by-step review workflow from the user's perspective.          |
+> | **Confidence**              | §6       | What confidence means as a product signal.                        |
+> | **Conceptual model**        | §7       | Local/Global Schema and how meaning becomes shared.               |
+> | **Learning & governance**   | §8       | Structural signals, critical concepts, safety boundaries.         |
+> | **Final rule**              | §9       | The document's authority boundary.                                |
 >
 > **Authority boundaries:**
 > - UX interaction contract (full detail) → [specs/ux-design.md](ux-design)
@@ -25,97 +28,172 @@
 
 ---
 
-## High-level product approach
+## 1. Problem
 
-The product approach focuses on improving the interpretation of unstructured veterinary medical documents in a **safe,
-incremental, and non-disruptive way**.
+Veterinary clinics process medical documents — invoices, lab reports, referral letters — as part of daily clinical
+and operational work. These documents are unstructured, inconsistent across sources, and must be reviewed under time
+pressure.
 
-Instead of attempting full automation, the system:
+Today that review is entirely manual: the veterinarian reads each document, mentally extracts the relevant
+information, and decides what matters. This is repetitive, error-prone, and impossible to scale.
 
-- assists veterinarians during document review,
-- makes uncertainty and confidence explicit,
-- and passively captures corrections as signals for gradual improvement.
+The opportunity is to **assist that review process** so that it becomes faster, more consistent, and progressively
+smarter — without changing how veterinarians work or asking them to take responsibility for system behavior.
 
-The key principle is to convert **inevitable human review work into cumulative system learning**, without changing how
-veterinarians work or introducing operational risk.
+### Users
 
----
+- **Veterinarian** (primary user): reviews uploaded medical records, inspects extracted and structured data, corrects
+  errors, and makes final decisions with full traceability.
+- **Reviewer** (future role): oversees system-level patterns and consistency across documents and clinics. Never
+  participates in individual document review.
 
-## 1. Core Product Strategy
-
-The system is designed to enable **incremental, human-in-the-loop automation** without disrupting existing veterinary
-workflows.
-
-The product assumes that:
-
-- deterministic checks can eventually be automated safely,
-- interpretative reasoning must remain **assistive**, never authoritative,
-- high-stakes or irreversible decisions always require **explicit human action**.
-
-The long-term goal is to convert **inevitable human corrections** into **cumulative system improvement**, without asking
-users to change how they work, provide explicit feedback, or take responsibility for system behavior.
-
-This strategy deliberately prioritizes:
-
-- safety over speed,
-- clarity over automation depth,
-- evolvability over premature optimization.
+Out of scope for MVP: pet owners, external clinics, administrative staff.
 
 ---
 
-## 2. Human-in-the-Loop Philosophy
+## 2. Product Goal
 
-Human involvement is not a fallback mechanism; it is a **first-class design choice**.
+Reduce the cognitive and mechanical load on veterinarians while transforming unavoidable corrections into structured
+signals that allow the system to improve incrementally and safely over time.
 
-Product-level rules:
+Success is not defined by full automation, but by:
 
-- The system may suggest, highlight, and assist.
-- The system must never silently decide or override.
-- All meaningful changes remain observable and auditable.
-- Human judgment always has the final word.
-
-Automation is introduced **incrementally**, and only where its behavior is well understood, explainable, and reversible.
+- **faster reviews** — less time per document,
+- **fewer repetitive actions** — the system handles what it can,
+- **higher confidence in system outputs** — veterinarians can trust more and check less,
+- **a clear path toward scalable automation** — every review cycle makes the system better.
 
 ---
 
-## 3. Confidence Principles
+## 3. Design Premise
+
+The system does not learn medical semantics. **The system learns operational consistency.**
+
+Individual veterinary actions are contextual and potentially noisy. Value emerges only when similar corrections
+repeat under similar conditions. The system improves based on patterns, stability, and accumulated evidence — not
+on single decisions.
+
+The veterinarian:
+
+- does not give explicit feedback,
+- does not train the system,
+- does not change how they work.
+
+They simply do their normal job — review, correct, confirm. The system **observes passively** and converts that
+work into learning signals. This means zero friction, zero additional cost, and zero operational risk for the
+clinician.
+
+---
+
+## 4. Product Principles
+
+### 4.1 Assistance before automation
+
+The system assists interpretation but never replaces medical judgment. Automation is considered only once sufficient
+evidence of stability exists, and only where behavior is well understood, explainable, and reversible.
+
+### 4.2 Visibility over magic
+
+The system must clearly show what it understands, what it is unsure about, and where human input is needed.
+Uncertainty is made explicit, never hidden. All meaningful changes remain observable and auditable.
+
+### 4.3 Zero-friction correction
+
+Veterinarians must be able to correct the system immediately, without approval workflows or additional steps. Speed
+is critical. The system's learning needs must never slow down clinical work.
+
+### 4.4 Controlled learning
+
+Corrections can influence future behavior, but never silently. Structural changes are proposed, not automatically
+applied. The system reacts quickly to instability and cautiously to apparent correctness.
+
+This strategy deliberately prioritizes safety over speed, clarity over automation depth, and evolvability over
+premature optimization.
+
+---
+
+## 5. Veterinarian Experience (MVP)
+
+This section describes the review workflow from the veterinarian's perspective — what they see and do at each step,
+and why the product is designed that way.
+
+### Step 1 — Upload & processing visibility
+
+The veterinarian uploads a PDF medical document. The system immediately provides a clear processing state and
+visibility into whether the document is ready for review. This removes uncertainty and waiting.
+
+### Step 2 — Interpretation presented for review
+
+The system presents three things together, never split across screens:
+
+- the **original document**,
+- the **extracted raw text**,
+- and a **structured medical record** — the system's current interpretation, not ground truth.
+
+### Step 3 — Confidence-guided attention
+
+Each structured field includes a confidence indicator. This allows the veterinarian to focus attention where it
+matters, trust high-confidence data, and quickly spot likely errors. Confidence never blocks or forces decisions;
+it only guides where to look first.
+
+### Step 4 — Immediate correction
+
+The veterinarian can edit incorrect values, reassign information to a different field, or identify information that
+does not fit the existing structure. Corrections apply instantly to the current case, so work continues without
+interruption. The veterinarian is never slowed down by the system's learning needs.
+
+### Step 5 — Completion and implicit learning
+
+A single **Mark as reviewed** action completes the review. Behind the scenes, the system records any corrections as
+signals for future improvement — but from the veterinarian's perspective, nothing extra happens. No approval step,
+no explicit feedback, no responsibility for system-wide decisions.
+
+```mermaid
+flowchart LR
+    S1["1. Upload doc"] --> S2["2. Review interpretation<br>+ confidence"]
+    S2 --> S3["3. Correct locally"]
+    S3 --> S4["4. Mark as reviewed"]
+    S4 -.->|"lightweight signal"| SYS["System<br>learning"]
+
+    style S1 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style S2 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style S3 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style S4 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style SYS fill:#161b22,stroke:#30363d,color:#8b949e
+```
+
+### Confidence visibility
+
+Confidence is shown as a **qualitative signal** (visual weight, emphasis) at a glance. Numeric detail is secondary,
+accessible via tooltips. The rule: confidence guides _where to look first_, not _what to decide_.
+
+> **Full UX contract** (rendering rules, label tables, tooltip breakdown, empty states, reviewer interaction model,
+> sensitive changes policy) → [specs/ux-design.md](ux-design)
+>
+> **Visual design system** (CSS tokens, component primitives, accessibility rules) →
+> [specs/design-system.md](design-system)
+
+---
+
+## 6. Confidence as a Product Signal
 
 Confidence is a **signal about interpretation stability**, not a decision or a truth claim.
 
-Product guarantees:
-
 - Confidence guides attention and prioritization; it never blocks decisions or actions.
-- Confidence reflects consistency over time/context for similar interpretations.
+- Confidence reflects **consistency across similar contexts over time** — not how frequently a value appears. A field
+  that is chosen often but contradicted regularly should not be considered stable.
 - Confidence may decrease faster than it increases when new contradictory evidence appears.
+- A single correction is treated as a **weak signal**, not as ground truth. Confidence should never overreact to
+  isolated events, small user groups, or short periods of activity.
 - There are two distinct confidence concepts: **extraction confidence** (how certain the system is about one
   interpretation in one run) and **mapping confidence** (how stable a mapping appears across similar situations over
   time). They serve different purposes and must not be conflated.
+- All confidence-based effects are soft, gradual, and fully reversible. If patterns change or are invalidated,
+  confidence adjusts accordingly and recommendations disappear — without rewriting past decisions.
 
 ---
 
-## 4. Structural Signals, Critical Concepts & Governance
-
-### Structural signals
-
-Some human actions carry **system-level meaning** beyond a single document. A structural signal represents a **repeated, semantically similar correction** observed across multiple documents under comparable conditions.
-
-Structural signals are accumulated over time, evaluated in aggregate, and never trigger automatic system changes.
-
-When those signals indicate a potential need for intervention, they inform governance decisions for future behavior only. They never block veterinary workflows, never rewrite past interpretations, and never create hidden operational burden for clinicians.
-
-### Critical concepts
-
-Some concepts are inherently **high-risk or high-impact** if misinterpreted (e.g. patient identity, species, visit dates, monetary amounts). These are defined explicitly by product policy — never inferred dynamically — and may evolve only through deliberate human review.
-
-Edits affecting critical concepts always apply locally and immediately, generate high-priority structural signals, and never block document review. Critical concepts introduce a stricter governance threshold: no automatic promotion to system-wide behavior, explicit human review required before any global effect, decisions affect future interpretations only.
-
-### Non-reversible changes
-
-Some system-level changes — such as altering the shared vocabulary, redefining how concepts map across documents, or reclassifying what counts as critical — are treated as **critical/non-reversible** because they reshape future interpretation semantics and are costly to undo. Veterinarian workflow never carries governance burden; stricter handling applies only to governance decisions.
-
----
-
-## 5. Conceptual Model: From Document Interpretation to Shared Meaning
+## 7. Conceptual Model: From Document Interpretation to Shared Meaning
 
 At product level, the goal is simple: turn one document's interpretation into something clinicians can review quickly
 and the system can understand consistently over time.
@@ -147,28 +225,6 @@ flowchart LR
     style CAL fill:#2d333b,stroke:#30363d,color:#e6edf3
 ```
 
-### Confidence at product level
-
-- **Extraction confidence** expresses how certain the system is about one interpretation in one run.
-- **Mapping confidence** expresses how stable a mapping appears across similar situations over time.
-- Neither measure represents medical truth; both are operational signals that help users understand where closer
-  review may be needed.
-- Confidence guides attention and prioritization, but it must never block veterinary work or replace judgment.
-
-### Learning at product level
-
-- Reviewed documents contribute to gradual improvement, so repeated human review work becomes long-term product value.
-- The product should learn conservatively from repeated patterns, not overreact to isolated corrections.
-- Review should stay lightweight for veterinarians; the system may learn from normal review activity without asking for
-  extra feedback steps.
-- Shared meaning may improve over time, but product-wide changes must remain controlled and auditable.
-
-### Governance at product level
-
-- Product-wide meaning evolves prospectively only; it must never silently rewrite past documents.
-- High-risk concepts and high-impact consequences require explicit governance review before affecting broader behavior.
-- Any change affecting money, coverage, or medical/legal interpretation must remain human-controlled.
-
 ### Visit interpretation in MVP
 
 - A **visit** is one care episode identified primarily by its date, with optional admission/discharge dates and
@@ -177,7 +233,7 @@ flowchart LR
   to the record as a whole.
 - The UI should reflect the structure provided by the interpretation, not invent its own visit grouping logic.
 - MVP excludes cross-document deduplication and longitudinal visit tracking.
-- Review completion is **document-level**: `Mark as reviewed` applies to the full document including all visits.
+- Review completion is **document-level**: **Mark as reviewed** applies to the full document including all visits.
 
 > **Specification-level detail** (canonical field inventory, learning mechanics, policy states, panel semantics,
 > and historical schema reference) is preserved in [specs/product-design-full.md](product-design-full). Technical
@@ -185,74 +241,60 @@ flowchart LR
 
 ---
 
-## 6. UX Vision
+## 8. Learning, Governance & Safety
 
-The UX is designed around two distinct user roles with **asymmetric, decoupled workflows**.
+### How the system learns
 
-### Veterinarian — document review under time pressure
+- Reviewed documents contribute to gradual improvement, so repeated human review work becomes long-term product value.
+- The product learns conservatively from repeated patterns, not from isolated corrections.
+- Review stays lightweight for veterinarians; the system learns from normal review activity without asking for extra
+  feedback steps.
+- Shared meaning may improve over time, but product-wide changes must remain controlled and auditable.
 
-The veterinarian reviews medical documents as part of clinical and operational work. The UX optimizes for **scanning,
-not reading**: reduce cognitive load, minimize context switching, make uncertainty explicit, and answer
-_"What do I need to decide or fix now?"_ on every screen.
+### Structural signals
 
-### Reviewer — system-level oversight
+Some human actions carry **system-level meaning** beyond a single document. A structural signal represents a
+**repeated, semantically similar correction** observed across multiple documents under comparable conditions.
 
-The reviewer operates at system level, overseeing global patterns and long-term consistency. They never resolve
-individual documents and focus on trends, stability, and risk.
+Structural signals are accumulated over time, evaluated in aggregate, and never trigger automatic system changes.
+When those signals indicate a potential need for intervention, they inform governance decisions for future behavior
+only. They never block veterinary workflows, never rewrite past interpretations, and never create hidden operational
+burden for clinicians.
 
-### Review flow
+### Critical concepts
 
-```mermaid
-flowchart LR
-    S1["1. View doc +<br>interpretation +<br>confidence"] --> S2["2. Attention guided<br>by confidence"]
-    S2 --> S3["3. Edit/correct<br>locally"]
-    S3 --> S4["4. Mark as<br>reviewed"]
-    S4 -.->|"lightweight signal"| SYS["System<br>learning"]
+Some concepts are inherently **high-risk or high-impact** if misinterpreted (e.g. patient identity, species, visit
+dates, monetary amounts). These are defined explicitly by product policy — never inferred dynamically — and may
+evolve only through deliberate human review.
 
-    style S1 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style S2 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style S3 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style S4 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style SYS fill:#161b22,stroke:#30363d,color:#8b949e
-```
+Edits affecting critical concepts always apply locally and immediately, generate high-priority structural signals,
+and never block document review. Critical concepts require a stricter governance threshold: no automatic promotion
+to system-wide behavior, explicit human review required before any global effect, decisions affect future
+interpretations only.
 
-The veterinarian sees the original document, structured interpretation, and confidence indicators together — never
-split across screens. Low-confidence fields stand out visually; corrections apply immediately to the current
-document. A single **Mark as reviewed** action completes review and can contribute to system learning without
-adding extra workflow steps. No governance terminology is exposed in veterinarian UX.
+### Governance boundaries
 
-### Confidence visibility
+- Product-wide meaning evolves prospectively only; it must never silently rewrite past documents.
+- Some system-level changes — such as altering the shared vocabulary, redefining how concepts map across documents,
+  or reclassifying what counts as critical — are treated as **non-reversible** because they reshape future
+  interpretation semantics and are costly to undo.
+- High-risk concepts and high-impact consequences require explicit governance review before affecting broader behavior.
+- Any change affecting money, coverage, or medical/legal interpretation must remain human-controlled.
+- Veterinarian workflow never carries governance burden; stricter handling applies only to governance decisions.
 
-Confidence is shown as a **qualitative signal** (visual weight, emphasis) at a glance. Numeric detail is secondary,
-accessible via tooltips. The rule: confidence guides _where to look first_, not _what to decide_.
+### Safety in MVP
 
-> **Full UX contract** (rendering rules, label tables, tooltip breakdown, empty states, reviewer interaction model,
-> sensitive changes policy) → [specs/ux-design.md](ux-design)
->
-> **Visual design system** (CSS tokens, component primitives, accessibility rules) →
-> [specs/design-system.md](design-system)
+Structural changes identified during review are not applied globally in the MVP. Instead, they are stored as
+explicit, reviewable signals and reserved for a future operator workflow. This ensures veterinarians are empowered
+but not burdened, and the system evolves safely and consistently.
 
----
-
-## 7. Separation of Responsibilities (Product-Level)
-
-The product enforces a strict separation of responsibility:
+### Separation of responsibilities
 
 - **Veterinarians** — resolve individual documents, correct and validate locally, never manage system behavior.
 - **Reviewers** — oversee system-level meaning, review aggregated patterns, never participate in document workflows.
 
 This separation is intentional, asymmetric, and non-negotiable. No user is responsible for both document resolution
 and system governance within the same workflow.
-
----
-
-## 8. Learning & Governance
-
-This project is designed to keep veterinary workflows operational and safe while enabling deliberate, auditable
-system-level evolution over time.
-
-Any change that affects global behavior or schema meaning should be introduced via explicit governance and
-corresponding product, UX, and technical design updates.
 
 ---
 
