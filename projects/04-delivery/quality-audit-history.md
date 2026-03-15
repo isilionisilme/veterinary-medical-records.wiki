@@ -8,13 +8,18 @@ The project follows a continuous **audit → remediate → verify** cycle. Zero 
 
 ```mermaid
 flowchart LR
-    A01["Audit-01\nBaseline\n**6.4**/10"]
-    A01R["Audit-01\nPost-fix\n**9.0**/10"]
-    A02["Audit-02\nStricter criteria\n**7.4**/10"]
-    A02C["Audit-02\nCorrected\n**8.0**/10"]
-    A03["Audit-03\nClean-slate\n**6.7**/10"]
-    A03C["Audit-03\nRe-eval\n**9.4**/10"]
-    DONE["✅ Zero critical\nZero HIGH"]
+    subgraph "Audit-01 & Audit-02"
+        A01["Audit-01\nBaseline\n**6.4**/10"]
+        A01R["Audit-01\nPost-fix\n**9.0**/10"]
+        A02["Audit-02\nStricter criteria\n**7.4**/10"]
+        A02C["Audit-02\nCorrected\n**8.0**/10"]
+    end
+
+    subgraph "Audit-03 & closure"
+        A03["Audit-03\nClean-slate\n**6.7**/10"]
+        A03C["Audit-03\nRe-eval\n**9.4**/10"]
+        DONE["✅ Zero critical\nZero HIGH"]
+    end
 
     A01 -->|"7-track\nremediation"| A01R
     A01R -->|"Stricter\ncriteria"| A02
