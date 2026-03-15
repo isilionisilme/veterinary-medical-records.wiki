@@ -2,11 +2,6 @@
 
 ## PENDIENTES
 
-- _Sidebar.md
-- Home.md
-- Sitemap.md
-
-- product-design.md
 - quality-audit-history.md
 
 
@@ -15,18 +10,20 @@
 - [[Sitemap|Sitemap]]
 - **projects/**
   - **01-product/**
-    - [[design-system|projects/01-product/design-system]]
     - [[product-design|projects/01-product/product-design]]
-    - [[ux-design|projects/01-product/ux-design]]
+    - **specs/**
+      - [[Specifications index|projects/01-product/specs/index]]
+      - [[product-design-full|projects/01-product/specs/product-design-full]]
+      - [[ux-design|projects/01-product/specs/ux-design]]
+      - [[design-system|projects/01-product/specs/design-system]]
   - **02-tech/**
     - [[architecture|projects/02-tech/architecture]]
-    - [[backend-implementation|projects/02-tech/backend-implementation]]
-    - [[deployment|projects/02-tech/deployment]]
-    - [[event-architecture|projects/02-tech/event-architecture]]
-    - [[extraction-quality|projects/02-tech/extraction-quality]]
-    - [[frontend-implementation|projects/02-tech/frontend-implementation]]
     - [[technical-design|projects/02-tech/technical-design]]
-    - [[ADRs|projects/02-tech/adr/index]]
+    - [[extraction-quality|projects/02-tech/extraction-quality]]
+    - [[event-architecture|projects/02-tech/event-architecture]]
+    - [[deployment|projects/02-tech/deployment]]
+    - **adr/**
+      - [[ADR index|projects/02-tech/adr/index]]
       - [[ADR-modular-monolith|projects/02-tech/adr/ADR-modular-monolith]]
       - [[ADR-sqlite-database|projects/02-tech/adr/ADR-sqlite-database]]
       - [[ADR-raw-sql-repository-pattern|projects/02-tech/adr/ADR-raw-sql-repository-pattern]]
@@ -38,14 +35,15 @@
       - [[ADR-bootstrap-schema-no-migrations|projects/02-tech/adr/ADR-bootstrap-schema-no-migrations]]
       - [[ADR-structured-logging-no-metrics|projects/02-tech/adr/ADR-structured-logging-no-metrics]]
       - [[ADR-ci-single-python-version|projects/02-tech/adr/ADR-ci-single-python-version]]
-    - **specs/** _(pre-development implementation specifications)_
+    - **specs/**
+      - [[Specifications index|projects/02-tech/specs/index]]
       - [[technical-design-full|projects/02-tech/specs/technical-design-full]]
       - [[backend-implementation|projects/02-tech/specs/backend-implementation]]
       - [[frontend-implementation|projects/02-tech/specs/frontend-implementation]]
   - **03-ops/**
-    - [[architecture-audit-process|projects/03-ops/architecture-audit-process]]
     - [[manual-qa-regression-checklist|projects/03-ops/manual-qa-regression-checklist]]
     - [[plan-e2e-test-coverage|projects/03-ops/plan-e2e-test-coverage]]
+    - [[architecture-audit-process|projects/03-ops/architecture-audit-process]]
   - **04-delivery/**
     - [[implementation-plan|projects/04-delivery/implementation-plan]]
     - [[implementation-history|projects/04-delivery/implementation-history]]
@@ -53,9 +51,9 @@
     - [[future-improvements|projects/04-delivery/future-improvements]]
 - **shared/**
   - **01-product/**
-    - [[brand-guidelines|shared/01-product/brand-guidelines]]
     - [[ux-guidelines|shared/01-product/ux-guidelines]]
+    - [[brand-guidelines|shared/01-product/brand-guidelines]]
   - **03-ops/**
+    - [[way-of-working|shared/03-ops/way-of-working]]
     - [[coding-standards|shared/03-ops/coding-standards]]
     - [[documentation-guidelines|shared/03-ops/documentation-guidelines]]
-    - [[way-of-working|shared/03-ops/way-of-working]]

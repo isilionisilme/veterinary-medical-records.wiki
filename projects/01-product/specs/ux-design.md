@@ -7,11 +7,6 @@ audience: contributor
 
 # UX Design — Project Interaction Contract
 
-**Breadcrumbs:** [Docs](../../../README.md) / [Projects](../../README.md) / veterinary-medical-records / 01-product
-
-> [!WARNING]
-> This document contains assumptions about user roles, workflows, and interaction patterns that were elaborated solely to provide design context for this technical exercise. They are **not** intended to reflect Barkibu's actual product reality, user research, or business decisions.
-
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 

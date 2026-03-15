@@ -8,30 +8,6 @@ audience: all
 > [!WARNING]
 > **Fictional document.** I created these guidelines as a design context for developing the application. They do **not** meant to represent the actual guidelines of Barkibu.
 
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-**Table of Contents** _generated with [DocToc](https://github.com/thlorenz/doctoc)_
-
-- [Documentation Guidelines](#documentation-guidelines)
-  - [Purpose](#purpose)
-  - [Documentation Layers](#documentation-layers)
-  - [In-Code Documentation Rules](#in-code-documentation-rules)
-    - [When to add docstrings](#when-to-add-docstrings)
-    - [Docstring content](#docstring-content)
-    - [Docstring style](#docstring-style)
-    - [When NOT to add docstrings](#when-not-to-add-docstrings)
-  - [Types and Contracts](#types-and-contracts)
-  - [API Documentation Rules](#api-documentation-rules)
-  - [Public Interface Documentation](#public-interface-documentation)
-  - [Architecture and Design Documentation](#architecture-and-design-documentation)
-  - [Commenting Rules](#commenting-rules)
-  - [When Documentation Must Be Updated](#when-documentation-must-be-updated)
-  - [Change Classification](#change-classification)
-  - [Documentation Verification Checklist](#documentation-verification-checklist)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 ---
 
 # Documentation Guidelines
@@ -127,7 +103,6 @@ API documentation is generated automatically from:
 - Model/schema field descriptions
 - Type annotations
 
-
 This auto-generated API documentation is considered part of the deliverable.
 
 ---
@@ -214,4 +189,3 @@ Before considering a documentation change complete, verify:
 - [ ] Documentation and implementation are consistent.
 - [ ] Docstrings match current behavior of the code they describe.
 - [ ] No outdated comments remain.
-

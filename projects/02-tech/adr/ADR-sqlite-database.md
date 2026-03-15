@@ -5,30 +5,6 @@ status: active
 audience: contributor
 ---
 
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-**Table of Contents** _generated with [DocToc](https://github.com/thlorenz/doctoc)_
-
-- [ADR-sqlite-database: SQLite as Primary Database](#adr-arch-0002-sqlite-as-primary-database)
-  - [Status](#status)
-  - [Context](#context)
-  - [Decision Drivers](#decision-drivers)
-  - [Considered Options](#considered-options)
-    - [Option A — SQLite (stdlib `sqlite3`)](#option-a--sqlite-stdlib-sqlite3)
-    - [Option B — PostgreSQL](#option-b--postgresql)
-    - [Option C — MongoDB](#option-c--mongodb)
-  - [Decision](#decision)
-  - [Rationale](#rationale)
-  - [Consequences](#consequences)
-    - [Positive](#positive)
-    - [Negative](#negative)
-    - [Risks](#risks)
-  - [Code Evidence](#code-evidence)
-  - [Related Decisions](#related-decisions)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 ---
 
 title: "ADR-sqlite-database: SQLite as Primary Database" type: reference status: active audience: all last-updated: 2026-03-09
@@ -136,4 +112,3 @@ Adopt **Option A: SQLite** as primary datastore for current scope.
 - [ADR-modular-monolith: Modular Monolith over Microservices](ADR-modular-monolith.md)
 - [ADR-raw-sql-repository-pattern: Raw SQL with Repository Pattern](ADR-raw-sql-repository-pattern.md)
 - [ADR-in-process-async-processing: In-Process Async Processing](ADR-in-process-async-processing.md)
-

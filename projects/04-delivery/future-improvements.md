@@ -7,20 +7,6 @@ audience: staff-engineer
 
 # Known Limitations & Future Directions
 
-
-**Breadcrumbs:** [Docs](../../../README.md) / [Projects](../../README.md) / veterinary-medical-records / 04-delivery
-
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-
-- [Known Limitations \& Future Directions](#known-limitations--future-directions)
-  - [Completed improvements](#completed-improvements)
-  - [Known limitations — conscious trade-offs](#known-limitations--conscious-trade-offs)
-  - [If this were production](#if-this-were-production)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 ---
 
 ## Completed improvements

@@ -5,18 +5,6 @@ status: active
 audience: contributor
 ---
 
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-**Table of Contents** _generated with [DocToc](https://github.com/thlorenz/doctoc)_
-
-- [Manual QA Regression Checklist](#manual-qa-regression-checklist)
-  - [Environment Blocks](#environment-blocks)
-  - [QA Template (recommended execution order)](#qa-template-recommended-execution-order)
-  - [Run Header Template](#run-header-template)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 ---
 
 # Manual QA Regression Checklist

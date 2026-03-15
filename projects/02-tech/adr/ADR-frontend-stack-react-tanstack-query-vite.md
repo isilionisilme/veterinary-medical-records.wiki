@@ -5,30 +5,6 @@ status: active
 audience: contributor
 ---
 
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-**Table of Contents** _generated with [DocToc](https://github.com/thlorenz/doctoc)_
-
-- [ADR-frontend-stack-react-tanstack-query-vite: Frontend Stack (React + TanStack Query + Vite)](#adr-arch-0006-frontend-stack-react--tanstack-query--vite)
-  - [Status](#status)
-  - [Context](#context)
-  - [Decision Drivers](#decision-drivers)
-  - [Considered Options](#considered-options)
-    - [Option A — React + TanStack Query + Vite](#option-a--react--tanstack-query--vite)
-    - [Option B — Next.js App Router (full framework)](#option-b--nextjs-app-router-full-framework)
-    - [Option C — React with ad-hoc `fetch` + local component state](#option-c--react-with-ad-hoc-fetch--local-component-state)
-  - [Decision](#decision)
-  - [Rationale](#rationale)
-  - [Consequences](#consequences)
-    - [Positive](#positive)
-    - [Negative](#negative)
-    - [Risks](#risks)
-  - [Code Evidence](#code-evidence)
-  - [Related Decisions](#related-decisions)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 # ADR-frontend-stack-react-tanstack-query-vite: Frontend Stack (React + TanStack Query + Vite)
 
 ## Status
@@ -138,4 +114,3 @@ Adopt **Option A: React + TanStack Query + Vite** as the frontend runtime stack.
 - [ADR-modular-monolith: Modular Monolith over Microservices](ADR-modular-monolith.md)
 - [ADR-in-process-async-processing: In-Process Async Processing](ADR-in-process-async-processing.md)
 - [ADR-complexity-gate-thresholds: Complexity Gate Thresholds for CI Enforcement](ADR-complexity-gate-thresholds.md)
-

@@ -9,12 +9,6 @@ audience: contributor
 
 > **⚠️ Note:** In a production environment this roadmap would live in a project management tool (Jira, Linear, etc.) where it is continuously updated as priorities shift, scope is refined, and new information emerges. This static document is a snapshot maintained for the purpose of this exercise.
 
-
-**Breadcrumbs:** [Docs](../../../README.md) / [Projects](../../README.md) / veterinary-medical-records / 04-delivery
-
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
 # Purpose
 This plan defines releases and backlog item ordering.
 Work is implemented sequentially following the release/item order in this document.

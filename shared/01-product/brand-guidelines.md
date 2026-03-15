@@ -7,39 +7,8 @@ audience: all
 
 # Barkibu Brand Guidelines
 
-**Breadcrumbs:** [Docs](../../README.md) / Shared / 01-product
-
 > [!WARNING]
 > **Fictional document.** I created these guidelines as a design context for developing the application. They do **not** meant to represent the actual guidelines of Barkibu.
-
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-- [Barkibu Brand Guidelines](#barkibu-brand-guidelines)
-  - [Purpose](#purpose)
-  - [Scope \& precedence](#scope--precedence)
-  - [Brand character](#brand-character)
-  - [Color system](#color-system)
-    - [Primary accent](#primary-accent)
-    - [Backgrounds \& surfaces](#backgrounds--surfaces)
-    - [Text](#text)
-    - [Borders/dividers](#bordersdividers)
-    - [Semantic support colors (muted)](#semantic-support-colors-muted)
-  - [Typography](#typography)
-  - [Layout \& density rules (productivity UI)](#layout--density-rules-productivity-ui)
-    - [Header](#header)
-    - [Surfaces](#surfaces)
-    - [Accent usage](#accent-usage)
-  - [Components](#components)
-    - [Buttons](#buttons)
-    - [Links](#links)
-    - [Cards](#cards)
-    - [Confidence/status pills](#confidencestatus-pills)
-  - [Tokenization (implementation requirement)](#tokenization-implementation-requirement)
-  - [Tone of voice (UI copy)](#tone-of-voice-ui-copy)
-    - [General](#general)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## Purpose
 
@@ -50,7 +19,6 @@ Single source of truth for **visual identity** (colors/typography/layout primiti
 - Applies to: **UI styling** and **user-facing text** only.
 - Does not define: product behavior, UX flows, business rules.
 - In case of conflict between this document and the project UX requirements, **the latter will prevail**.
-
 
 ---
 

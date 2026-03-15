@@ -5,30 +5,6 @@ status: active
 audience: contributor
 ---
 
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-**Table of Contents** _generated with [DocToc](https://github.com/thlorenz/doctoc)_
-
-- [ADR-confidence-scoring-algorithm: Confidence Scoring Algorithm Design](#adr-arch-0008-confidence-scoring-algorithm-design)
-  - [Status](#status)
-  - [Context](#context)
-  - [Decision Drivers](#decision-drivers)
-  - [Considered Options](#considered-options)
-    - [Option A — Deterministic composed confidence (candidate + bounded history adjustment)](#option-a--deterministic-composed-confidence-candidate--bounded-history-adjustment)
-    - [Option B — Pure candidate confidence only (no calibration)](#option-b--pure-candidate-confidence-only-no-calibration)
-    - [Option C — Learned model confidence (online/offline ML model)](#option-c--learned-model-confidence-onlineoffline-ml-model)
-  - [Decision](#decision)
-  - [Rationale](#rationale)
-  - [Consequences](#consequences)
-    - [Positive](#positive)
-    - [Negative](#negative)
-    - [Risks](#risks)
-  - [Code Evidence](#code-evidence)
-  - [Related Decisions](#related-decisions)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 # ADR-confidence-scoring-algorithm: Confidence Scoring Algorithm Design
 
 ## Status
@@ -151,4 +127,3 @@ Adopt **Option A: deterministic composed confidence** with this structure:
 - [ADR-raw-sql-repository-pattern: Raw SQL with Repository Pattern](ADR-raw-sql-repository-pattern.md)
 - [ADR-in-process-async-processing: In-Process Async Processing](ADR-in-process-async-processing.md)
 - [ADR-frontend-stack-react-tanstack-query-vite: Frontend Stack (React + TanStack Query + Vite)](ADR-frontend-stack-react-tanstack-query-vite.md)
-

@@ -5,30 +5,6 @@ status: active
 audience: contributor
 ---
 
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-**Table of Contents** _generated with [DocToc](https://github.com/thlorenz/doctoc)_
-
-- [ADR-raw-sql-repository-pattern: Raw SQL with Repository Pattern (No ORM)](#adr-arch-0003-raw-sql-with-repository-pattern-no-orm)
-  - [Status](#status)
-  - [Context](#context)
-  - [Decision Drivers](#decision-drivers)
-  - [Considered Options](#considered-options)
-    - [Option A — Raw SQL + Repository Pattern](#option-a--raw-sql--repository-pattern)
-    - [Option B — SQLAlchemy ORM](#option-b--sqlalchemy-orm)
-    - [Option C — SQL query builder / SQLAlchemy Core](#option-c--sql-query-builder--sqlalchemy-core)
-  - [Decision](#decision)
-  - [Rationale](#rationale)
-  - [Consequences](#consequences)
-    - [Positive](#positive)
-    - [Negative](#negative)
-    - [Risks](#risks)
-  - [Code Evidence](#code-evidence)
-  - [Related Decisions](#related-decisions)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 ---
 
 title: "ADR-raw-sql-repository-pattern: Raw SQL with Repository Pattern (No ORM)" type: reference status: active audience: all
@@ -134,4 +110,3 @@ Adopt **Option A: Raw SQL in infrastructure repositories implementing port inter
 - [ADR-modular-monolith: Modular Monolith over Microservices](ADR-modular-monolith.md)
 - [ADR-sqlite-database: SQLite as Primary Database](ADR-sqlite-database.md)
 - [ADR-in-process-async-processing: In-Process Async Processing](ADR-in-process-async-processing.md)
-

@@ -8,38 +8,7 @@ audience: all
 > [!WARNING]
 > **Fictional document.** I created these guidelines as a design context for developing the application. They do **not** meant to represent the actual guidelines of Barkibu.
 
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-**Table of Contents** _generated with [DocToc](https://github.com/thlorenz/doctoc)_
-
-- [Coding Standards](#coding-standards)
-  - [Purpose](#purpose)
-  - [Change Discipline](#change-discipline)
-  - [Code Style \& Consistency](#code-style--consistency)
-  - [Structure \& Separation of Concerns](#structure--separation-of-concerns)
-  - [Explicit Contracts \& Schemas](#explicit-contracts--schemas)
-  - [State Management \& Workflow Safety](#state-management--workflow-safety)
-  - [Traceability \& Human Control](#traceability--human-control)
-  - [Error Handling \& Observability](#error-handling--observability)
-    - [Error classification](#error-classification)
-    - [Observability \& metrics](#observability--metrics)
-  - [Testing Discipline](#testing-discipline)
-  - [Data Handling \& Safety](#data-handling--safety)
-  - [Configuration \& Environment Separation](#configuration--environment-separation)
-  - [Versioning \& Evolution](#versioning--evolution)
-  - [Dependency Management](#dependency-management)
-  - [Naming Conventions](#naming-conventions)
-    - [API and endpoints](#api-and-endpoints)
-    - [Domain concepts and models](#domain-concepts-and-models)
-    - [Lifecycle states](#lifecycle-states)
-    - [Persistence artifacts](#persistence-artifacts)
-  - [Architectural Layering (Review Criteria)](#architectural-layering-review-criteria)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 ---
-
 
 # Coding Standards
 
@@ -183,8 +152,6 @@ implementation and must be followed consistently by all contributors (human and 
 > **Scope note:** This section covers **code and artifact naming only** (modules, classes, variables, database objects, endpoints).
 > Git naming conventions — branch names, commit messages, and pull request titles — are defined in [Way of Working](../03-ops/way-of-working.md).
 
-
-
 ### API and endpoints
 
 - Use clear, predictable REST conventions, for example:
@@ -251,4 +218,3 @@ Simplicity principle:
 - Prefer removing complexity over adding abstraction.
 - Prefer small, high-impact fixes over large refactors.
 - Do not propose new dependencies or architectural patterns unless explicitly required.
-

@@ -7,24 +7,9 @@ audience: all
 
 # UX Guidelines — Shared Principles
 
-**Breadcrumbs:** [Docs](../../README.md) / Shared / 01-product
-
 > [!WARNING]
 > **Fictional document.** I created these guidelines as a design context for developing the application. They do **not** meant to represent the actual guidelines of Barkibu.
 > 
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-- [UX Guidelines — Shared Principles](#ux-guidelines--shared-principles)
-  - [Scope and Authority](#scope-and-authority)
-  - [Core UX Principles](#core-ux-principles)
-  - [Human-in-the-Loop](#human-in-the-loop)
-  - [Confidence \& Uncertainty](#confidence--uncertainty)
-  - [Accessibility \& Usability](#accessibility--usability)
-  - [Governance \& Review](#governance--review)
-  - [Delegation Rule](#delegation-rule)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 This document defines the **global UX principles and interaction guidelines** that apply to **all products and
 initiatives** developed at Barkibu. It is normative for shared interaction principles across projects.
@@ -119,7 +104,6 @@ All products must:
 
 Accessibility requirements beyond these shared expectations are defined per project.
 
-
 ---
 
 ## Governance & Review
@@ -143,5 +127,4 @@ Any UX decision that depends on:
 - Confidence interpretation
 - Review, learning, or governance workflows
 
-is defined per project. 
-
+is defined per project.
