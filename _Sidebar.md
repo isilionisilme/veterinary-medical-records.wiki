@@ -1,6 +1,7 @@
 ## Navigation
 
 - [Home](Home)
+- [Veterinary Medical Records](Home)
 - [Sitemap](Sitemap)
 
 ## Project Documentation

@@ -79,6 +79,17 @@ graph TB
 
     API -- "REST /api/*" --> Routes
     Services --> Extraction
+
+    style UI fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style API fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style Routes fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style Services fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style Ports fill:#161b22,stroke:#30363d,color:#e6edf3
+    style SQLite fill:#161b22,stroke:#30363d,color:#e6edf3
+    style Storage fill:#161b22,stroke:#30363d,color:#e6edf3
+    style Extraction fill:#2d333b,stroke:#30363d,color:#e6edf3
+    style Interpretation fill:#2d333b,stroke:#30363d,color:#e6edf3
+    style Confidence fill:#2d333b,stroke:#30363d,color:#e6edf3
 ```
 
 ## Key architectural decisions
@@ -123,17 +134,17 @@ graph TB
     UI -->|"Publish decision feedback"| FB
     FB -->|"Publish quality & outcome metrics"| AN
 
-    style ExerciseScope fill:#161b22,stroke:#da3633,color:#e6edf3,stroke-width:2px
+    style ExerciseScope fill:#161b22,stroke:#6d5dfc,color:#e6edf3,stroke-width:2px
     style API fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
     style SM fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
     style EB fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
     style ING fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
     style EXT fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
     style UI fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style POL fill:#2d333b,stroke:#30363d,color:#8b949e
-    style RAG fill:#2d333b,stroke:#30363d,color:#8b949e
-    style FB fill:#2d333b,stroke:#30363d,color:#8b949e
-    style AN fill:#2d333b,stroke:#30363d,color:#8b949e
+    style POL fill:#161b22,stroke:#30363d,color:#e6edf3
+    style RAG fill:#161b22,stroke:#30363d,color:#e6edf3
+    style FB fill:#161b22,stroke:#30363d,color:#e6edf3
+    style AN fill:#161b22,stroke:#30363d,color:#e6edf3
 ```
 
 Components inside the red boundary (1-5, 8) are implemented in the exercise as modules within the monolith. Components outside (6, 7, 9, 10) represent the production evolution — policy engine, RAG-assisted reasoning, feedback loop, and analytics pipelines. The modular monolith preserves module boundaries that map directly to these future services, making the transition incremental rather than a rewrite.
