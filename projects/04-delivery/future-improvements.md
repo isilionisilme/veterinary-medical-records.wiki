@@ -26,7 +26,7 @@ These items were evaluated and intentionally deferred. Each links to its authori
 
 ## If this were production
 
-If this project were taken to production, the first priorities would be:
+If this project were taken to production, the first priorities we would tackle would be:
 
 1. **Authentication + RBAC** — Expand the current token boundary to role-based access (veterinarian, admin, auditor), with OAuth2/OIDC integration for clinic systems.
 2. **PostgreSQL migration** — Replace SQLite for multi-process write concurrency, connection pooling, and production-grade operational tooling.
