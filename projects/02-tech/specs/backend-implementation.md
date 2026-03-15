@@ -1,10 +1,3 @@
----
-title: "Backend Implementation Notes"
-type: reference
-status: active
-audience: contributor
----
-
 <!-- markdownlint-disable MD013 -->
 
 # Note for readers
@@ -530,4 +523,3 @@ If an implementation decision is not explicitly covered by:
 - this document,
 
 **STOP and clarify before implementing.** No implicit behavior is allowed.
-

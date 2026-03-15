@@ -1,11 +1,4 @@
 ---
-title: "ADR-raw-sql-repository-pattern: Raw SQL with Repository Pattern (No ORM)"
-type: adr
-status: active
-audience: contributor
----
-
----
 
 title: "ADR-raw-sql-repository-pattern: Raw SQL with Repository Pattern (No ORM)" type: reference status: active audience: all
 

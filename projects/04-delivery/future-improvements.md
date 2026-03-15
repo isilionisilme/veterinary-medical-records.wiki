@@ -1,10 +1,3 @@
----
-title: "Known Limitations & Future Directions"
-type: explanation
-status: active
-audience: staff-engineer
----
-
 # Known Limitations & Future Directions
 
 ---

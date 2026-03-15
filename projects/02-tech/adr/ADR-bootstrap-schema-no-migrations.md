@@ -1,10 +1,3 @@
----
-title: "ADR-bootstrap-schema-no-migrations: Bootstrap Schema without Migration Tooling"
-type: adr
-status: active
-audience: contributor
----
-
 # ADR-bootstrap-schema-no-migrations: Bootstrap Schema without Migration Tooling
 
 ## Status

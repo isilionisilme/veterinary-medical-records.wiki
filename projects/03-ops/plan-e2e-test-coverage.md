@@ -1,11 +1,4 @@
 ---
-title: "E2E Test Coverage Plan — Playwright"
-type: reference
-status: active
-audience: contributor
----
-
----
 
 # E2E Test Coverage Plan — Playwright
 

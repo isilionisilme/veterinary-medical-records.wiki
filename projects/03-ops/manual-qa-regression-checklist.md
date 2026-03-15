@@ -1,11 +1,4 @@
 ---
-title: "Manual QA Regression Checklist"
-type: how-to
-status: active
-audience: contributor
----
-
----
 
 # Manual QA Regression Checklist
 

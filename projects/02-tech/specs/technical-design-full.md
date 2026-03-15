@@ -1,10 +1,3 @@
----
-title: "Technical Design — Instructions for Implementation"
-type: reference
-status: active
-audience: contributor
----
-
 <!-- markdownlint-disable MD013 -->
 
 # Note for readers
@@ -2656,5 +2649,4 @@ The repository must include a short justification (e.g., in [`README.md`](README
 
 - Why PyMuPDF was chosen for extraction,
 - Why langdetect was chosen for language detection.
-
 

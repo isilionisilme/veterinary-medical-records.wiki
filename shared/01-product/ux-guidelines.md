@@ -1,10 +1,3 @@
----
-title: "UX Guidelines — Shared Principles"
-type: explanation
-status: active
-audience: all
----
-
 # UX Guidelines — Shared Principles
 
 > [!WARNING]

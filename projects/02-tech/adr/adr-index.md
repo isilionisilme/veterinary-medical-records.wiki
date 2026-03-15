@@ -1,10 +1,3 @@
----
-title: "Architecture Decision Records (ADR) Index"
-type: reference
-status: active
-audience: all
----
-
 # Architecture Decision Records
 
 ## Core architecture

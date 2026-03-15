@@ -1,10 +1,3 @@
----
-title: "Implementation Plan"
-type: reference
-status: active
-audience: contributor
----
-
 # Note for readers:
 
 > **⚠️ Note:** In a production environment this roadmap would live in a project management tool (Jira, Linear, etc.) where it is continuously updated as priorities shift, scope is refined, and new information emerges. This static document is a snapshot maintained for the purpose of this exercise.

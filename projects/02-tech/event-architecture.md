@@ -1,10 +1,3 @@
----
-title: "Event & Processing Architecture"
-type: reference
-status: active
-audience: contributor
----
-
 # Event & Processing Architecture
 
 > How documents flow through the processing pipeline, what artifacts are
@@ -208,4 +201,3 @@ Key rules:
 | [extraction-quality.md](extraction-quality)                    | Quality evaluation details                |
 | [ADR-in-process-async-processing](ADR-in-process-async-processing)| Why in-process async (no Celery/RQ)       |
 | [ADR-confidence-scoring-algorithm](ADR-confidence-scoring-algorithm)| Confidence scoring algorithm design       |
-

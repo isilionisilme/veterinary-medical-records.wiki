@@ -1,11 +1,4 @@
 ---
-title: "ADR-modular-monolith: Modular Monolith over Microservices"
-type: adr
-status: active
-audience: contributor
----
-
----
 
 title: "ADR-modular-monolith: Modular Monolith over Microservices" type: reference status: active audience: all last-updated:
 2026-03-09

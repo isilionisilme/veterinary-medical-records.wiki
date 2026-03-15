@@ -1,10 +1,3 @@
----
-title: "Extraction Quality Strategy"
-type: reference
-status: active
-audience: all
----
-
 # Extraction Quality Strategy
 
 Design rationale and per-field guardrails for the PDF extraction pipeline.

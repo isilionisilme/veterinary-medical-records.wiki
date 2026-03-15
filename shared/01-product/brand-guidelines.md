@@ -1,10 +1,3 @@
----
-title: "Barkibu — Brand Guidelines"
-type: reference
-status: active
-audience: all
----
-
 # Barkibu Brand Guidelines
 
 > [!WARNING]

@@ -1,10 +1,3 @@
----
-title: "Product Design — Document Interpretation & Layout Evolution"
-type: explanation
-status: active
-audience: all
----
-
 # Product Design — Document Interpretation & Layout Evolution
 
 **Breadcrumbs:** [Docs](../../../README.md) / [Projects](README) / veterinary-medical-records / 01-product
@@ -561,4 +554,3 @@ If a decision cannot be justified using:
 - or Technical Design,
 
 **STOP and clarify before proceeding.**
-

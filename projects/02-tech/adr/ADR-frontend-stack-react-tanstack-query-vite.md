@@ -1,10 +1,3 @@
----
-title: "ADR-frontend-stack-react-tanstack-query-vite: Frontend Stack (React + TanStack Query + Vite)"
-type: adr
-status: active
-audience: contributor
----
-
 # ADR-frontend-stack-react-tanstack-query-vite: Frontend Stack (React + TanStack Query + Vite)
 
 ## Status

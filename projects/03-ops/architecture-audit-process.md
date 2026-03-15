@@ -1,10 +1,3 @@
----
-title: "Architecture Audit Process"
-type: how-to
-status: active
-audience: contributor
----
-
 # Architecture Audit Process
 
 This document defines when to run architecture audits, which audit depth to choose, and how to execute each audit type consistently.
@@ -153,4 +146,3 @@ Keep `scripts/quality/architecture_metrics.py` aligned with project reality:
 - Keep output schema stable (`metrics.json` and Markdown report) for CI and report consumers.
 - Re-run lint and check-mode validation after any script change.
 - Document behavior changes in `scripts/quality/README.md`.
-

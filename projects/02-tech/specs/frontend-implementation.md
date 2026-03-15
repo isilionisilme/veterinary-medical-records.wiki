@@ -1,10 +1,3 @@
----
-title: "Frontend Implementation Notes"
-type: reference
-status: active
-audience: contributor
----
-
 <!-- markdownlint-disable MD013 -->
 
 # Frontend Implementation Notes
@@ -408,4 +401,3 @@ validate them through Vitest in the test job.
 <!-- markdownlint-disable-next-line MD013 -->
 
 Repository operations recommendation: protect `main` and require both `quality` and `frontend_test_build` checks before merge.
-

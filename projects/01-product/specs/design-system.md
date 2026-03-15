@@ -1,10 +1,3 @@
----
-title: "Lean Design System (Tokens + Primitives)"
-type: reference
-status: active
-audience: contributor
----
-
 <!-- markdownlint-disable MD013 -->
 
 # Lean Design System (Tokens + Primitives)

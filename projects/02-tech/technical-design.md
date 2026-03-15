@@ -1,10 +1,3 @@
----
-title: "Technical Design"
-type: reference
-status: active
-audience: all
----
-
 # Technical Design
 
 > Key contracts and invariants that govern the system.

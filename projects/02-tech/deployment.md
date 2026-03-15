@@ -1,10 +1,3 @@
----
-title: "Deployment Guide"
-type: reference
-status: active
-audience: contributor
----
-
 # Deployment Guide
 
 > Docker topology, operating modes, and configuration reference.
@@ -132,4 +125,3 @@ for the full migration path.
 | [technical-design.md](technical-design)                   | Data persistence and processing rules      |
 | [ADR-modular-monolith](ADR-modular-monolith)       | Why single-process monolith                |
 | [ADR-in-process-async-processing](ADR-in-process-async-processing) | Why in-process scheduler (no Celery) |
-

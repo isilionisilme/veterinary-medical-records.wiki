@@ -1,10 +1,3 @@
----
-title: "ADR-confidence-scoring-algorithm: Confidence Scoring Algorithm Design"
-type: adr
-status: active
-audience: contributor
----
-
 # ADR-confidence-scoring-algorithm: Confidence Scoring Algorithm Design
 
 ## Status

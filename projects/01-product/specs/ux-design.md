@@ -1,10 +1,3 @@
----
-title: "UX Design — Project Interaction Contract"
-type: reference
-status: active
-audience: contributor
----
-
 # UX Design — Project Interaction Contract
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
@@ -489,4 +482,3 @@ It does not define:
 If a UX decision cannot be resolved using this document and
 [`docs/shared/01-product/ux-guidelines.md`](../../../shared/01-product/ux-guidelines.md), it must be escalated to
 Product Design.
-

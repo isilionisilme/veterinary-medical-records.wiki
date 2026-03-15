@@ -1,10 +1,3 @@
----
-title: "Architecture Overview"
-type: reference
-status: active
-audience: all
----
-
 # Architecture Overview
 
 > One-page summary. For contracts and invariants see [technical-design.md](technical-design).
@@ -233,4 +226,3 @@ operational runbooks (backup, DB maintenance, failure modes).
 - [ux-design.md](ux-design) — Interaction contract and confidence UX rules
 - [implementation-history.md](implementation-history) — Incremental delivery timeline and metrics
 - [ADR index](index) — All architecture decision records
-

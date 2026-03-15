@@ -1,10 +1,3 @@
----
-title: "Product Design — Document Interpretation & Layout Evolution"
-type: explanation
-status: active
-audience: all
----
-
 # Product Design — Document Interpretation & Layout Evolution
 
 > **How to read this page**

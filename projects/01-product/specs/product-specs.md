@@ -1,10 +1,3 @@
----
-title: "Product Specifications"
-type: reference
-status: active
-audience: contributor
----
-
 # Product Specifications
 
 Full product specifications preserved for reference. These documents contain the complete detail behind the

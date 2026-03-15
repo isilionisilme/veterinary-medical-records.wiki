@@ -1,10 +1,3 @@
----
-title: "ADR-ci-single-python-version: Single Python Version CI (No Matrix)"
-type: adr
-status: active
-audience: contributor
----
-
 # ADR-ci-single-python-version: Single Python Version CI (No Matrix)
 
 ## Status

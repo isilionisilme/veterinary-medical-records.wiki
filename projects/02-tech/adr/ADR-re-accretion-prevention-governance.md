@@ -1,10 +1,3 @@
----
-title: "ADR-re-accretion-prevention-governance: Re-accretion Prevention Governance"
-type: adr
-status: active
-audience: all
----
-
 # ADR-re-accretion-prevention-governance: Re-accretion Prevention Governance
 
 ## Status
@@ -141,4 +134,3 @@ This creates a two-tier control model:
 - [ADR-modular-monolith: Modular Monolith over Microservices](ADR-modular-monolith)
 - [Architecture Review 2026-03-09](architecture-review-2026-03-09)
 - [ARCH-03 backlog item](arch-03-add-ci-complexity-gates)
-

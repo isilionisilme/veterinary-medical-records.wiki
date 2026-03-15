@@ -1,11 +1,4 @@
 ---
-title: "ADR-sqlite-database: SQLite as Primary Database"
-type: adr
-status: active
-audience: contributor
----
-
----
 
 title: "ADR-sqlite-database: SQLite as Primary Database" type: reference status: active audience: all last-updated: 2026-03-09
 

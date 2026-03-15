@@ -1,10 +1,3 @@
----
-title: "ADR-structured-logging-no-metrics: Human-Readable Logging without Metrics Endpoint"
-type: adr
-status: active
-audience: contributor
----
-
 # ADR-structured-logging-no-metrics: Human-Readable Logging without Metrics Endpoint
 
 ## Status

@@ -1,10 +1,3 @@
----
-title: "Way of Working"
-type: reference
-status: active
-audience: all
----
-
 > [!WARNING]
 > **Fictional document.** I created these guidelines as a design context for developing the application. They do **not** meant to represent the actual guidelines of Barkibu.
 

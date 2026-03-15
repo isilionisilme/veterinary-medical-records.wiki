@@ -1,10 +1,3 @@
----
-title: "Technical Specifications"
-type: reference
-status: active
-audience: contributor
----
-
 # Technical Specifications
 
 Pre-development implementation specifications preserved for reference. These documents contain the full detail
