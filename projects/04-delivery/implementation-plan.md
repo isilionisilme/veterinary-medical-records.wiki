@@ -47,7 +47,7 @@ graph LR
 | Phase | Releases | Strategy | Risk profile |
 |-------|----------|----------|-------------|
 | Foundation | 1–3 | Thin testable layers: upload → processing → raw text visibility | Low — no interpretation logic |
-| Core workflow | **4** | Side-by-side review with per-field confidence — the product's differentiator. Placed early because every subsequent feature depends on it. Mitigated with progressive enhancement and graceful degradation | **High (accepted)** |
+| Core workflow | **4** | Side-by-side review with per-field confidence. This is the product's differentiator. Placed early because every subsequent feature depends on it. Higher risk, mitigated with progressive enhancement and graceful degradation | **High (accepted)** |
 | Core workflow | 5–7 | Happy path editing → visit grouping → data-loss protection. Shipped in order of speed-to-value, then reinforced | Medium → Low |
 | Polish | 8–10 | Evidence navigation, extraction tuning, UX ergonomics | Low — refines what works |
 | Deferred | 11–14 | Help, additional formats, schema governance, research. Adds breadth, not depth — deferred to keep focus on the review-edit loop | N/A |
