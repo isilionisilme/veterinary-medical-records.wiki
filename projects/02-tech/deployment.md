@@ -10,7 +10,7 @@
 docker compose up --build
 ```
 
-Open **http://localhost:5173** — upload a PDF to verify end-to-end processing.
+Open **http://localhost:5173** — see the [User Guide](user-guide) for what to try.
 
 To reset all data: `docker compose down` then delete `backend/data/` and `backend/storage/`.
 
