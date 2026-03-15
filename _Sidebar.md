@@ -31,6 +31,8 @@
 
 ## Shared
 
+_Cross-project standards._
+
 - [UX Guidelines](ux-guidelines)
 - [Brand Guidelines](brand-guidelines)
 - [Way of Working](way-of-working)

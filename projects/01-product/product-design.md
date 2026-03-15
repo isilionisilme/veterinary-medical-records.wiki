@@ -13,7 +13,9 @@
 > | **Confidence**              | §6       | What confidence means as a product signal.                        |
 > | **Conceptual model**        | §7       | Local/Global Schema and how meaning becomes shared.               |
 > | **Learning & governance**   | §8       | Structural signals, non-reversibility, safety boundaries.         |
-> | **Final rule**              | §9       | The document's authority boundary.                                |
+> | **Deployment strategy**     | §9       | Shadow mode, progressive automation, zero-friction introduction.  |
+> | **Observability**           | §10      | Degradation detection, guardrails, the learning test.             |
+> | **Final rule**              | §11      | The document's authority boundary.                                |
 >
 > **Authority boundaries:**
 > - UX interaction contract (full detail) → [specs/ux-design.md](ux-design)
@@ -341,6 +343,28 @@ do not alter the semantic meaning of past data.
 **Summary principle:** if a change can affect money, coverage, or medical interpretation, it cannot self-promote.
 This ensures the system improves safely, without trading scalability for irreversible risk.
 
+### Two-tier governance
+
+Requiring reviewer approval for every correction pattern would make the reviewer a throughput bottleneck.
+The system processes far more documents than any reviewer can individually supervise.
+
+The governance model splits into two tiers based on **reversibility and downstream impact**, not on
+confidence alone:
+
+**Self-promoting changes** — mappings between existing fields, synonyms, ranking adjustments, and other
+changes that do not alter the meaning of past data. When accumulated evidence meets the confidence
+threshold, these adjust system defaults automatically. If the adjustment is wrong, veterinarians will
+correct it, confidence decreases, and the system reverts. The feedback loop is closed without governance
+intervention.
+
+**Mandatory-review changes** — new Global Schema fields, critical concept reclassifications, and any
+change that affects financial, medical, or legal semantics. These always require explicit reviewer
+approval, regardless of confidence level. A mapping with 99% confidence that affects financial semantics
+still requires reviewer action.
+
+This keeps the reviewer **off the critical path** for the majority of corrections while preserving human
+oversight where the cost of error is highest.
+
 ### Governance boundaries
 
 - Product-wide meaning evolves prospectively only; it must never silently rewrite past documents.
@@ -372,5 +396,74 @@ examples, consistency metrics, and an impact classification (in this case: finan
 Because the impact is critical, the system does not auto-promote. The reviewer evaluates the evidence and decides:
 approve, reject, or adjust. That decision updates the Global Schema prospectively — past documents are never
 rewritten.
+
+### Field proposals
+
+When veterinarians consistently create values for fields that do not exist in the Global Schema, the system
+captures these as field proposals. Field proposals always require reviewer approval — the reviewer decides
+naming, placement, and classification. Approved fields are added to the Global Schema with a neutral policy
+state and begin accumulating their own confidence from that point forward.
+
+### Extraction performance visibility
+
+Beyond approving or rejecting candidates, the reviewer uses aggregated correction and confidence data to
+observe which extraction strategies perform well and which need attention. The system surfaces per-mapping
+accept/edit ratios and confidence trends. This visibility is diagnostic only — it informs human
+prioritization but never triggers automatic system changes. Extraction improvements are always deliberate
+engineering actions.
+
+---
+
+## 9. Deployment Strategy
+
+The system can be introduced with **zero friction** because it is designed to operate in progressive stages:
+
+| Stage | What happens | Risk |
+|-------|-------------|------|
+| **Shadow mode** | System runs in parallel alongside existing workflows. It observes, extracts, and scores — but makes no decisions and changes nothing. Veterinarians are unaware of it. | None — no user-facing impact. |
+| **Passive learning** | Human work (corrections, acceptances, overrides) is captured as structured evidence. The system builds a contextual dataset — real documents, real clinics, real countries — without interfering. | None — observation only. |
+| **Assisted suggestions** | The system begins surfacing suggestions to veterinarians: "In documents like this, this field is accepted 98% of the time." Veterinarians accept or correct; the system learns from the pattern. | Low — suggestions are advisory, never binding. |
+| **Progressive automation** | Fields and mappings with sustained high confidence and stable guardrails are promoted to automatic. Automation expands only where evidence supports it. | Controlled — guardrails gate every promotion. |
+
+Each stage transition is a deliberate organizational decision, not a system threshold. The modular monolith already preserves the module boundaries needed for this evolution (see [Target architecture](architecture)).
+
+**Key insight:** the veterinarian's work is not wasted effort — it is the system's primary input. Every correction, acceptance, and override becomes structured evidence that improves future accuracy. The system learns because each cycle requires less human intervention to maintain the same quality level.
+
+---
+
+## 10. Observability & Degradation Prevention
+
+A learning system must prove it is improving — and detect when it is not — before problems reach users.
+
+### What the system monitors
+
+| Signal | What it detects | Response |
+|--------|----------------|----------|
+| **Override rate** per field/context | Veterinarians rejecting automatic suggestions at increasing rates | Confidence decreases; field routed back to human review |
+| **Confidence vs. acceptance divergence** | System believes it is right, but humans disagree | Recalibration triggered; may indicate extractor drift or new document patterns |
+| **Review time trends** | Veterinarians spending more time reviewing — a leading indicator of trust erosion | Surfaces before errors become visible; triggers investigation |
+| **Distribution drift** | New document types, languages, layouts, or field combinations not seen during learning | Cases flagged as out-of-distribution; never auto-promoted |
+
+### Design principle
+
+The system **must also record when it does not know.** Low-confidence cases, escalations, and ambiguous
+classifications are the most valuable signals — they define where to invest effort next.
+
+### The learning test
+
+The system is learning if:
+
+> Automation coverage increases **while** override rate, review time, and escalation rate remain stable or improve.
+
+If automation rises but guardrails degrade, the system is not learning — it is drifting. The response is always
+to retract automation scope, never to suppress the signal.
+
+---
+
+## 11. Final Rule
+
+This document defines **product meaning**. It does not prescribe implementation, UI layout, or technical
+contracts. Where this summary and the [full specification](product-design-full) diverge, the full version
+prevails.
 
 

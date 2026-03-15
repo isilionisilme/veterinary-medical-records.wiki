@@ -44,6 +44,8 @@ This wiki contains curated project documentation for technical evaluation.
 
 ## Shared Documentation
 
+Cross-project standards and guidelines that apply to all projects in this organization, not only to this project.
+
 - [UX Guidelines](ux-guidelines) — interaction patterns, accessibility, responsive behavior
 - [Brand Guidelines](brand-guidelines) — colors, typography, visual identity
 - [Way of Working](way-of-working) — development workflow, PR process, CI/CD
