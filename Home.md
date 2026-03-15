@@ -1,5 +1,4 @@
 # Veterinary Medical Records Wiki
-
 This wiki contains curated project documentation for technical evaluation.
 
 ## Project Documentation
