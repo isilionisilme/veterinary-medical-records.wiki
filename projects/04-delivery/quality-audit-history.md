@@ -7,8 +7,9 @@ The codebase has undergone multiple audit cycles throughout development — from
 The project follows a continuous **audit → remediate → verify** cycle. Zero critical or high findings remain; current score **9.4/10** after Audit-03 full remediation (PRs #25–#36) and code-verified re-evaluation.
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph "Audit-01 & Audit-02"
+        direction LR
         A01["Audit-01\nBaseline\n**6.4**/10"]
         A01R["Audit-01\nPost-fix\n**9.0**/10"]
         A02["Audit-02\nStricter criteria\n**7.4**/10"]
@@ -16,6 +17,7 @@ flowchart LR
     end
 
     subgraph "Audit-03 & closure"
+        direction LR
         A03["Audit-03\nClean-slate\n**6.7**/10"]
         A03C["Audit-03\nRe-eval\n**9.4**/10"]
         DONE["✅ Zero critical\nZero HIGH"]
