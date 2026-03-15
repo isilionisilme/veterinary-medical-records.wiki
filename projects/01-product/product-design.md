@@ -87,8 +87,9 @@ Product guarantees:
 - Confidence guides attention and prioritization; it never blocks decisions or actions.
 - Confidence reflects consistency over time/context for similar interpretations.
 - Confidence may decrease faster than it increases when new contradictory evidence appears.
-- There are two distinct confidence measures: `candidate_confidence` (extraction certainty for one run) and
-  `field_mapping_confidence` (cross-document operational stability). They must not be conflated.
+- There are two distinct confidence concepts: **extraction confidence** (how certain the system is about one
+  interpretation in one run) and **mapping confidence** (how stable a mapping appears across similar situations over
+  time). They serve different purposes and must not be conflated.
 
 ---
 
@@ -110,7 +111,7 @@ Edits affecting critical concepts always apply locally and immediately, generate
 
 ### Non-reversible changes
 
-Some system-level changes (schema key add/remove/rename, key remapping, changes to critical concept classification) are treated as **critical/non-reversible** because they reshape future interpretation semantics and are costly to undo. Veterinarian workflow never carries governance burden; stricter handling applies only to governance decisions.
+Some system-level changes — such as altering the shared vocabulary, redefining how concepts map across documents, or reclassifying what counts as critical — are treated as **critical/non-reversible** because they reshape future interpretation semantics and are costly to undo. Veterinarian workflow never carries governance burden; stricter handling applies only to governance decisions.
 
 ---
 
@@ -148,10 +149,10 @@ flowchart LR
 
 ### Confidence at product level
 
-- `candidate_confidence` expresses how certain the system is about one interpretation in one run.
-- `field_mapping_confidence` expresses how stable a mapping appears across similar situations over time.
-- Neither confidence measure represents medical truth; both are operational signals that help users understand where
-  closer review may be needed.
+- **Extraction confidence** expresses how certain the system is about one interpretation in one run.
+- **Mapping confidence** expresses how stable a mapping appears across similar situations over time.
+- Neither measure represents medical truth; both are operational signals that help users understand where closer
+  review may be needed.
 - Confidence guides attention and prioritization, but it must never block veterinary work or replace judgment.
 
 ### Learning at product level
@@ -170,7 +171,7 @@ flowchart LR
 
 ### Visit interpretation in MVP
 
-- A **visit** is one care episode identified primarily by `visit_date`, with optional admission/discharge dates and
+- A **visit** is one care episode identified primarily by its date, with optional admission/discharge dates and
   reason.
 - Clinical concepts are **visit-scoped**: the product treats them as belonging to a specific care episode rather than
   to the record as a whole.
@@ -217,9 +218,8 @@ flowchart LR
 
 The veterinarian sees the original document, structured interpretation, and confidence indicators together — never
 split across screens. Low-confidence fields stand out visually; corrections apply immediately to the current
-document. A single `Mark as reviewed` action completes review and can contribute to system learning without adding
-extra workflow steps. No
-governance terminology is exposed in veterinarian UX.
+document. A single **Mark as reviewed** action completes review and can contribute to system learning without
+adding extra workflow steps. No governance terminology is exposed in veterinarian UX.
 
 ### Confidence visibility
 
