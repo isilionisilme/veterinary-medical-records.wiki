@@ -17,7 +17,7 @@ To reset all data: `docker compose down` then delete `backend/data/` and `backen
 ## 2. Topology
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 graph LR
     subgraph Host
         direction TB
@@ -34,10 +34,10 @@ graph LR
     BE -->|read/write| DATA
     BE -->|read/write| STORAGE
 
-    style FE fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style BE fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style DATA fill:#161b22,stroke:#30363d,color:#e6edf3
-    style STORAGE fill:#161b22,stroke:#30363d,color:#e6edf3
+    style FE fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style BE fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style DATA fill:#ffffff,stroke:#cbd5e1,color:#1f2937
+    style STORAGE fill:#ffffff,stroke:#cbd5e1,color:#1f2937
 ```
 
 <!-- Sources: docker-compose.yml, Dockerfile.backend, Dockerfile.frontend -->

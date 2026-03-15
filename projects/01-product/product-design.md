@@ -151,18 +151,18 @@ signals for future improvement — but from the veterinarian's perspective, noth
 no explicit feedback, no responsibility for system-wide decisions.
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 flowchart LR
     S1["1. Upload doc"] --> S2["2. Review interpretation<br>+ confidence"]
     S2 --> S3["3. Correct locally"]
     S3 --> S4["4. Mark as reviewed"]
     S4 -.->|"lightweight signal"| SYS["System<br>learning"]
 
-    style S1 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style S2 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style S3 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style S4 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style SYS fill:#161b22,stroke:#30363d,color:#8b949e
+    style S1 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style S2 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style S3 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style S4 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style SYS fill:#f8fafc,stroke:#cbd5e1,color:#475569
 ```
 
 ### Confidence visibility
@@ -219,7 +219,7 @@ and the system can understand consistently over time.
 This section explains the meaning of the model, not its storage shape, API contract, or learning mechanics.
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 flowchart LR
     subgraph "Per document/run"
         LS["Local Schema<br>document interpretation"]
@@ -233,10 +233,10 @@ flowchart LR
     VET["Veterinarian<br>review and corrections"] -.->|"learning signal"| CAL["Gradual product<br>learning"]
     CAL -.->|"improves consistency<br>over time"| GS
 
-    style LS fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style GS fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style VET fill:#2d333b,stroke:#30363d,color:#e6edf3
-    style CAL fill:#2d333b,stroke:#30363d,color:#e6edf3
+    style LS fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style GS fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style VET fill:#f8fafc,stroke:#94a3b8,color:#1f2937
+    style CAL fill:#f8fafc,stroke:#94a3b8,color:#1f2937
 ```
 
 ### Visit interpretation in MVP

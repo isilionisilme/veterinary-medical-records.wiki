@@ -10,7 +10,7 @@ text) and **Interpretation** (raw text → structured medical record). The pipel
 is orchestrated in-process via an async scheduler.
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 sequenceDiagram
     autonumber
     participant API as API Layer
@@ -73,7 +73,7 @@ Processing runs follow a strict state machine (see
 for the authoritative contract).
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 stateDiagram-v2
     [*] --> QUEUED : enqueue_processing_run()
     QUEUED --> RUNNING : scheduler picks (single RUNNING per document)
@@ -145,7 +145,7 @@ snapshot captures per-field status, confidence bands, top candidates, and
 aggregate counts.
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 flowchart LR
     subgraph Pipeline
         ORC[Orchestrator]
@@ -161,10 +161,10 @@ flowchart LR
     SNAP --> RING
     RING --> TRIAGE
 
-    style ORC fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style SNAP fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style RING fill:#161b22,stroke:#30363d,color:#e6edf3
-    style TRIAGE fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style ORC fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style SNAP fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style RING fill:#ffffff,stroke:#cbd5e1,color:#1f2937
+    style TRIAGE fill:#eef4ff,stroke:#4f6df5,color:#1f2937
 ```
 
 <!-- Sources: backend/app/application/processing/extraction_observability/ -->
@@ -175,7 +175,7 @@ Reprocessing creates a **new** `ProcessingRun` in `QUEUED` state. The previous r
 and its artifacts are preserved (append-only history).
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 sequenceDiagram
     autonumber
     participant User

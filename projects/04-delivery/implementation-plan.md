@@ -15,7 +15,7 @@ Work is implemented sequentially following the release/item order in this docume
 Releases are ordered to deliver **usable increments to the veterinarian as early as possible**, balancing value, risk, and effort at each step.
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 graph LR
     subgraph Foundation
         R1[R1–3<br/>Upload → Process → Show text]
@@ -41,8 +41,8 @@ graph LR
     R5 -.-> R17
     R8 -.-> R11
 
-    style R4 stroke:#6d5dfc,stroke-width:3px
-    style R11 stroke:#30363d,stroke-dasharray: 5 5
+    style R4 stroke:#4f6df5,stroke-width:3px
+    style R11 stroke:#94a3b8,stroke-dasharray: 5 5
 ```
 
 | Phase | Releases | Strategy | Risk profile |

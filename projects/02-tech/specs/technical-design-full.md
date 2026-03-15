@@ -132,7 +132,7 @@ The physical schema maps the conceptual model above into 5 SQLite tables. Artifa
 track accept/edit statistics independently for confidence tuning.
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 erDiagram
     documents {
         TEXT document_id PK
@@ -245,7 +245,7 @@ Technical guardrails:
 - Prefer **explicit, readable code** over abstractions.
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 graph TD
     subgraph "API Layer"
         API["api/"]
@@ -269,11 +269,11 @@ graph TD
     PRT -.->|implements| INF
     INF --> DOM
 
-    style API fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style APP fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style DOM fill:#161b22,stroke:#6d5dfc,color:#e6edf3
-    style PRT fill:#161b22,stroke:#30363d,color:#e6edf3
-    style INF fill:#2d333b,stroke:#30363d,color:#e6edf3
+    style API fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style APP fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style DOM fill:#f8fafc,stroke:#4f6df5,color:#1f2937
+    style PRT fill:#ffffff,stroke:#cbd5e1,color:#1f2937
+    style INF fill:#f8fafc,stroke:#94a3b8,color:#1f2937
 ```
 
 > **Dependency rule:** outer layers depend on inner layers. `infra` implements `ports` interfaces — domain never depends
@@ -294,7 +294,7 @@ Document processing follows a **linear pipeline**:
 5. Review completion
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 flowchart LR
     A["1. Upload"] --> B["2. Text Extraction"]
     B --> C["3. Interpretation"]
@@ -306,11 +306,11 @@ flowchart LR
     C -.->|"persist structured data"| DB
     D -.->|"append-only edits"| DB
 
-    style A fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style B fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style C fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style D fill:#161b22,stroke:#6d5dfc,color:#e6edf3
-    style E fill:#161b22,stroke:#6d5dfc,color:#e6edf3
+    style A fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style B fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style C fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style D fill:#f8fafc,stroke:#4f6df5,color:#1f2937
+    style E fill:#f8fafc,stroke:#4f6df5,color:#1f2937
 ```
 
 The pipeline is **observable** and **step-based**.
@@ -347,7 +347,7 @@ The pipeline is **observable** and **step-based**.
   - `TIMED_OUT`
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 stateDiagram-v2
     [*] --> QUEUED : run created
     QUEUED --> RUNNING : scheduler picks (no other RUNNING)
@@ -730,7 +730,7 @@ Each `ProcessingRun` has exactly one state at any time:
 - `TIMED_OUT`
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 stateDiagram-v2
     [*] --> QUEUED : run created
     QUEUED --> RUNNING : scheduler picks (only if no other RUNNING run)
@@ -770,7 +770,7 @@ Derivation rules:
 | Latest run is `TIMED_OUT`           | `TIMED_OUT`     |
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 flowchart TD
     DOC["Document"] --> Q{"Has runs?"}
     Q -->|No| UPLOADED["UPLOADED"]
@@ -780,11 +780,11 @@ flowchart TD
     LR -->|FAILED| FAILED["FAILED"]
     LR -->|TIMED_OUT| TIMED_OUT["TIMED_OUT"]
 
-    style UPLOADED fill:#161b22,stroke:#30363d,color:#e6edf3
-    style PROCESSING fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style COMPLETED fill:#2d333b,stroke:#6d5dfc,color:#e6edf3,stroke-width:2px
-    style FAILED fill:#161b22,stroke:#6d5dfc,color:#e6edf3,stroke-dasharray: 4 2
-    style TIMED_OUT fill:#161b22,stroke:#6d5dfc,color:#e6edf3,stroke-dasharray: 4 2
+    style UPLOADED fill:#ffffff,stroke:#cbd5e1,color:#1f2937
+    style PROCESSING fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style COMPLETED fill:#eef4ff,stroke:#4f6df5,color:#1f2937,stroke-width:2px
+    style FAILED fill:#f8fafc,stroke:#94a3b8,color:#1f2937,stroke-dasharray: 4 2
+    style TIMED_OUT fill:#f8fafc,stroke:#94a3b8,color:#1f2937,stroke-dasharray: 4 2
 ```
 
 #### Rule
@@ -803,7 +803,7 @@ Allowed values:
 - `REVIEWED`
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 stateDiagram-v2
     [*] --> IN_REVIEW : document created
     IN_REVIEW --> REVIEWED : POST /documents/{id}/reviewed
@@ -1147,7 +1147,7 @@ This section defines the **minimum required persistent entities** and invariants
 authoritative structural contract.
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 erDiagram
     Document ||--o{ ProcessingRun : "document_id (FK)"
     Document ||--o{ DocumentStatusHistory : "document_id (FK)"
