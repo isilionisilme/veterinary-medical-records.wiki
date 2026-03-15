@@ -151,6 +151,7 @@ signals for future improvement — but from the veterinarian's perspective, noth
 no explicit feedback, no responsibility for system-wide decisions.
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 flowchart LR
     S1["1. Upload doc"] --> S2["2. Review interpretation<br>+ confidence"]
     S2 --> S3["3. Correct locally"]
@@ -218,6 +219,7 @@ and the system can understand consistently over time.
 This section explains the meaning of the model, not its storage shape, API contract, or learning mechanics.
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 flowchart LR
     subgraph "Per document/run"
         LS["Local Schema<br>document interpretation"]

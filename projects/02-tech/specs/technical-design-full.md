@@ -132,6 +132,7 @@ The physical schema maps the conceptual model above into 5 SQLite tables. Artifa
 track accept/edit statistics independently for confidence tuning.
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 erDiagram
     documents {
         TEXT document_id PK
@@ -244,6 +245,7 @@ Technical guardrails:
 - Prefer **explicit, readable code** over abstractions.
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 graph TD
     subgraph "API Layer"
         API["api/"]
@@ -267,11 +269,11 @@ graph TD
     PRT -.->|implements| INF
     INF --> DOM
 
-    style API fill:#4a90d9,color:#fff
-    style APP fill:#7ab648,color:#fff
-    style DOM fill:#f5a623,color:#fff
-    style PRT fill:#9b59b6,color:#fff
-    style INF fill:#e74c3c,color:#fff
+    style API fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style APP fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style DOM fill:#161b22,stroke:#6d5dfc,color:#e6edf3
+    style PRT fill:#161b22,stroke:#30363d,color:#e6edf3
+    style INF fill:#2d333b,stroke:#30363d,color:#e6edf3
 ```
 
 > **Dependency rule:** outer layers depend on inner layers. `infra` implements `ports` interfaces — domain never depends
@@ -292,6 +294,7 @@ Document processing follows a **linear pipeline**:
 5. Review completion
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 flowchart LR
     A["1. Upload"] --> B["2. Text Extraction"]
     B --> C["3. Interpretation"]
@@ -303,11 +306,11 @@ flowchart LR
     C -.->|"persist structured data"| DB
     D -.->|"append-only edits"| DB
 
-    style A fill:#4a90d9,color:#fff
-    style B fill:#4a90d9,color:#fff
-    style C fill:#4a90d9,color:#fff
-    style D fill:#7ab648,color:#fff
-    style E fill:#7ab648,color:#fff
+    style A fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style B fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style C fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style D fill:#161b22,stroke:#6d5dfc,color:#e6edf3
+    style E fill:#161b22,stroke:#6d5dfc,color:#e6edf3
 ```
 
 The pipeline is **observable** and **step-based**.
@@ -344,6 +347,7 @@ The pipeline is **observable** and **step-based**.
   - `TIMED_OUT`
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 stateDiagram-v2
     [*] --> QUEUED : run created
     QUEUED --> RUNNING : scheduler picks (no other RUNNING)
@@ -726,6 +730,7 @@ Each `ProcessingRun` has exactly one state at any time:
 - `TIMED_OUT`
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 stateDiagram-v2
     [*] --> QUEUED : run created
     QUEUED --> RUNNING : scheduler picks (only if no other RUNNING run)
@@ -765,6 +770,7 @@ Derivation rules:
 | Latest run is `TIMED_OUT`           | `TIMED_OUT`     |
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 flowchart TD
     DOC["Document"] --> Q{"Has runs?"}
     Q -->|No| UPLOADED["UPLOADED"]
@@ -774,11 +780,11 @@ flowchart TD
     LR -->|FAILED| FAILED["FAILED"]
     LR -->|TIMED_OUT| TIMED_OUT["TIMED_OUT"]
 
-    style UPLOADED fill:#95a5a6,color:#fff
-    style PROCESSING fill:#f39c12,color:#fff
-    style COMPLETED fill:#27ae60,color:#fff
-    style FAILED fill:#e74c3c,color:#fff
-    style TIMED_OUT fill:#e74c3c,color:#fff
+    style UPLOADED fill:#161b22,stroke:#30363d,color:#e6edf3
+    style PROCESSING fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style COMPLETED fill:#2d333b,stroke:#6d5dfc,color:#e6edf3,stroke-width:2px
+    style FAILED fill:#161b22,stroke:#6d5dfc,color:#e6edf3,stroke-dasharray: 4 2
+    style TIMED_OUT fill:#161b22,stroke:#6d5dfc,color:#e6edf3,stroke-dasharray: 4 2
 ```
 
 #### Rule
@@ -797,6 +803,7 @@ Allowed values:
 - `REVIEWED`
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 stateDiagram-v2
     [*] --> IN_REVIEW : document created
     IN_REVIEW --> REVIEWED : POST /documents/{id}/reviewed
@@ -1140,6 +1147,7 @@ This section defines the **minimum required persistent entities** and invariants
 authoritative structural contract.
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 erDiagram
     Document ||--o{ ProcessingRun : "document_id (FK)"
     Document ||--o{ DocumentStatusHistory : "document_id (FK)"

@@ -10,6 +10,7 @@ text) and **Interpretation** (raw text → structured medical record). The pipel
 is orchestrated in-process via an async scheduler.
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 sequenceDiagram
     autonumber
     participant API as API Layer
@@ -72,6 +73,7 @@ Processing runs follow a strict state machine (see
 for the authoritative contract).
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 stateDiagram-v2
     [*] --> QUEUED : enqueue_processing_run()
     QUEUED --> RUNNING : scheduler picks (single RUNNING per document)
@@ -143,6 +145,7 @@ snapshot captures per-field status, confidence bands, top candidates, and
 aggregate counts.
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 flowchart LR
     subgraph Pipeline
         ORC[Orchestrator]
@@ -172,6 +175,7 @@ Reprocessing creates a **new** `ProcessingRun` in `QUEUED` state. The previous r
 and its artifacts are preserved (append-only history).
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 sequenceDiagram
     autonumber
     participant User

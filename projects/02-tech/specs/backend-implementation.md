@@ -84,6 +84,7 @@ Run instructions live in the repository root [`README.md`](README).
 Use a modular-monolith hexagonal (ports-and-adapters) architecture:
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 graph TD
     subgraph "backend/app/"
         API["api/<br>FastAPI routers, error mapping"]

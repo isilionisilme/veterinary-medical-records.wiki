@@ -21,6 +21,7 @@ The system has a single external actor (the veterinarian/evaluator) and two
 internal persistence boundaries.
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 graph LR
     User(("Veterinarian /<br/>Evaluator"))
     subgraph System["Veterinary Medical Records"]
@@ -50,6 +51,7 @@ The system is fully self-contained by design
 ## System diagram
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 graph TB
     subgraph "Frontend — React SPA"
         UI["AppWorkspace"]
@@ -106,6 +108,7 @@ graph TB
 The modular monolith implements a subset of a larger logical architecture designed for a production veterinary claims system. The full design includes 10 components organised around an event-driven backbone:
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 graph TB
     subgraph ExerciseScope["Exercise Scope — Modular Monolith"]
         API["1. Claim API /<br/>Orchestrator"]
@@ -183,6 +186,7 @@ The backend follows a hexagonal (ports-and-adapters) architecture. Dependencies
 point inward — outer layers depend on inner layers, never the reverse.
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 graph TB
     subgraph API["api/ — Inbound adapters"]
         R1["routes_documents"]

@@ -35,6 +35,7 @@ This document captures the quality rules that govern field acceptance.
 > enforced at runtime by [`global_schema_contract.json`](../../../shared/global_schema_contract.json).
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#2d333b","primaryTextColor":"#e6edf3","primaryBorderColor":"#6d5dfc","lineColor":"#8b949e","secondaryColor":"#161b22","tertiaryColor":"#161b22","clusterBkg":"#161b22","clusterBorder":"#30363d","edgeLabelBackground":"#161b22","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 flowchart LR
   subgraph id["Case identification"]
     vet_name --- document_date
