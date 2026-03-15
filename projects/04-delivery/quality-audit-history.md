@@ -6,38 +6,7 @@ The codebase has undergone multiple audit cycles throughout development — from
 
 The project follows a continuous **audit → remediate → verify** cycle. Zero critical or high findings remain; current score **9.4/10** after Audit-03 full remediation (PRs #25–#36) and code-verified re-evaluation.
 
-```mermaid
-flowchart TB
-    subgraph "Audit-01 & Audit-02"
-        direction LR
-        A01["Audit-01\nBaseline\n**6.4**/10"]
-        A01R["Audit-01\nPost-fix\n**9.0**/10"]
-        A02["Audit-02\nStricter criteria\n**7.4**/10"]
-        A02C["Audit-02\nCorrected\n**8.0**/10"]
-    end
 
-    subgraph "Audit-03 & closure"
-        direction LR
-        A03["Audit-03\nClean-slate\n**6.7**/10"]
-        A03C["Audit-03\nRe-eval\n**9.4**/10"]
-        DONE["✅ Zero critical\nZero HIGH"]
-    end
-
-    A01 -->|"7-track\nremediation"| A01R
-    A01R -->|"Stricter\ncriteria"| A02
-    A02 -->|"Targeted\nfixes"| A02C
-    A02C -->|"Clean-slate\nre-eval"| A03
-    A03 -->|"12 PRs\n63 findings"| A03C
-    A03C -->|"Cycle\nclosed"| DONE
-
-    style A01 fill:#c0392b,color:#fff
-    style A01R fill:#27ae60,color:#fff
-    style A02 fill:#e67e22,color:#fff
-    style A02C fill:#2ecc71,color:#fff
-    style A03 fill:#e67e22,color:#fff
-    style A03C fill:#27ae60,color:#fff
-    style DONE fill:#1abc9c,color:#fff
-```
 
 Three audit cycles using 9-category automated analysis (security, build, architecture, quality, dependencies, dead code, observability, concurrency, lifecycle), plus 12-Factor compliance assessment and post-implementation architectural review. Each cycle raised the bar.
 
