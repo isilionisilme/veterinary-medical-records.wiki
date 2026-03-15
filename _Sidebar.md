@@ -19,7 +19,7 @@
 - [Tech Specs](tech-specs)
 
 **03 Ops**
-- [Manual QA Checklist](manual-qa-regression-checklist)
+- [Manual QA Checklist](Manual-QA-Regression-Checklist)
 - [E2E Test Coverage](plan-e2e-test-coverage)
 - [Architecture Audit](architecture-audit-process)
 

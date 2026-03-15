@@ -41,7 +41,7 @@
       - [backend-implementation](backend-implementation)
       - [frontend-implementation](frontend-implementation)
   - **03-ops/**
-    - [manual-qa-regression-checklist](manual-qa-regression-checklist)
+    - [Manual-QA-Regression-Checklist](Manual-QA-Regression-Checklist)
     - [plan-e2e-test-coverage](plan-e2e-test-coverage)
     - [architecture-audit-process](architecture-audit-process)
   - **04-delivery/**
