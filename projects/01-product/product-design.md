@@ -18,6 +18,10 @@
 > - Architecture, persistence, and API contracts → [technical-design.md](technical-design)
 > - Implementation scope and sequencing → [implementation-plan.md](implementation-plan)
 > - Full product specification (all detail preserved) → [specs/product-design-full.md](product-design-full)
+>
+> **Document scope** — This summary is the starting point for team and
+> stakeholder alignment. The [full specification](product-design-full) is the
+> single source of truth; if the two documents diverge, the full version prevails.
 
 ---
 

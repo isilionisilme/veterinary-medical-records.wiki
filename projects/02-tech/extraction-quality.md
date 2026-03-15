@@ -4,6 +4,11 @@ Design rationale and per-field guardrails for the PDF extraction pipeline.
 The extraction pipeline uses regex-based candidate mining with confidence scoring.
 This document captures the quality rules that govern field acceptance.
 
+> Confidence policy values (band thresholds, hysteresis, minimum volume) are
+> defined in [Technical Design §4 — Confidence Contract](technical-design).
+> This page applies those values to field-level guardrails; if the two diverge,
+> technical-design.md prevails.
+
 ---
 
 ## 1. Design Approach

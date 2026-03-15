@@ -197,6 +197,7 @@ Key rules:
 | Document                                                          | Relationship                              |
 | ----------------------------------------------------------------- | ----------------------------------------- |
 | [technical-design.md](technical-design)                        | State contracts (Appendix A1), processing rules (§3) |
+| [backend-implementation.md](backend-implementation)            | Implementation guidance for the pipeline described here |
 | [architecture.md](architecture)                                | System diagram and layer overview         |
 | [extraction-quality.md](extraction-quality)                    | Quality evaluation details                |
 | [ADR-in-process-async-processing](ADR-in-process-async-processing)| Why in-process async (no Celery/RQ)       |

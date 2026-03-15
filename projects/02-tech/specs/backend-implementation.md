@@ -2,6 +2,9 @@
 
 # Note for readers
 
+> For the narrative flow of the processing pipeline (sequence diagrams, artifact
+> lifecycle), see [Event & Processing Architecture](event-architecture).
+
 **Breadcrumbs:** [Docs](../../../README.md) / [Projects](README) / veterinary-medical-records / 02-tech
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

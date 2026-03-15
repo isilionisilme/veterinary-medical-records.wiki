@@ -4,6 +4,10 @@
 > This document distils the authoritative rules from the
 > [full implementation spec](technical-design-full) used to drive
 > AI-assisted development.
+>
+> **Document scope** — This summary is the starting point for team and
+> stakeholder alignment. The [full specification](technical-design-full) is the
+> single source of truth; if the two documents diverge, the full version prevails.
 
 ---
 
@@ -71,6 +75,7 @@ erDiagram
 ## 2. Processing Pipeline
 
 Two-step pipeline executed in-process ([ADR-in-process-async-processing](ADR-in-process-async-processing)).
+For the full pipeline narrative with sequence diagrams, see [Event & Processing Architecture](event-architecture).
 
 | Step             | Library    | Output                     |
 | ---------------- | ---------- | -------------------------- |
@@ -110,7 +115,7 @@ stateDiagram-v2
 
 ### Scheduler & crash recovery
 
-- In-process scheduler on a 1 s tick; FIFO by `created_at`.
+- In-process scheduler on a 0.5 s tick; FIFO by `created_at`.
 - On startup, any orphaned `RUNNING` run -> `FAILED` with `PROCESS_TERMINATED`.
 - Step retry: 2 attempts total (1 initial + 1 retry). Run timeout: 120 s.
 
@@ -286,5 +291,6 @@ All errors return `{ error_code, message, details? }`. Key HTTP codes: 400 `INVA
 - [Backend implementation notes](backend-implementation) -- Pre-development backend design spec
 - [Frontend implementation notes](frontend-implementation) -- Pre-development frontend design spec
 - [architecture.md](architecture) -- One-page system overview
+- [event-architecture.md](event-architecture) -- Pipeline deep-dive with sequence diagrams
 - [extraction-quality.md](extraction-quality) -- Field guardrails and quality strategy
-- [ADR index](index) -- Architecture decision records
+- [ADR index](adr-index) -- Architecture decision records

@@ -1128,7 +1128,7 @@ Rules:
 
 ### B1.5.1 Scheduler tick & fairness (Normative)
 
-- The scheduler runs on a fixed tick (e.g. every 1s).
+- The scheduler runs on a fixed tick (every 0.5 s).
 - On each tick, it attempts to start runs in FIFO order by `created_at`.
 - It MUST NOT busy-loop; it sleeps between ticks.
 - If a start attempt fails due to transient DB lock/contention, it logs `STEP_RETRIED` (or a dedicated scheduler event)
