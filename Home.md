@@ -2,16 +2,6 @@
 
 This wiki contains curated project documentation for technical evaluation.
 
-## Quality at a glance
-
-| Area | Signal | Details |
-|------|--------|---------|
-| Backend | ~800 tests, >90 % coverage (85 % gate) | [implementation-history](implementation-history) |
-| Frontend | ~350 tests (Vitest + RTL), ≥80 % gate | [implementation-history](implementation-history) |
-| E2E | ~80 Playwright flows across 21 specs | [plan-e2e-test-coverage](plan-e2e-test-coverage) |
-| Architecture | 11 ADRs, hexagonal backend | [adr-index](adr-index) |
-| Audit | 9.1 / 10 overall quality score | [quality-audit-history](quality-audit-history) |
-
 ## Project Documentation
 
 ### 01 Product
