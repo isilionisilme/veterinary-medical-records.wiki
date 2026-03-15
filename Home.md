@@ -1,6 +1,18 @@
 # Veterinary Medical Records Wiki
 This wiki contains curated project documentation for technical evaluation.
 
+## Evaluator Reading Path
+
+| Evaluation axis | Recommended path |
+|---|---|
+| **Architecture & design** | [Architecture](architecture) → [Technical Design](technical-design) → [ADRs](adr-index) |
+| **Development best practices** | [Coding Standards](coding-standards) → [Extraction Quality](extraction-quality) → [Deployment](deployment) |
+| **Iterative & incremental approach** | [Implementation Plan](implementation-plan) → [Implementation History](implementation-history) → [Quality Audit History](quality-audit-history) → [Future Improvements](future-improvements) |
+
+> **Quick start:** see the repo README for Docker commands and URLs.
+
+---
+
 ## Project Documentation
 
 ### 01 Product
