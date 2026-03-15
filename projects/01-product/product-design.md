@@ -12,7 +12,7 @@
 > | **Veterinarian experience** | §5       | Step-by-step review workflow from the user's perspective.          |
 > | **Confidence**              | §6       | What confidence means as a product signal.                        |
 > | **Conceptual model**        | §7       | Local/Global Schema and how meaning becomes shared.               |
-> | **Learning & governance**   | §8       | Structural signals, critical concepts, safety boundaries.         |
+> | **Learning & governance**   | §8       | Structural signals, non-reversibility, safety boundaries.         |
 > | **Final rule**              | §9       | The document's authority boundary.                                |
 >
 > **Authority boundaries:**
@@ -188,6 +188,9 @@ Confidence is a **signal about interpretation stability**, not a decision or a t
 - There are two distinct confidence concepts: **extraction confidence** (how certain the system is about one
   interpretation in one run) and **mapping confidence** (how stable a mapping appears across similar situations over
   time). They serve different purposes and must not be conflated.
+- Confidence does not belong to a field in the abstract. It is assigned to a **mapping observed in context** —
+  where context may include document type, language, country, clinic, or other relevant signals. The same field
+  may carry different confidence in different contexts.
 - All confidence-based effects are soft, gradual, and fully reversible. If patterns change or are invalidated,
   confidence adjusts accordingly and recommendations disappear — without rewriting past decisions.
 
@@ -198,10 +201,17 @@ Confidence is a **signal about interpretation stability**, not a decision or a t
 At product level, the goal is simple: turn one document's interpretation into something clinicians can review quickly
 and the system can understand consistently over time.
 
-- **Local Schema:** the structured interpretation for one document, including the extracted meaning and the context
-  needed to review it.
-- **Global Schema:** the shared vocabulary the product uses to present similar concepts consistently across documents.
-- **Mapping:** the product-level relationship between a document-specific interpretation and that shared vocabulary.
+- **Field:** a semantic unit of information (e.g. diagnosis, medication name, invoice total). A field may exist
+  in the Local Schema (detected in one document), in the Global Schema (standardized), or in both.
+- **Local Schema:** the structured interpretation for one document — the set of fields detected in that specific
+  run, with their values, evidence, and confidence.
+- **Global Schema:** the shared vocabulary the product uses to present similar concepts consistently across
+  documents. On day one, the team defines an initial Global Schema (v0) with a baseline set of standardized
+  fields. Over time, accumulated evidence and governance decisions may incorporate new fields or retire existing
+  ones — but every change to the Global Schema follows governance rules, never emerges automatically.
+- **Mapping:** the contextual relationship between a field detected in a document and a standardized field in the
+  shared vocabulary. The context may include language, document type, clinic, country, or other relevant signals.
+  Mapping is what allows the system to generalize safely across documents and contexts.
 
 This section explains the meaning of the model, not its storage shape, API contract, or learning mechanics.
 
@@ -251,6 +261,17 @@ flowchart LR
   feedback steps.
 - Shared meaning may improve over time, but product-wide changes must remain controlled and auditable.
 
+### Progressive impact
+
+Confidence translates to system behavior in graduated steps:
+
+- **Low confidence** — effect is local only. The system presents its interpretation but makes no recommendations
+  beyond the current document.
+- **Medium confidence** — the system may offer non-binding recommendations for similar future documents, clearly
+  marked as suggestions.
+- **High confidence** — the mapping becomes an operational default for new documents in similar contexts, while
+  remaining fully traceable and reversible.
+
 ### Structural signals
 
 Some human actions carry **system-level meaning** beyond a single document. A structural signal represents a
@@ -261,25 +282,68 @@ When those signals indicate a potential need for intervention, they inform gover
 only. They never block veterinary workflows, never rewrite past interpretations, and never create hidden operational
 burden for clinicians.
 
-### Critical concepts
+### Non-reversible changes
 
-Some concepts are inherently **high-risk or high-impact** if misinterpreted (e.g. patient identity, species, visit
-dates, monetary amounts). These are defined explicitly by product policy — never inferred dynamically — and may
-evolve only through deliberate human review.
+Not all structural changes are equal. Some are considered **non-reversible** — not because they cannot be undone
+technically, but because reverting them safely would mean re-evaluating past decisions, reinterpreting historical
+data, or accepting legal and operational risk.
 
-Edits affecting critical concepts always apply locally and immediately, generate high-priority structural signals,
-and never block document review. Critical concepts require a stricter governance threshold: no automatic promotion
-to system-wide behavior, explicit human review required before any global effect, decisions affect future
-interpretations only.
+A change is non-reversible when:
+
+- it can influence downstream decisions once introduced,
+- it can be stored and reused across historical records,
+- or it changes the semantic meaning of data already processed.
+
+In other words: **a change is non-reversible if its presence could have altered a past decision.** This definition
+is intentionally conservative. Non-reversible changes must never be auto-promoted, regardless of confidence
+thresholds, and always require explicit review.
+
+### Categories of non-reversible change
+
+**Critical concepts** — fields or entities that can affect coverage or eligibility decisions, have direct economic
+implications, or carry medical or legal meaning on their own (e.g. pre-existing condition, confirmed diagnosis,
+emergency procedure, experimental treatment, covered amount, reimbursable cost). Once such a concept exists, it may
+be used in claim decisions, persisted in historical records, or interpreted by other systems. If later reverted,
+past decisions may no longer be valid and historical data may change meaning. Critical concepts are defined
+explicitly by product policy — never inferred dynamically — and cannot emerge automatically from observed
+corrections. Edits affecting critical concepts always apply locally and immediately, generate high-priority
+structural signals, and never block document review.
+
+**Business rules** — any logic that affects claim eligibility, coverage determination, prioritization,
+classification, or downstream processing flows (e.g. fast-tracking emergency procedures, applying partner
+reimbursement models, requiring additional review above a threshold). Business rules produce side effects —
+approvals, financial calculations, customer communications, operational actions. Even if a rule is later reverted,
+its effects have already occurred. Reversing them safely would require auditing past decisions, recalculating
+outcomes, and potentially correcting customer-facing results.
+
+**Economic decisions** — determining which amounts are reimbursable, defining the base for financial calculation,
+or assigning monetary meaning to extracted values. Once money has been calculated, communicated, or paid, there is
+no safe automatic undo. Any change that can influence financial outcomes is non-reversible.
+
+**Medical interpretation** — distinguishing diagnosis from symptoms, classifying treatments or procedures, or
+inferring clinical severity. These interpretations may influence medical judgment, claim acceptance, and legal
+accountability. Because of their sensitivity and downstream impact, medical interpretations are never auto-promoted.
+
+### Design constraint
+
+Only changes that:
+
+- do not alter the meaning of data,
+- do not affect economic or medical decisions,
+- and do not invalidate historical interpretation
+
+may be promoted automatically based on confidence. All other changes require human review.
+
+Examples of changes that **can** self-promote when confidence is sufficient: mappings between existing fields,
+aliases and synonyms, and soft reorganizations with no downstream impact. These are inherently reversible and
+do not alter the semantic meaning of past data.
+
+**Summary principle:** if a change can affect money, coverage, or medical interpretation, it cannot self-promote.
+This ensures the system improves safely, without trading scalability for irreversible risk.
 
 ### Governance boundaries
 
 - Product-wide meaning evolves prospectively only; it must never silently rewrite past documents.
-- Some system-level changes — such as altering the shared vocabulary, redefining how concepts map across documents,
-  or reclassifying what counts as critical — are treated as **non-reversible** because they reshape future
-  interpretation semantics and are costly to undo.
-- High-risk concepts and high-impact consequences require explicit governance review before affecting broader behavior.
-- Any change affecting money, coverage, or medical/legal interpretation must remain human-controlled.
 - Veterinarian workflow never carries governance burden; stricter handling applies only to governance decisions.
 
 ### Safety in MVP
@@ -295,5 +359,18 @@ but not burdened, and the system evolves safely and consistently.
 
 This separation is intentional, asymmetric, and non-negotiable. No user is responsible for both document resolution
 and system governance within the same workflow.
+
+### Reviewer workflow (illustrative example)
+
+The reviewer does not inspect individual corrections. They review **aggregated candidates** — mappings or evolution
+proposals grouped by pattern and context, backed by accumulated evidence.
+
+Example: across a large number of Spanish-language invoices from a specific clinic, veterinarians consistently
+correct a recurring extracted value so that it maps to a standardized financial field. The system aggregates
+these corrections, calculates consistency, and presents the pattern as a candidate — including representative
+examples, consistency metrics, and an impact classification (in this case: financial, therefore **critical**).
+Because the impact is critical, the system does not auto-promote. The reviewer evaluates the evidence and decides:
+approve, reject, or adjust. That decision updates the Global Schema prospectively — past documents are never
+rewritten.
 
 
