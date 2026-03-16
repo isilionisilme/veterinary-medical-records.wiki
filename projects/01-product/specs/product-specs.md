@@ -9,8 +9,8 @@
 	</thead>
 	<tbody>
 		<tr>
-			<td><a href="product-design-full">Product Design Extended</a></td>
-			<td>Full product specifications index for this section; canonical entry point linking to complete product spec artifacts.</td>
+			<td><a href="product-design-full">Product Design — Specification Supplement</a></td>
+			<td>Implementation-level specification detail (confidence semantics, learnable units, signal weighting, policy state, calibration mechanics) supplementing <a href="../product-design">Product Design</a>.</td>
 		</tr>
 		<tr>
 			<td><a href="ux-design">UX Design</a></td>
