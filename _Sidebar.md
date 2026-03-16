@@ -1,43 +1,19 @@
 ## Navigation
 
-- [Home](Home)
-- [Onboarding Guide](staff-engineer-guide)
-- [Sitemap](Sitemap)
-- 
-## Project Documentation
+- [[Home]]
 
-**01 Product**
-- [Product Design](product-design)
-- [User Guide](user-guide)
-- [Product Specs](product-specs)
+### Project
+- [[Product Design|projects/veterinary-medical-records/01-product/product-design]]
+- [[Architecture|projects/veterinary-medical-records/02-tech/architecture]]
+- [[Technical Design|projects/veterinary-medical-records/02-tech/technical-design]]
+- [[Backend Implementation|projects/veterinary-medical-records/02-tech/backend-implementation]]
+- [[Frontend Implementation|projects/veterinary-medical-records/02-tech/frontend-implementation]]
+- [[Deployment|projects/veterinary-medical-records/02-tech/deployment]]
+- [[Manual QA Checklist|projects/veterinary-medical-records/03-ops/manual-qa-regression-checklist]]
+- [[E2E Coverage Plan|projects/veterinary-medical-records/03-ops/plan-e2e-test-coverage]]
+- [[Delivery Summary|projects/veterinary-medical-records/04-delivery/delivery-summary]]
 
-**02 Tech**
-- [Architecture](architecture)
-- [Technical Design](technical-design)
-- [Extraction Quality](extraction-quality)
-- [Event Architecture](event-architecture)
-- [Deployment](deployment)
-- [API Reference ↗](http://localhost:8000/docs)
-- [ADRs](adr-index)
-- [Tech Specs](tech-specs)
-
-**03 Ops**
-- [Manual QA Checklist](Manual-QA-Regression-Checklist)
-- [E2E Test Coverage](plan-e2e-test-coverage)
-- [Architecture Audit](architecture-audit-process)
-
-**04 Delivery**
-- [Implementation Plan](implementation-plan)
-- [Implementation History](implementation-history)
-- [Quality Audit History](quality-audit-history)
-- [Future Improvements](future-improvements)
-
-## Shared
-
-_Cross-project standards._
-
-- [Way of Working](way-of-working)
-- [Coding Standards](coding-standards)
-- [Documentation Guidelines](documentation-guidelines)
-- [UX Guidelines](ux-guidelines)
-- [Brand Guidelines](brand-guidelines)
+### Shared
+- [[Coding Standards|shared/02-tech/coding-standards]]
+- [[Documentation Guidelines|shared/02-tech/documentation-guidelines]]
+- [[Way of Working|shared/03-ops/way-of-working]]

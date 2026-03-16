@@ -1,17 +1,58 @@
-# Barkibu Brand Guidelines
+---
+title: "Barkibu — Brand Guidelines (Project Canonical)"
+type: reference
+status: active
+audience: all
+last-updated: 2026-03-02
+---
 
-> [!WARNING]
-> **Fictional document.** I created these guidelines as a design context for developing the application. They do **not** meant to represent the actual guidelines of Barkibu.
+# Barkibu — Brand Guidelines (Project Canonical)
+
+> **Canonical source of truth.** This file is a canonical document maintained by humans.
+> Derived router files are auto-generated from this canonical source. Flow is **canonical → router only**.
+> Router files MUST NOT be edited directly.
+
+**Breadcrumbs:** [Docs](../../README.md) / Shared / 01-product
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [Purpose](#purpose)
+- [Scope & precedence](#scope--precedence)
+- [Brand character](#brand-character)
+- [Color system (exact values)](#color-system-exact-values)
+  - [Primary accent](#primary-accent)
+  - [Backgrounds & surfaces](#backgrounds--surfaces)
+  - [Text](#text)
+  - [Borders/dividers](#bordersdividers)
+  - [Semantic support colors (muted)](#semantic-support-colors-muted)
+- [Typography](#typography)
+- [Layout & density rules (productivity UI)](#layout--density-rules-productivity-ui)
+  - [Header](#header)
+  - [Surfaces](#surfaces)
+  - [Accent usage](#accent-usage)
+- [Components](#components)
+  - [Buttons](#buttons)
+  - [Links](#links)
+  - [Cards](#cards)
+  - [Confidence/status pills](#confidencestatus-pills)
+- [Tokenization (implementation requirement)](#tokenization-implementation-requirement)
+- [Tone of voice (UI copy)](#tone-of-voice-ui-copy)
+  - [General](#general)
+  - [Preferred product naming (internal tool)](#preferred-product-naming-internal-tool)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## Purpose
 
-Single source of truth for **visual identity** (colors/typography/layout primitives) and **UI copy tone** used by the project. This document is normative for shared brand tokens and UI tone decisions.
+Single source of truth for **visual identity** (colors/typography/layout primitives) and **UI copy tone** used by Codex
+and contributors. This document is normative for shared brand tokens and UI tone decisions.
 
 ## Scope & precedence
 
 - Applies to: **UI styling** and **user-facing text** only.
 - Does not define: product behavior, UX flows, business rules.
-- In case of conflict between this document and the project UX requirements, **the latter will prevail**.
+- If there is conflict: **UX/requirements docs > this file**.
 
 ---
 
@@ -30,7 +71,7 @@ Avoid:
 
 ---
 
-## Color system
+## Color system (exact values)
 
 Use **only** these values unless explicitly instructed otherwise.
 
@@ -165,3 +206,19 @@ Alternative: CSS variables:
 - Clear, calm, professional
 - Short, task-oriented
 - Prefer concrete verbs; avoid marketing slogans
+
+### Preferred product naming (internal tool)
+
+Use language aligned with claims/reimbursements:
+
+- **"Revisión de reembolsos veterinarios"** (recommended H1)
+- "Revisión de reclamaciones"
+- "Documentos"
+- "Datos estructurados"
+- "Fuente"
+
+Avoid:
+
+- "Carga asistiva de documentos"
+- "Revisión asistida editorial veterinario"
+- Over-explaining obvious actions with long helper sentences
