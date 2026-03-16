@@ -21,7 +21,7 @@
 > - Visual design system → [specs/design-system.md](design-system)
 > - Architecture, persistence, and API contracts → [technical-design.md](technical-design)
 > - Implementation scope and sequencing → [implementation-plan.md](implementation-plan)
-> - Product specification supplement (appendices and detailed semantics) → [specs/product-design-full.md](specs/product-design-full)
+> - Product specification supplement (appendices and detailed semantics) → [Product Design — Specification Supplement](product-design-full)
 
 
 ---
@@ -329,9 +329,9 @@ flowchart LR
 - Review completion is **document-level**: **Mark as reviewed** applies to the full document including all visits.
 
 > Specification-level detail (canonical field inventory, panel semantics) is in
-> [Product Design — Specification Supplement](specs/product-design-full#appendix-a--global-schema-canonical-field-list--medical-record-mvp)
+> [Product Design — Specification Supplement](product-design-full#appendix-a--global-schema-canonical-field-list--medical-record-mvp)
 > and
-> [Product Design — Specification Supplement](specs/product-design-full#appendix-b--medical-record-mvp-panel-semantics-us-44).
+> [Product Design — Specification Supplement](product-design-full#appendix-b--medical-record-mvp-panel-semantics-us-44).
 > Technical contracts and implementation mechanics remain in [technical-design.md](technical-design).
 
 ---
@@ -529,7 +529,7 @@ to retract automation scope, never to suppress the signal.
 ## Specification Appendices
 
 Appendix A and Appendix B were moved to
-[Product Design — Specification Supplement](specs/product-design-full)
+[Product Design — Specification Supplement](product-design-full)
 to keep this document focused on product-level meaning.
 
 
