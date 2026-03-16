@@ -2,9 +2,6 @@
 
 ## PENDIENTES
 
-- quality-audit-history.md
-
-
 - [Home](Home)
 - [_Sidebar](_Sidebar)
 - [Sitemap](Sitemap)

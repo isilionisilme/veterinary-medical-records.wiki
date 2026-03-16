@@ -43,8 +43,17 @@ stateDiagram-v2
     FAILED --> [*]
     TIMED_OUT --> [*]
 
-    note right of QUEUED : Multiple QUEUED runs may coexist.\nReprocess during RUNNING creates new QUEUED run.
-    note right of FAILED : failure_type recorded:\nEXTRACTION_FAILED\nEXTRACTION_LOW_QUALITY\nINTERPRETATION_FAILED\nPROCESS_TERMINATED
+    note right of QUEUED
+        Multiple QUEUED runs may coexist.
+        Reprocess during RUNNING creates new QUEUED run.
+    end note
+    note right of FAILED
+        failure_type recorded:
+        EXTRACTION_FAILED
+        EXTRACTION_LOW_QUALITY
+        INTERPRETATION_FAILED
+        PROCESS_TERMINATED
+    end note
 ```
 
 <!-- Sources: backend/app/domain/models.py (ProcessingRunState enum), backend/app/application/processing/orchestrator.py (transitions), backend/app/domain/status.py (failure types) -->
@@ -110,7 +119,9 @@ stateDiagram-v2
     [*] --> IN_REVIEW : document created
     IN_REVIEW --> REVIEWED : POST /documents/{id}/reviewed
     REVIEWED --> IN_REVIEW : any field edit
-    note right of REVIEWED : Reprocessing does NOT change review status
+    note right of REVIEWED
+        Reprocessing does NOT change review status
+    end note
 ```
 
 #### Rules
