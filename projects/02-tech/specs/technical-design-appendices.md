@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD013 -->
 
-# Technical Design ÔÇö Appendices
+# Technical Design — Appendices
 
 **Breadcrumbs:** [Docs](../../../README.md) / [Projects](README) / veterinary-medical-records / 02-tech
 
@@ -9,9 +9,9 @@ and operational rules referenced by [technical-design.md](technical-design).
 
 ---
 
-# Appendix A ÔÇö Contracts, States & Invariants (Normative)
+# Appendix A — Contracts, States & Invariants (Normative)
 
-> **Scope:** system-wide authoritative rules ÔÇö state model, invariants, concurrency, and governance.
+> **Scope:** system-wide authoritative rules — state model, invariants, concurrency, and governance.
 > If any conflict exists between this appendix and other documents (User Stories, Implementation Plan, examples), **this
 > appendix takes precedence**.
 
@@ -116,7 +116,7 @@ stateDiagram-v2
 #### Rules
 
 - Stored at document level.
-- Editing structured data automatically reverts `REVIEWED ÔåÆ IN_REVIEW`.
+- Editing structured data automatically reverts `REVIEWED → IN_REVIEW`.
 - Reprocessing does **not** change review status.
 - Review status never blocks processing, editing, or governance.
 
@@ -209,8 +209,8 @@ These principles apply to **all endpoints**:
 ### A5.1 Run Resolution Rule
 
 - UI obtains `run_id` via document endpoints.
-- ÔÇ£Latest completed runÔÇØ is used for review.
-- ÔÇ£Latest runÔÇØ is used for status and processing visibility.
+- “Latest completed run” is used for review.
+- “Latest run” is used for status and processing visibility.
 
 ---
 
@@ -310,7 +310,7 @@ This appendix is the final authority.
 
 ---
 
-# Appendix B ÔÇö Operational Clarifications (Normative)
+# Appendix B — Operational Clarifications (Normative)
 
 > **Scope:** processing model (B1), persistent data model (B2), API endpoint map (B3), idempotency (B4), filesystem rules (B5), blocking rules (B6), testability (B7).
 
@@ -357,7 +357,7 @@ No background worker may start a run without verifying this invariant.
 
 ### B1.2.1 Persistence-Level Guard Pattern (SQLite, Authoritative)
 
-To enforce ÔÇ£at most one `RUNNING` run per documentÔÇØ, run creation and run start transitions must follow a
+To enforce “at most one `RUNNING` run per document”, run creation and run start transitions must follow a
 persistence-level guard pattern that prevents race conditions.
 
 Definitions:
@@ -375,7 +375,7 @@ Rules:
 
 - Creating a run:
   - Always allowed to insert a new run in `QUEUED` (append-only history).
-- Starting a run (`QUEUED ÔåÆ RUNNING`):
+- Starting a run (`QUEUED → RUNNING`):
   - Allowed only if **no other run is `RUNNING`** for that `document_id` (multiple `QUEUED` runs may exist).
   - The check and the state transition must happen under the same lock/transaction scope.
 
@@ -392,7 +392,7 @@ On application startup:
 
 Rationale:
 
-- Avoids ÔÇ£stuckÔÇØ runs.
+- Avoids “stuck” runs.
 - Keeps the state machine monotonic and explainable.
 
 ---
@@ -401,7 +401,7 @@ Rationale:
 
 - Retries:
   - Are local to a single run.
-  - Are limited to a small, fixed number (e.g. 1ÔÇô2 retries).
+  - Are limited to a small, fixed number (e.g. 1–2 retries).
   - Do not create new runs.
 - Timeouts:
   - A run exceeding a fixed execution window transitions to `TIMED_OUT`.
@@ -428,7 +428,7 @@ Rules:
   - A `QUEUED` run may start only if no run is `RUNNING` for that document.
 - Transition:
   - The scheduler must apply the persistence guard pattern
-    ([B1.2.1](#b121-persistence-level-guard-pattern-sqlite-authoritative)) when transitioning `QUEUED ÔåÆ RUNNING`.
+    ([B1.2.1](#b121-persistence-level-guard-pattern-sqlite-authoritative)) when transitioning `QUEUED → RUNNING`.
 - Best-effort:
   - Scheduler execution is best-effort and must not block API requests.
   - Crash/restart relies on [B1.3](#b13-crash--restart-semantics) (startup recovery) and future scheduler cycles.
@@ -540,7 +540,7 @@ Key fields:
 Stored workflow fields:
 
 - `review_status` (`IN_REVIEW | REVIEWED`)
-- `language_override` (nullable; see B3.1 ÔÇ£Language override endpointÔÇØ)
+- `language_override` (nullable; see B3.1 “Language override endpoint”)
 
 Derived / external:
 
@@ -704,7 +704,7 @@ Key fields:
 Invariants:
 
 - Append-only; schema contract snapshots are immutable.
-- ÔÇ£Current schemaÔÇØ is resolved as the schema contract snapshot with the highest `version_number`.
+- “Current schema” is resolved as the schema contract snapshot with the highest `version_number`.
 - New processing runs MUST persist `schema_contract_used` resolved at run creation time ([B2.2](#b22-processingrun)).
 
 ---
@@ -852,7 +852,7 @@ Rules:
 
 Rationale (authoritative):
 
-- `/documents/{id}/review` is a derived ÔÇ£review viewÔÇØ that requires a completed run; if none exists yet, this is a
+- `/documents/{id}/review` is a derived “review view” that requires a completed run; if none exists yet, this is a
   **state conflict**, not a missing resource.
 
   Returns:
@@ -1082,7 +1082,7 @@ All error responses MUST follow Appendix **B2.6**:
 
 - Frontend MUST branch on `error_code` (and optional `details.reason`) only.
 - User stories may list example error cases, but must not redefine these semantics.
-- Upload type support is defined in Appendix B3 (ÔÇ£Supported upload types (Normative)ÔÇØ).
+- Upload type support is defined in Appendix B3 (“Supported upload types (Normative)”).
 
 ### Upload size limit (Normative)
 
@@ -1114,7 +1114,7 @@ Errors (minimum):
 
 - 404 NOT_FOUND if run does not exist
 - 409 CONFLICT with `details.reason = REVIEW_BLOCKED_BY_ACTIVE_RUN` if the run is currently `RUNNING`
-- 409 CONFLICT with `details.reason = STALE_INTERPRETATION_VERSION` if the clientÔÇÖs base version is not the active
+- 409 CONFLICT with `details.reason = STALE_INTERPRETATION_VERSION` if the client’s base version is not the active
   version
 
 ---
@@ -1133,7 +1133,7 @@ Mechanisms:
 - Explicit checks for invariants (single `RUNNING` run rule + run-start guard).
 - No reliance on client-provided idempotency keys.
 
-ÔÇ£Safe to retryÔÇØ means:
+“Safe to retry” means:
 
 - Retrying does not corrupt state.
 - Retrying may create additional append-only records (where specified), but must never produce inconsistent state.
@@ -1182,8 +1182,8 @@ Note:
 
 Inconsistencies:
 
-- FS exists, DB missing ÔåÆ treat as invalid artifact.
-- DB exists, FS missing ÔåÆ surface explicit error on access.
+- FS exists, DB missing → treat as invalid artifact.
+- DB exists, FS missing → surface explicit error on access.
 
 No background cleanup is required.
 
@@ -1211,7 +1211,7 @@ Expected test layers:
   - derivation rules,
   - idempotency guards.
 - Integration tests:
-  - upload ÔåÆ process ÔåÆ review path,
+  - upload → process → review path,
   - reprocessing behavior,
   - crash recovery behavior.
 
@@ -1231,11 +1231,11 @@ No implicit behavior is allowed.
 
 ---
 
-# Appendix C ÔÇö Step Model & Run Execution Semantics (Normative)
+# Appendix C — Step Model & Run Execution Semantics (Normative)
 
 > **Scope:** step names (C1), run state derivation (C2), error codes (C3), step/log relationship (C4).
 
-This appendix makes the ÔÇ£step-based pipelineÔÇØ explicit without adding infrastructure or new required entities. It uses
+This appendix makes the “step-based pipeline” explicit without adding infrastructure or new required entities. It uses
 run-scoped artifacts ([B2.3](#b23-artifacts)) to track step lifecycle.
 
 If any conflict exists, [Appendix A](#appendix-a--contracts-states--invariants-normative),
@@ -1277,7 +1277,7 @@ Must include:
 ### C1.4 Append-Only Rule
 
 - Step changes are append-only: each update is a new artifact record.
-- The ÔÇ£current step statusÔÇØ is derived from the latest `STEP_STATUS` artifact for that `step_name`.
+- The “current step status” is derived from the latest `STEP_STATUS` artifact for that `step_name`.
 
 ---
 
@@ -1299,9 +1299,9 @@ Rules:
 
 Mapping:
 
-- Step `EXTRACTION` failure ÔåÆ run `failure_type = EXTRACTION_FAILED`
-- Step `INTERPRETATION` failure ÔåÆ run `failure_type = INTERPRETATION_FAILED`
-- Startup recovery orphaned `RUNNING` ÔåÆ run terminal failure with reason `PROCESS_TERMINATED`
+- Step `EXTRACTION` failure → run `failure_type = EXTRACTION_FAILED`
+- Step `INTERPRETATION` failure → run `failure_type = INTERPRETATION_FAILED`
+- Startup recovery orphaned `RUNNING` → run terminal failure with reason `PROCESS_TERMINATED`
   - Log `RUN_RECOVERED_AS_FAILED`
 
 Rule:
@@ -1319,9 +1319,9 @@ Rule:
 
 ---
 
-# Appendix D ÔÇö Structured Interpretation Schema (Canonical) (Normative)
+# Appendix D — Structured Interpretation Schema (Canonical) (Normative)
 
-> **Scope:** JSON schema for structured interpretations ÔÇö field model (D4-D5), evidence (D6), confidence semantics (D7), visit-grouped canonical contract (D9).
+> **Scope:** JSON schema for structured interpretations — field model (D4-D5), evidence (D6), confidence semantics (D7), visit-grouped canonical contract (D9).
 
 This appendix defines the **authoritative minimum JSON schema** for structured interpretations. It exists to remove
 ambiguity for implementation (especially AI-assisted coding) and to support:
@@ -1393,14 +1393,14 @@ The JSON object defined in this appendix is stored as the `data` payload of `Int
 
 | Field               | Type                        | Required | Notes                                  |
 | ------------------- | --------------------------- | -------: | -------------------------------------- |
-| schema_contract     | string                      |        Ô£ô | Always `"visit-grouped-canonical"`     |
-| document_id         | uuid                        |        Ô£ô | Convenience for debugging              |
-| processing_run_id   | uuid                        |        Ô£ô | Links to a specific processing attempt |
-| created_at          | ISO 8601 string             |        Ô£ô | Snapshot creation time                 |
-| medical_record_view | `MedicalRecordViewTemplate` |        Ô£ô | Deterministic panel template           |
-| fields              | array of `StructuredField`  |        Ô£ô | Non-visit-scoped fields                |
-| visits              | array of `VisitGroup`       |        Ô£ô | Visit-scoped deterministic grouping    |
-| other_fields        | array of `StructuredField`  |        Ô£ô | Explicit unmapped/other bucket         |
+| schema_contract     | string                      |        ✓ | Always `"visit-grouped-canonical"`     |
+| document_id         | uuid                        |        ✓ | Convenience for debugging              |
+| processing_run_id   | uuid                        |        ✓ | Links to a specific processing attempt |
+| created_at          | ISO 8601 string             |        ✓ | Snapshot creation time                 |
+| medical_record_view | `MedicalRecordViewTemplate` |        ✓ | Deterministic panel template           |
+| fields              | array of `StructuredField`  |        ✓ | Non-visit-scoped fields                |
+| visits              | array of `VisitGroup`       |        ✓ | Visit-scoped deterministic grouping    |
+| other_fields        | array of `StructuredField`  |        ✓ | Explicit unmapped/other bucket         |
 
 ## D5. StructuredField (Authoritative)
 
@@ -1427,18 +1427,18 @@ A single extracted or edited data point with confidence and optional evidence.
 
 | Field          | Type                                                                                              | Required | Notes                                                                                |
 | -------------- | ------------------------------------------------------------------------------------------------- | -------: | ------------------------------------------------------------------------------------ |
-| field_id       | uuid                                                                                              |        Ô£ô | Stable identifier for this field instance                                            |
-| key            | string                                                                                            |        Ô£ô | Lowercase `snake_case`                                                               |
-| value          | string \| number \| boolean \| null                                                               |        Ô£ô | Dates stored as ISO strings                                                          |
-| value_type     | `"string"` \| `"number"` \| `"boolean"` \| `"date"` \| `"unknown"`                                |        Ô£ô | Explicit typing                                                                      |
-| scope          | `"document"` \| `"visit"`                                                                         |        Ô£ù | Contract taxonomy hint (canonical preferred). Backward-compatible optional metadata. |
-| section        | `"clinic"` \| `"patient"` \| `"owner"` \| `"visits"` \| `"notes"` \| `"other"` \| `"report_info"` |        Ô£ù | Contract section membership hint (canonical preferred).                              |
-| domain         | `"clinical"` \| `"administrative"` \| `"meta"` \| `"other"`                                       |        Ô£ù | Concept domain classification (contract metadata; not UI behavior).                  |
-| classification | `"medical_record"` \| `"other"`                                                                   |        Ô£ù | Explicit render taxonomy marker for deterministic consumers.                         |
-| confidence     | number (0ÔÇô1)                                                                                      |        Ô£ô | Attention signal only                                                                |
-| is_critical    | boolean                                                                                           |        Ô£ô | Derived: `key Ôêê CRITICAL_KEYS` (Appendix D7.4)                                       |
-| origin         | `"machine"` \| `"human"`                                                                          |        Ô£ô | Distinguishes machine output vs human edits                                          |
-| evidence       | `Evidence`                                                                                        |        Ô£ù | Optional; expected for machine output when available                                 |
+| field_id       | uuid                                                                                              |        ✓ | Stable identifier for this field instance                                            |
+| key            | string                                                                                            |        ✓ | Lowercase `snake_case`                                                               |
+| value          | string \| number \| boolean \| null                                                               |        ✓ | Dates stored as ISO strings                                                          |
+| value_type     | `"string"` \| `"number"` \| `"boolean"` \| `"date"` \| `"unknown"`                                |        ✓ | Explicit typing                                                                      |
+| scope          | `"document"` \| `"visit"`                                                                         |        ✗ | Contract taxonomy hint (canonical preferred). Backward-compatible optional metadata. |
+| section        | `"clinic"` \| `"patient"` \| `"owner"` \| `"visits"` \| `"notes"` \| `"other"` \| `"report_info"` |        ✗ | Contract section membership hint (canonical preferred).                              |
+| domain         | `"clinical"` \| `"administrative"` \| `"meta"` \| `"other"`                                       |        ✗ | Concept domain classification (contract metadata; not UI behavior).                  |
+| classification | `"medical_record"` \| `"other"`                                                                   |        ✗ | Explicit render taxonomy marker for deterministic consumers.                         |
+| confidence     | number (0–1)                                                                                      |        ✓ | Attention signal only                                                                |
+| is_critical    | boolean                                                                                           |        ✓ | Derived: `key ∈ CRITICAL_KEYS` (Appendix D7.4)                                       |
+| origin         | `"machine"` \| `"human"`                                                                          |        ✓ | Distinguishes machine output vs human edits                                          |
+| evidence       | `Evidence`                                                                                        |        ✗ | Optional; expected for machine output when available                                 |
 
 ## D6. Evidence (Approximate by Design)
 
@@ -1448,8 +1448,8 @@ A single extracted or edited data point with confidence and optional evidence.
 
 | Field   | Type    | Required | Notes                           |
 | ------- | ------- | -------: | ------------------------------- |
-| page    | integer |        Ô£ô | 1-based page index              |
-| snippet | string  |        Ô£ô | Short excerpt shown to the user |
+| page    | integer |        ✓ | 1-based page index              |
+| snippet | string  |        ✓ | Short excerpt shown to the user |
 
 ## D7. Semantics & Rules (Authoritative)
 
@@ -1471,7 +1471,7 @@ exposed or actionable in veterinarian-facing workflows.
 
 Derivation (authoritative):
 
-- `StructuredField.is_critical = (StructuredField.key Ôêê CRITICAL_KEYS)`
+- `StructuredField.is_critical = (StructuredField.key ∈ CRITICAL_KEYS)`
 
 Rules (technical, authoritative):
 
@@ -1583,14 +1583,14 @@ The canonical visit-grouped contract defines deterministic visit grouping for mu
 
 | Field               | Type                        | Required | Notes                                                                                                                           |
 | ------------------- | --------------------------- | -------: | ------------------------------------------------------------------------------------------------------------------------------- |
-| schema_contract     | string                      |        Ô£ô | Always `"visit-grouped-canonical"`                                                                                              |
-| document_id         | uuid                        |        Ô£ô | Convenience for debugging                                                                                                       |
-| processing_run_id   | uuid                        |        Ô£ô | Links to a specific processing attempt                                                                                          |
-| created_at          | ISO 8601 string             |        Ô£ô | Snapshot creation time                                                                                                          |
-| medical_record_view | `MedicalRecordViewTemplate` |        Ô£ô | Deterministic panel template for Medical Record MVP rendering (US-44); contract uses stable section ids (not localized labels). |
-| fields              | array of `StructuredField`  |        Ô£ô | Non-visit-scoped fields only                                                                                                    |
-| visits              | array of `VisitGroup`       |        Ô£ô | Deterministic grouping container for visit-scoped data                                                                          |
-| other_fields        | array of `StructuredField`  |        Ô£ô | Explicit unmapped/other bucket for deterministic rendering; FE MUST render ÔÇ£Otros campos detectadosÔÇØ only from this bucket.     |
+| schema_contract     | string                      |        ✓ | Always `"visit-grouped-canonical"`                                                                                              |
+| document_id         | uuid                        |        ✓ | Convenience for debugging                                                                                                       |
+| processing_run_id   | uuid                        |        ✓ | Links to a specific processing attempt                                                                                          |
+| created_at          | ISO 8601 string             |        ✓ | Snapshot creation time                                                                                                          |
+| medical_record_view | `MedicalRecordViewTemplate` |        ✓ | Deterministic panel template for Medical Record MVP rendering (US-44); contract uses stable section ids (not localized labels). |
+| fields              | array of `StructuredField`  |        ✓ | Non-visit-scoped fields only                                                                                                    |
+| visits              | array of `VisitGroup`       |        ✓ | Deterministic grouping container for visit-scoped data                                                                          |
+| other_fields        | array of `StructuredField`  |        ✓ | Explicit unmapped/other bucket for deterministic rendering; FE MUST render “Otros campos detectados” only from this bucket.     |
 
 ### D9.1.a Medical Record View Template / Field Slots (Normative, US-44)
 
@@ -1647,7 +1647,7 @@ Normative rendering rules:
 
 1. Frontend MUST render all `scope = "document"` slots from `medical_record_view.field_slots[]` in the section declared
    by the slot.
-2. If no resolved value exists for a required document slot in ready state, frontend MUST render placeholder `ÔÇö`.
+2. If no resolved value exists for a required document slot in ready state, frontend MUST render placeholder `—`.
 3. Frontend MUST NOT infer section membership or required fields from key presence; it MUST use `medical_record_view`.
 4. Alias resolution to canonical concept (for example `medical_record_number` -> `nhc`) MUST be resolved by
    producer/contract metadata before rendering; frontend MUST NOT guess.
@@ -1669,12 +1669,12 @@ Normative rendering rules:
 
 | Field            | Type                       |     Required | Notes                                                                             |
 | ---------------- | -------------------------- | -----------: | --------------------------------------------------------------------------------- |
-| visit_id         | uuid                       |            Ô£ô | Stable identifier for the visit group within this interpretation version          |
-| visit_date       | ISO 8601 date string       | Ô£ô (nullable) | Critical concept; may be `null` if unknown                                        |
-| admission_date   | ISO 8601 date string       |            Ô£ù | Optional                                                                          |
-| discharge_date   | ISO 8601 date string       |            Ô£ù | Optional                                                                          |
-| reason_for_visit | string                     |            Ô£ù | Optional                                                                          |
-| fields           | array of `StructuredField` |            Ô£ô | Visit-scoped structured fields (clinical); `StructuredField` is unchanged from D5 |
+| visit_id         | uuid                       |            ✓ | Stable identifier for the visit group within this interpretation version          |
+| visit_date       | ISO 8601 date string       | ✓ (nullable) | Critical concept; may be `null` if unknown                                        |
+| admission_date   | ISO 8601 date string       |            ✗ | Optional                                                                          |
+| discharge_date   | ISO 8601 date string       |            ✗ | Optional                                                                          |
+| reason_for_visit | string                     |            ✗ | Optional                                                                          |
+| fields           | array of `StructuredField` |            ✓ | Visit-scoped structured fields (clinical); `StructuredField` is unchanged from D5 |
 
 ### D9.3 Scoping Rules (Normative)
 
@@ -1683,7 +1683,7 @@ For `canonical contract`:
 1. Top-level `fields[]` MUST contain only non-visit-scoped keys (clinic/patient/owner/notes metadata and any future
    non-visit keys).
 2. Visit-scoped concepts MUST appear inside exactly one `visits[].fields[]` entry set, not in top-level `fields[]`.
-3. ÔÇ£Otros campos detectadosÔÇØ MUST be contract-driven through explicit `other_fields[]`; FE MUST NOT reclassify and MUST
+3. “Otros campos detectados” MUST be contract-driven through explicit `other_fields[]`; FE MUST NOT reclassify and MUST
    NOT source this section from `fields[]` or `visits[]`.
 4. Medical Record panel membership is contract metadata (`scope`, `section`, `domain`, `classification`) and not UI
    inference.
@@ -1736,7 +1736,7 @@ Owner address concept (normative):
 
 NHC (normative):
 
-- Preferred key is `nhc` (N├║mero de historial cl├¡nico), document-level, clinic section.
+- Preferred key is `nhc` (Número de historial clínico), document-level, clinic section.
 - `medical_record_number` aliases MUST map to `nhc`.
 - Deterministic taxonomy rule: producers MUST map both key variants to the same Medical Record concept (`NHC`) in
   contract metadata; frontend consumers MUST NOT infer this mapping heuristically.
@@ -1760,7 +1760,7 @@ Medical Record panel eligibility taxonomy (normative summary):
 - `Visitas`: visit metadata (`visit_date`, `admission_date`, `discharge_date`, `reason_for_visit`) + visit-scoped fields
   inside `visits[].fields[]`.
 - `Notas internas`: `notes`.
-- `Informaci├│n del informe`: `language` and equivalent report metadata.
+- `Información del informe`: `language` and equivalent report metadata.
 - `Otros campos detectados`: explicit contract bucket only (`other_fields[]`), never UI-side classification.
 
 Date normalization (canonical contract target):
@@ -1793,9 +1793,9 @@ Sufficient evidence boundary for assigned VisitGroup creation (US-45, determinis
 
 - Producer MAY create an assigned `VisitGroup` (`visit_id != "unassigned"`) only when a date token is normalizable
   to ISO (`YYYY-MM-DD`) and the same evidence includes
-  visit context (`visita|consulta|control|revisi├│n|seguimiento|ingreso|alta`) without non-visit context.
+  visit context (`visita|consulta|control|revisión|seguimiento|ingreso|alta`) without non-visit context.
 - Non-visit/administrative contexts (for example DOB/nacimiento, microchip/chip, invoice/factura,
-  report/informe/emisi├│n/documento date references) MUST NOT create assigned VisitGroups.
+  report/informe/emisión/documento date references) MUST NOT create assigned VisitGroups.
 - If a field evidence snippet contains ambiguous date tokens without sufficient visit context, that field MUST remain in
   `unassigned`.
 
@@ -1816,7 +1816,7 @@ Sufficient evidence boundary for assigned VisitGroup creation (US-45, determinis
 
 ---
 
-# Appendix E ÔÇö Minimal Libraries for PDF Text Extraction & Language Detection (Normative)
+# Appendix E — Minimal Libraries for PDF Text Extraction & Language Detection (Normative)
 
 > **Scope:** PDF extraction library choice (E1), language detection library (E2), dependency justification (E3).
 
@@ -1836,7 +1836,7 @@ Decision (Authoritative):
 
 Rationale:
 
-- Good text extraction quality for ÔÇ£digital textÔÇØ PDFs.
+- Good text extraction quality for “digital text” PDFs.
 - Fast and simple to integrate in an in-process worker.
 - Keeps the dependency surface small (single primary extractor).
 
