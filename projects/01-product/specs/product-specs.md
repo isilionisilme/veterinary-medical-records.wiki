@@ -1,8 +1,5 @@
 # Product Specifications
 
-Full product specifications preserved for reference. These documents contain the complete detail behind the
-condensed [product-design.md](product-design).
-
 | Document | Description |
 |----------|-------------|
 | [product-specs.md](product-specs) | Full product specifications index for this section; canonical entry point linking to complete product spec artifacts. |
