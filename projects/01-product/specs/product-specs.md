@@ -3,13 +3,13 @@
 <table>
 	<thead>
 		<tr>
-			<th width="25%">Document</th>
+			<th width="20%">Document</th>
 			<th>Description</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<td><a href="https://github.com/isilionisilme/veterinary-medical-records/wiki/product-specs">Product Specs</a></td>
+			<td><a href="product-design-full">Product Design Extended</a></td>
 			<td>Full product specifications index for this section; canonical entry point linking to complete product spec artifacts.</td>
 		</tr>
 		<tr>
