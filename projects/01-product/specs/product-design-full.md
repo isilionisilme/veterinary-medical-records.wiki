@@ -60,17 +60,10 @@ signals, critical concepts, and non-reversible changes policy, see the correspon
 
 ### Confidence Semantics (Stability, not Truth)
 
-- `candidate_confidence` is an extractor diagnostic
+- `candidate_confidence` is an extractor diagnostic for a local candidate in one run; it indicates extraction certainty,
+  not cross-document stability.
 
-### 4.1 Semantics
-
-Critical concepts:
-
-- are defined explicitly by product policy,
-- are not inferred dynamically by the system,
-- may evolve only through deliberate human review.
-
-The classification of a concept as “critical” is:
+### 4.2 Interaction with Structural Signals “critical” is:
 
 - intentional,
 - explicit,
