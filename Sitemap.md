@@ -1,7 +1,4 @@
 # Sitemap
-
-## PENDIENTES
-
 - [Home](Home)
 - [_Sidebar](_Sidebar)
 - [Sitemap](Sitemap)
