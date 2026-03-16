@@ -39,22 +39,7 @@ The two weakest dimensions:
 - **Dependencies & Reuse: 0.4** — 5 packages multiple major versions behind (0 CVEs)
 - **Code Quality: 2.5** — 7 HIGH findings: CC>25 functions, god component, prop drilling
 
-### Re-evaluated scores after full remediation
-
-A 12-PR remediation campaign (PRs #25–#36) followed by a code-verified re-evaluation of all 83 findings. Scores computed by deterministic penalty recalculation: `penalty = (C×2.0) + (H×1.0) + (M×0.5) + (L×0.2); score = max(0, 10 − penalty)`. Each finding verified against actual code at commit `e87fbbfa`.
-
-| Category | Audit-03 | Corrected | Resolved findings |
-|---|---:|---:|---|
-| Security | 9.1 | **10.0** | S-1(M), S-2(L), S-3(L) — all 3 resolved: `hmac.compare_digest()`, UUID path validation |
-| Build Health | 8.5 | **8.9** | B-4(L), B-6(L) resolved via dependency upgrades; B-1(M), B-2(L), B-3(L), B-5(L) remain |
-| Architecture | 6.6 | **9.3** | 9 of 11 resolved via route DI + type consolidation; A-2(M), A-5(L) remain |
-| Code Quality | 2.5 | **8.5** | Q-1..Q-7(7H) + Q-8..Q-11,Q-13,Q-15..Q-18(9M) resolved via CC refactors + WorkspaceContext + name extraction |
-| Dependencies | 0.4 | **10.0** | All 16 findings resolved — full upgrade sweep + D-16 `cn()` verified functional |
-| Dead Code | 8.1 | **9.4** | DC-1(M), DC-2..DC-5(4L) — shim + dead exports removed; DC-6..DC-8(3L) intentionally kept |
-| Observability | 8.4 | **9.0** | O-3..O-5 resolved; O-1(M) Prometheus + O-2(M) OpenTelemetry remain (infra decisions) |
-| Concurrency | 7.9 | **9.4** | C-1(H), C-2(M) — `asyncio.to_thread()` + async upload; C-3,C-4,C-5(3L) remain |
-| Lifecycle | 9.1 | **10.0** | L-1(M), L-2(L), L-3(L) — all 3 resolved |
-| **Overall** | **6.7** | **9.4** | **63 findings resolved** |
+A 12-PR remediation campaign (PRs #25–#36) then resolved 63 of 83 findings, eliminated all critical and high items, and established the baseline later verified by subsequent fresh audits.
 
 
 ### Remediation campaign
@@ -121,7 +106,7 @@ Targeted the remaining Code Quality findings via cyclomatic complexity reduction
 | C-4: Advisory TOCTOU | L | Low risk, documented |
 | C-5: Implicit single-instance | L | Deployment model constraint |
 
-> **Re-evaluated score: 9.4/10** (code-verified at commit `e87fbbfa`). Zero critical, zero high findings remain. 5M + 15L = 20 deliberate exclusions with documented rationale.
+> Outcome summary: 63 of 83 findings resolved, with 20 deliberate exclusions (5M + 15L) documented with rationale.
 
 ---
 
@@ -129,22 +114,7 @@ Targeted the remaining Code Quality findings via cyclomatic complexity reduction
 
 Audit-04 ran all 9 specialized workers against commit `337061f3` with stricter detection than previous cycles, finding **39 findings** (0 Critical, 0 High, 16 Medium, 23 Low), scoring **8.5/10**. The main weaknesses were visit scoping complexity (Code Quality), DRY opportunities in repository/config (Code Principles), and TOCTOU races in file operations (Concurrency).
 
-### Re-evaluated scores after targeted remediation
-
-A 4-PR remediation campaign (PRs #37–#40) followed by code-verified re-evaluation of all 39 findings at commit `2ace7d93`. Scoring: `penalty = (C×2.0) + (H×1.0) + (M×0.5) + (L×0.2); score = max(0, 10 − penalty)`.
-
-| Category | Audit-04 | Corrected | Resolved findings |
-|---|---:|---:|---|
-| Security | 10.0 | **10.0** | — (no findings) |
-| Build Health | 9.4 | **9.4** | — (3L remain: slowapi deprecations) |
-| Code Principles | 7.0 | **9.2** | CP-001(M), CP-002(M): row mapper helpers; CP-003(M), CP-004(M): config consolidation; CP-007(L): error code constants |
-| Code Quality | 6.5 | **8.7** | CQ-001(M), CQ-002(M): method decomposition; CQ-004(M): param reduction (7→5); CQ-005(M): nesting reduction; CQ-010(L): sentinel constant |
-| Dependencies | 8.2 | **8.2** | — (PDF libs deferred to next sweep) |
-| Dead Code | 9.4 | **9.4** | — (backward compat shims intentional) |
-| Observability | 9.5 | **9.5** | — (Prometheus requires infra decision) |
-| Concurrency | 7.6 | **9.6** | CC-001(M), CC-002(M), CC-003(M): TOCTOU → try-except; CC-004(M): atomic writes |
-| Lifecycle | 9.3 | **9.3** | — (SIGINT dev-only) |
-| **Overall** | **8.5** | **9.3** | **14 findings resolved** |
+A focused 4-PR remediation campaign (PRs #37–#40) then resolved 14 findings, primarily across Code Principles, Code Quality, and Concurrency, and this set was later validated by the fresh Audit-05 run.
 
 ### Remediation campaign (PRs #37–#40)
 
@@ -167,7 +137,7 @@ A 4-PR remediation campaign (PRs #37–#40) followed by code-verified re-evaluat
 
 **Remaining 25 findings (deliberate exclusions):** CQ-003 WorkspaceContext size (M), DEP-001/002 PDF lib versions (2M), OBS-001 Prometheus (M), plus 21 LOW items (deprecation warnings, minor DRY/quality, backward-compat shims, SQLite config, dev-only SIGINT). All documented with rationale in `codebase-audit-04.md`.
 
-> **Re-evaluated score: 9.3/10** (code-verified at commit `2ace7d93`). Zero critical, zero high. The +0.8 improvement over baseline was achieved with 4 focused PRs resolving 12 Medium and 2 Low findings across 3 categories.
+> Outcome summary: 14 findings resolved (12 Medium, 2 Low), with no critical or high findings introduced.
 
 ---
 
@@ -234,11 +204,11 @@ Audit-05 did not trigger a new remediation phase. Its purpose was to verify the 
 
 ### Audit-01 — Deep Automated Analysis
 
-9 specialized audit workers. **Baseline: 6.4/10** (3 critical, 8 high). A 7-track remediation campaign covering code quality, security, lifecycle, observability, and dependency CVEs resolved 17 findings. Zero critical findings remained. **Post-fix: 9.0/10.**
+9 specialized audit workers. Scored **6.4/10** (3 critical, 8 high). A 7-track remediation campaign then addressed code quality, security, lifecycle, observability, and dependency CVEs, resolving 17 findings and eliminating all critical items.
 
 ### Audit-02 — Stricter Re-evaluation & Targeted Fixes
 
-Stricter criteria applied, scoring **7.4/10**. Two targeted PRs resolved 5 findings (security headers, SIGTERM handler, debug gate, body limits, dead code shim). **Corrected: 8.0/10.**
+Stricter criteria applied, scoring **7.4/10**. Two targeted PRs then resolved 5 findings (security headers, SIGTERM handler, debug gate, body limits, dead code shim).
 
 ### Initial Maintainability Audit
 
