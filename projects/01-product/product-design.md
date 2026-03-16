@@ -22,7 +22,11 @@
 > - Visual design system → [specs/design-system.md](design-system)
 > - Architecture, persistence, and API contracts → [technical-design.md](technical-design)
 > - Implementation scope and sequencing → [implementation-plan.md](implementation-plan)
-
+> - Full product specification (all detail preserved) → [specs/product-design-full.md](product-design-full)
+>
+> **Document scope** — This summary is the starting point for team and
+> stakeholder alignment. The [full specification](product-design-full) is the
+> single source of truth; if the two documents diverge, the full version prevails.
 
 ---
 
@@ -147,18 +151,17 @@ signals for future improvement — but from the veterinarian's perspective, noth
 no explicit feedback, no responsibility for system-wide decisions.
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 flowchart LR
     S1["1. Upload doc"] --> S2["2. Review interpretation<br>+ confidence"]
     S2 --> S3["3. Correct locally"]
     S3 --> S4["4. Mark as reviewed"]
     S4 -.->|"lightweight signal"| SYS["System<br>learning"]
 
-    style S1 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style S2 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style S3 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style S4 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style SYS fill:#f8fafc,stroke:#cbd5e1,color:#475569
+    style S1 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style S2 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style S3 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style S4 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style SYS fill:#161b22,stroke:#30363d,color:#8b949e
 ```
 
 ### Confidence visibility
@@ -171,90 +174,6 @@ accessible via tooltips. The rule: confidence guides _where to look first_, not 
 >
 > **Visual design system** (CSS tokens, component primitives, accessibility rules) →
 > [specs/design-system.md](design-system)
-
----
-
-## 5b. Reviewer Experience (Future)
-
-This section describes the governance workflow from the reviewer's perspective — what they see and do, and how
-system-level meaning evolves under human oversight. The reviewer never touches individual documents; they work
-with **aggregated patterns** surfaced by the system.
-
-> This role is not implemented in the MVP. Structural signals are stored during MVP but reserved for this
-> future workflow (see [Safety in MVP](#safety-in-mvp)).
-
-### Step 1 — Dashboard of aggregated candidates
-
-The reviewer opens a dashboard showing **candidates** — mappings or field evolution proposals grouped by pattern,
-context, and accumulated evidence. Each candidate includes representative examples, consistency metrics, and an
-impact classification (e.g. clinical, financial, structural). The reviewer never sees raw corrections; they see
-distilled patterns that have crossed the system's evidence threshold.
-
-### Step 2 — Evaluate evidence and impact
-
-For each candidate, the reviewer inspects:
-
-- **Evidence summary** — how many corrections, across how many documents, clinics, and time periods.
-- **Consistency metrics** — how uniform the pattern is (a 95 % consistency across 200 documents is stronger than
-  100 % across 5).
-- **Impact classification** — the system categorizes the candidate by sensitivity (clinical data, financial data,
-  structural change). Higher-impact candidates require stricter thresholds and cannot be auto-promoted.
-
-### Step 3 — Decide: approve, reject, or adjust
-
-The reviewer makes one of three choices:
-
-- **Approve** — the change takes effect **prospectively** (past documents are never rewritten). For a
-  **mapping candidate**, the default mapping rule for that context is updated — future documents matching the
-  same context will use the approved mapping. For a **field proposal**, a new field is added to the Global
-  Schema (see Step 4).
-- **Reject** — the candidate is dismissed. The system stops accumulating evidence for that specific pattern.
-- **Adjust** — the reviewer modifies naming, placement, or classification before approving (common for field
-  proposals where veterinarians created the value but not the taxonomy).
-
-> **Example:** Across many Spanish-language medical records from a clinic, veterinarians consistently reclassify
-> a value the system extracts as "symptom" into the "confirmed diagnosis" field. The system presents this as a
-> mapping candidate with clinical impact (therefore **critical**). The reviewer evaluates the evidence and
-> approves — from that point on, future documents matching the same context (Spanish-language records from that
-> clinic) will map that value to "confirmed diagnosis" by default. Past documents remain unchanged.
-
-### Step 4 — Field proposals
-
-When veterinarians consistently create values for fields that do not exist in the Global Schema, the system
-captures these as **field proposals**. Field proposals always require reviewer approval — the reviewer decides
-naming, placement, and classification. Approved fields enter the Global Schema with a neutral policy state
-and begin accumulating their own confidence from that point forward.
-
-### Step 5 — Extraction performance monitoring
-
-The reviewer uses aggregated correction and confidence data to observe which extraction strategies perform well
-and which need attention. The system surfaces per-mapping accept/edit ratios and confidence trends. This
-visibility is **diagnostic only** — it informs human prioritization but never triggers automatic changes.
-
-```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
-flowchart LR
-    R1["1. Review<br>candidates"] --> R2["2. Evaluate<br>evidence"]
-    R2 --> R3["3. Approve /<br>reject / adjust"]
-    R3 --> R4["4. Field<br>proposals"]
-    R4 --> R5["5. Monitor<br>performance"]
-    R3 -.->|"prospective update"| GS["Global<br>Schema"]
-
-    style R1 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style R2 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style R3 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style R4 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style R5 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style GS fill:#f8fafc,stroke:#cbd5e1,color:#475569
-```
-
-### Separation of responsibilities
-
-- **Veterinarians** — resolve individual documents, correct and validate locally, never manage system behavior.
-- **Reviewers** — oversee system-level meaning, review aggregated patterns, never participate in document workflows.
-
-This separation is intentional, asymmetric, and non-negotiable. No user is responsible for both document resolution
-and system governance within the same workflow.
 
 ---
 
@@ -271,8 +190,9 @@ Confidence is a **signal about interpretation stability**, not a decision or a t
 - There are two distinct confidence concepts: **extraction confidence** (how certain the system is about one
   interpretation in one run) and **mapping confidence** (how stable a mapping appears across similar situations over
   time). They serve different purposes and must not be conflated.
-- Confidence does not belong to a field in the abstract. It is assigned to a **mapping observed in context**
-  (see §7 definition). The same field may carry different confidence in different contexts.
+- Confidence does not belong to a field in the abstract. It is assigned to a **mapping observed in context** —
+  where context may include document type, language, country, clinic, or other relevant signals. The same field
+  may carry different confidence in different contexts.
 - All confidence-based effects are soft, gradual, and fully reversible. If patterns change or are invalidated,
   confidence adjusts accordingly and recommendations disappear — without rewriting past decisions.
 
@@ -283,7 +203,7 @@ Confidence is a **signal about interpretation stability**, not a decision or a t
 At product level, the goal is simple: turn one document's interpretation into something clinicians can review quickly
 and the system can understand consistently over time.
 
-- **Field:** a semantic unit of information (e.g. diagnosis, medication name, treatment date). A field may exist
+- **Field:** a semantic unit of information (e.g. diagnosis, medication name, invoice total). A field may exist
   in the Local Schema (detected in one document), in the Global Schema (standardized), or in both.
 - **Local Schema:** the structured interpretation for one document — the set of fields detected in that specific
   run, with their values, evidence, and confidence.
@@ -292,16 +212,12 @@ and the system can understand consistently over time.
   fields. Over time, accumulated evidence and governance decisions may incorporate new fields or retire existing
   ones — but every change to the Global Schema follows governance rules, never emerges automatically.
 - **Mapping:** the contextual relationship between a field detected in a document and a standardized field in the
-  shared vocabulary. A mapping is always scoped to a **context** (see below). Mapping is what allows the system
-  to generalize safely across documents and contexts.
-- **Context:** the combination of observable conditions under which a document is processed — such as document
-  type, language, country, and clinic. Context determines which mappings and confidence values apply. The same
-  field may carry different confidence or map differently depending on context.
+  shared vocabulary. The context may include language, document type, clinic, country, or other relevant signals.
+  Mapping is what allows the system to generalize safely across documents and contexts.
 
 This section explains the meaning of the model, not its storage shape, API contract, or learning mechanics.
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 flowchart LR
     subgraph "Per document/run"
         LS["Local Schema<br>document interpretation"]
@@ -315,10 +231,10 @@ flowchart LR
     VET["Veterinarian<br>review and corrections"] -.->|"learning signal"| CAL["Gradual product<br>learning"]
     CAL -.->|"improves consistency<br>over time"| GS
 
-    style LS fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style GS fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style VET fill:#f8fafc,stroke:#94a3b8,color:#1f2937
-    style CAL fill:#f8fafc,stroke:#94a3b8,color:#1f2937
+    style LS fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style GS fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style VET fill:#2d333b,stroke:#30363d,color:#e6edf3
+    style CAL fill:#2d333b,stroke:#30363d,color:#e6edf3
 ```
 
 ### Visit interpretation in MVP
@@ -331,8 +247,9 @@ flowchart LR
 - MVP excludes cross-document deduplication and longitudinal visit tracking.
 - Review completion is **document-level**: **Mark as reviewed** applies to the full document including all visits.
 
-> Specification-level detail (canonical field inventory, panel semantics) is in Appendix A and Appendix B below.
-> Technical contracts and implementation mechanics remain in [technical-design.md](technical-design).
+> **Specification-level detail** (canonical field inventory, learning mechanics, policy states, panel semantics,
+> and historical schema reference) is preserved in [specs/product-design-full.md](product-design-full). Technical
+> contracts and implementation mechanics remain in [technical-design.md](technical-design).
 
 ---
 
@@ -461,22 +378,39 @@ but not burdened, and the system evolves safely and consistently.
 
 ### Separation of responsibilities
 
-See [§5b Reviewer Experience](#5b-reviewer-experience-future) for the full role definition and workflow.
-In summary: veterinarians resolve individual documents; reviewers govern system-level meaning. The two roles
-never overlap within the same workflow.
+- **Veterinarians** — resolve individual documents, correct and validate locally, never manage system behavior.
+- **Reviewers** — oversee system-level meaning, review aggregated patterns, never participate in document workflows.
+
+This separation is intentional, asymmetric, and non-negotiable. No user is responsible for both document resolution
+and system governance within the same workflow.
 
 ### Reviewer workflow (illustrative example)
 
-The full reviewer workflow is described in [§5b](#5b-reviewer-experience-future). The following example
-illustrates how governance works in practice.
+The reviewer does not inspect individual corrections. They review **aggregated candidates** — mappings or evolution
+proposals grouped by pattern and context, backed by accumulated evidence.
 
-Example: across a large number of Spanish-language medical records from a specific clinic, veterinarians
-consistently reclassify a value the system extracts as "symptom" into the standardized "confirmed diagnosis"
-field. The system aggregates these corrections, calculates consistency, and presents the pattern as a
-candidate — including representative examples, consistency metrics, and an impact classification (in this case:
-clinical, therefore **critical**). Because the impact is critical, the system does not auto-promote. The
-reviewer evaluates the evidence and decides: approve, reject, or adjust. That decision updates the Global
-Schema prospectively — past documents are never rewritten.
+Example: across a large number of Spanish-language invoices from a specific clinic, veterinarians consistently
+correct a recurring extracted value so that it maps to a standardized financial field. The system aggregates
+these corrections, calculates consistency, and presents the pattern as a candidate — including representative
+examples, consistency metrics, and an impact classification (in this case: financial, therefore **critical**).
+Because the impact is critical, the system does not auto-promote. The reviewer evaluates the evidence and decides:
+approve, reject, or adjust. That decision updates the Global Schema prospectively — past documents are never
+rewritten.
+
+### Field proposals
+
+When veterinarians consistently create values for fields that do not exist in the Global Schema, the system
+captures these as field proposals. Field proposals always require reviewer approval — the reviewer decides
+naming, placement, and classification. Approved fields are added to the Global Schema with a neutral policy
+state and begin accumulating their own confidence from that point forward.
+
+### Extraction performance visibility
+
+Beyond approving or rejecting candidates, the reviewer uses aggregated correction and confidence data to
+observe which extraction strategies perform well and which need attention. The system surfaces per-mapping
+accept/edit ratios and confidence trends. This visibility is diagnostic only — it informs human
+prioritization but never triggers automatic system changes. Extraction improvements are always deliberate
+engineering actions.
 
 ---
 
@@ -529,95 +463,7 @@ to retract automation scope, never to suppress the signal.
 ## 11. Final Rule
 
 This document defines **product meaning**. It does not prescribe implementation, UI layout, or technical
-contracts.
-
----
-
-## Appendix A — Global Schema (Canonical Field List — Medical Record MVP)
-
-Purpose: define the canonical contract-aligned field universe for the Medical Record panel.
-
-### Document-level sections (top-level fields)
-
-**A) Centro Veterinario**
-
-- `clinic_name` (string)
-- `clinic_address` (string)
-- `vet_name` (string)
-- `nhc` (string; canonical NHC concept)
-
-**B) Paciente**
-
-- `pet_name` (string)
-- `species` (string)
-- `breed` (string)
-- `sex` (string)
-- `age` (string)
-- `dob` (date)
-- `microchip_id` (string)
-- `weight` (string)
-- `reproductive_status` (string)
-
-**C) Propietario**
-
-- `owner_name` (string)
-- `owner_address` (string; real address concept)
-
-**D) Notas internas**
-
-- `notes` (string)
-
-**E) Información del informe**
-
-- `language` (string)
-
-### Visit-level fields
-
-- Visit-level clinical data is canonical in `canonical contract` under `visits[]` and `visits[].fields[]` (see Appendix
-  D9 in [technical-design.md](technical-design)).
-- Visit fields are not part of the document-level top-level list above.
-
-### Panel boundary (Medical Record MVP)
-
-- Non-clinical claim concepts are not part of this canonical panel field-set by definition.
-- Classification and taxonomy boundaries are defined by contract metadata in
-  [technical-design.md](technical-design), not by frontend denylists.
-
-### Product compatibility rule
-
-- `age` and `dob` may coexist; any derived display behavior is defined by UX and does not imply new extraction
-  requirements.
-
-### CRITICAL_KEYS (Authoritative, closed set)
-
-Historical continuity note: Appendix D7.4 keeps the same closed CRITICAL_KEYS set defined in the historical Global
-Schema. For Medical Record canonical contract critical/taxonomy semantics, the normative authority is
-[technical-design.md](technical-design) Appendix D9.
-
----
-
-## Appendix B — Medical Record MVP Panel Semantics (US-44)
-
-- The `Extracted Data / Informe` panel is a **clinical Medical Record view**.
-- The panel renders a **contract-defined Medical Record field-set and taxonomy** (document-level, visit-level, and
-  explicit other/unmapped bucket).
-- In `canonical contract`, required document-level panel fields (including missing-value slots) are defined by the
-  Technical contract template (`medical_record_view.field_slots[]`, Appendix D9).
-- Non-clinical claim concepts are out of scope for this panel and must not be rendered here.
-- Panel section order is fixed: `Centro Veterinario` → `Paciente` → `Propietario` → `Visitas` → `Notas internas` →
-  `Otros campos detectados` → `Información del informe`.
-- Labels/copy and empty-states for this panel are defined in [ux-design.md](ux-design).
-- `owner_id` is not part of Medical Record panel semantics; owner address is represented by `owner_address`.
-- NHC is part of `Centro Veterinario` panel semantics and must render with label `NHC` and tooltip
-  `Número de historial clínico`.
-- Product compatibility for age and birth date: both `age` and `dob` may coexist; any derived display behavior is
-  UX-defined and does not imply new extraction requirements.
-
-### Authority / cross-doc
-
-- [product-design.md](product-design) defines panel meaning and scope (clinical Medical Record view).
-- [ux-design.md](ux-design) defines layout, labels, and empty states.
-- [technical-design.md](technical-design) defines canonical payload contracts (`schema_contract` visit-grouped),
-  field taxonomy, and explicit `other/unmapped` contract bucket.
+contracts. Where this summary and the [full specification](product-design-full) diverge, the full version
+prevails.
 
 

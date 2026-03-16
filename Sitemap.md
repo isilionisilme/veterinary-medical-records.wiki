@@ -1,13 +1,19 @@
 # Sitemap
+
+## PENDIENTES
+
+- quality-audit-history.md
+
+
 - [Home](Home)
 - [_Sidebar](_Sidebar)
 - [Sitemap](Sitemap)
 - **projects/**
   - **01-product/**
     - [product-design](product-design)
-    - [user-guide](user-guide)
     - **specs/**
       - [product-specs](product-specs)
+      - [product-design-full](product-design-full)
       - [ux-design](ux-design)
       - [design-system](design-system)
   - **02-tech/**
@@ -31,11 +37,11 @@
       - [ADR-ci-single-python-version](ADR-ci-single-python-version)
     - **specs/**
       - [tech-specs](tech-specs)
-      - [technical-design-appendices](technical-design-appendices)
+      - [technical-design-full](technical-design-full)
       - [backend-implementation](backend-implementation)
       - [frontend-implementation](frontend-implementation)
   - **03-ops/**
-    - [Manual-QA-Regression-Checklist](Manual-QA-Regression-Checklist)
+    - [manual-qa-regression-checklist](manual-qa-regression-checklist)
     - [plan-e2e-test-coverage](plan-e2e-test-coverage)
     - [architecture-audit-process](architecture-audit-process)
   - **04-delivery/**
@@ -51,6 +57,3 @@
     - [way-of-working](way-of-working)
     - [coding-standards](coding-standards)
     - [documentation-guidelines](documentation-guidelines)
-- **onboarding/**
-  - [Onboarding Index](onboarding-index)
-  - [Staff Engineer Guide](staff-engineer-guide)

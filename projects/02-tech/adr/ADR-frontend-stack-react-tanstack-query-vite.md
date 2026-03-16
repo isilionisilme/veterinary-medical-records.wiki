@@ -1,5 +1,10 @@
 # ADR-frontend-stack-react-tanstack-query-vite: Frontend Stack (React + TanStack Query + Vite)
 
+## Status
+
+- Accepted
+- Date: 2026-03-11
+
 ## Context
 
 The evaluator-facing UI requires a responsive review workflow with frequent data refreshes (document list, detail,

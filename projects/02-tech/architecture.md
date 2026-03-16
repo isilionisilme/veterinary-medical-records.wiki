@@ -21,7 +21,6 @@ The system has a single external actor (the veterinarian/evaluator) and two
 internal persistence boundaries.
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 graph LR
     User(("Veterinarian /<br/>Evaluator"))
     subgraph System["Veterinary Medical Records"]
@@ -35,12 +34,12 @@ graph LR
     end
     User -->|HTTP| FE
 
-    style User fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style FE fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style BE fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style DB fill:#ffffff,stroke:#cbd5e1,color:#1f2937
-    style FS fill:#ffffff,stroke:#cbd5e1,color:#1f2937
-    style System fill:#f8fafc,stroke:#cbd5e1,color:#475569
+    style User fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style FE fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style BE fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style DB fill:#161b22,stroke:#30363d,color:#e6edf3
+    style FS fill:#161b22,stroke:#30363d,color:#e6edf3
+    style System fill:#161b22,stroke:#30363d,color:#8b949e
 ```
 
 There are no external integrations, message queues, or third-party services.
@@ -51,7 +50,6 @@ The system is fully self-contained by design
 ## System diagram
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 graph TB
     subgraph "Frontend — React SPA"
         UI["AppWorkspace"]
@@ -81,17 +79,6 @@ graph TB
 
     API -- "REST /api/*" --> Routes
     Services --> Extraction
-
-    style UI fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style API fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style Routes fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style Services fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style Ports fill:#ffffff,stroke:#cbd5e1,color:#1f2937
-    style SQLite fill:#ffffff,stroke:#cbd5e1,color:#1f2937
-    style Storage fill:#ffffff,stroke:#cbd5e1,color:#1f2937
-    style Extraction fill:#f8fafc,stroke:#94a3b8,color:#1f2937
-    style Interpretation fill:#f8fafc,stroke:#94a3b8,color:#1f2937
-    style Confidence fill:#f8fafc,stroke:#94a3b8,color:#1f2937
 ```
 
 ## Key architectural decisions
@@ -108,7 +95,6 @@ graph TB
 The modular monolith implements a subset of a larger logical architecture designed for a production veterinary claims system. The full design includes 10 components organised around an event-driven backbone:
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 graph TB
     subgraph ExerciseScope["Exercise Scope — Modular Monolith"]
         API["1. Claim API /<br/>Orchestrator"]
@@ -137,17 +123,17 @@ graph TB
     UI -->|"Publish decision feedback"| FB
     FB -->|"Publish quality & outcome metrics"| AN
 
-    style ExerciseScope fill:#f8fafc,stroke:#4f6df5,color:#1f2937,stroke-width:2px
-    style API fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style SM fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style EB fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style ING fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style EXT fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style UI fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style POL fill:#ffffff,stroke:#cbd5e1,color:#1f2937
-    style RAG fill:#ffffff,stroke:#cbd5e1,color:#1f2937
-    style FB fill:#ffffff,stroke:#cbd5e1,color:#1f2937
-    style AN fill:#ffffff,stroke:#cbd5e1,color:#1f2937
+    style ExerciseScope fill:#161b22,stroke:#da3633,color:#e6edf3,stroke-width:2px
+    style API fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style SM fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style EB fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style ING fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style EXT fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style UI fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style POL fill:#2d333b,stroke:#30363d,color:#8b949e
+    style RAG fill:#2d333b,stroke:#30363d,color:#8b949e
+    style FB fill:#2d333b,stroke:#30363d,color:#8b949e
+    style AN fill:#2d333b,stroke:#30363d,color:#8b949e
 ```
 
 Components inside the red boundary (1-5, 8) are implemented in the exercise as modules within the monolith. Components outside (6, 7, 9, 10) represent the production evolution — policy engine, RAG-assisted reasoning, feedback loop, and analytics pipelines. The modular monolith preserves module boundaries that map directly to these future services, making the transition incremental rather than a rewrite.
@@ -186,7 +172,6 @@ The backend follows a hexagonal (ports-and-adapters) architecture. Dependencies
 point inward — outer layers depend on inner layers, never the reverse.
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 graph TB
     subgraph API["api/ — Inbound adapters"]
         R1["routes_documents"]
@@ -230,11 +215,11 @@ graph TB
     SQL1 & SQL2 & SQL3 --> DB
     FSIMPL --> FS
 
-    style API fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style APP fill:#eef4ff,stroke:#4f6df5,color:#1f2937
-    style DOMAIN fill:#f8fafc,stroke:#4f6df5,color:#1f2937
-    style PORTS fill:#ffffff,stroke:#cbd5e1,color:#1f2937
-    style INFRA fill:#f8fafc,stroke:#94a3b8,color:#1f2937
+    style API fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style APP fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style DOMAIN fill:#161b22,stroke:#6d5dfc,color:#e6edf3
+    style PORTS fill:#161b22,stroke:#30363d,color:#e6edf3
+    style INFRA fill:#2d333b,stroke:#30363d,color:#e6edf3
 ```
 
 <!-- Sources: backend/app/ directory structure -->

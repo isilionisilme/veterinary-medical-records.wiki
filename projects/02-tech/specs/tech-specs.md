@@ -5,6 +5,6 @@ behind the condensed [technical-design.md](technical-design).
 
 | Document | Description |
 |----------|-------------|
-| [technical-design-appendices.md](technical-design-appendices) | Normative appendices A–E — contracts, state models, API endpoint map, structured interpretation schema, library justifications. |
+| [technical-design-full.md](technical-design-full) | Complete technical design (2,660 lines) — domain model, processing pipeline, structured interpretation schema, confidence contract, API surface, appendices. |
 | [backend-implementation.md](backend-implementation) | Backend implementation spec — module structure, repository pattern, processing pipeline, error handling. |
 | [frontend-implementation.md](frontend-implementation) | Frontend implementation spec — component hierarchy, state management, query layer, rendering contracts. |

@@ -1,5 +1,10 @@
 # ADR-re-accretion-prevention-governance: Re-accretion Prevention Governance
 
+## Status
+
+- Accepted
+- Date: 2026-03-11
+
 ## Context
 
 The architecture review from 2026-03-09 identified a repeatable regression

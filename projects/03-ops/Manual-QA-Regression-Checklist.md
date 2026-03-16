@@ -1,7 +1,8 @@
 ---
 
-# Purpose
-user-centered manual regression checklist grouped by shared environment to minimize context switching between test cases.
+# Manual QA Regression Checklist
+
+Purpose: user-centered manual regression checklist grouped by shared environment to minimize context switching between test cases.
 
 ## Environment Blocks
 

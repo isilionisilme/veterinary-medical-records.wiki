@@ -1,5 +1,10 @@
 # ADR-bootstrap-schema-no-migrations: Bootstrap Schema without Migration Tooling
 
+## Status
+
+- Accepted
+- Date: 2026-03-15
+
 ## Context
 
 The persistence layer creates tables via declarative DDL executed at application startup. As a portfolio-scope project with a stable schema, the question is whether to introduce a migration framework (Alembic, yoyo-migrations) for schema versioning.

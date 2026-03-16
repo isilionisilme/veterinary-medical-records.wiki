@@ -1,25 +1,12 @@
 # Veterinary Medical Records Wiki
+
 This wiki contains curated project documentation for technical evaluation.
-
-## Evaluator Reading Path
-
-| Evaluation axis | Recommended path |
-|---|---|
-| **First steps** | [Deployment](deployment) → [User Guide](user-guide) |
-| **Architecture & design** | [Architecture](architecture) → [Technical Design](technical-design) → [ADRs](adr-index) |
-| **Key documentation** | [Product Design](product-design) → [Event Architecture](event-architecture) → [Extraction Quality](extraction-quality) |
-| **Iterative & incremental approach** | [Implementation Plan](implementation-plan) → [Implementation History](implementation-history) → [Quality Audit History](quality-audit-history) → [Future Improvements](future-improvements) |
-| **Post mortem** | [Post Mortem](post-mortem) |
-| **Additional reading** | [Staff Engineer Guide](staff-engineer-guide) — 15/30/45 min reading paths |
-
----
 
 ## Project Documentation
 
 ### 01 Product
 
 - [Product Design](product-design) — vision, strategy, human-in-the-loop philosophy, conceptual model
-- [User Guide](user-guide) — what the app does and how to try it
 - [Product Specifications](product-specs) — full product design, UX design, design system
 
 ### 02 Tech
@@ -29,13 +16,12 @@ This wiki contains curated project documentation for technical evaluation.
 - [Extraction Quality](extraction-quality) — quality metrics, confidence calibration, error taxonomy
 - [Event Architecture](event-architecture) — async processing, event bus, state machine
 - [Deployment](deployment) — Docker Compose, environment config, health checks
-- [API Reference ↗](http://localhost:8000/docs) — interactive Swagger UI (requires running backend)
 - [Architecture Decision Records](adr-index) — 11 ADRs covering key technical choices
 - [Tech Specifications](tech-specs) — full technical design, backend & frontend implementation
 
 ### 03 Ops
 
-- [Manual QA Regression Checklist](Manual-QA-Regression-Checklist) — structured manual testing protocol
+- [Manual QA Regression Checklist](manual-qa-regression-checklist) — structured manual testing protocol
 - [Plan E2E Test Coverage](plan-e2e-test-coverage) — Playwright test strategy and coverage goals
 - [Architecture Audit Process](architecture-audit-process) — systematic quality evaluation methodology
 

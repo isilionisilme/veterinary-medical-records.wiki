@@ -1,5 +1,10 @@
 # ADR-ci-single-python-version: Single Python Version CI (No Matrix)
 
+## Status
+
+- Accepted
+- Date: 2026-03-15
+
 ## Context
 
 CI pipelines can test against multiple Python versions (matrix strategy) or pin to a single version matching the Docker runtime. The project also considered PR deploy previews for visual feedback.

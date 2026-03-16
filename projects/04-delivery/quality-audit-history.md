@@ -4,30 +4,61 @@ The codebase has undergone multiple audit cycles throughout development — from
 
 ## Executive Summary
 
-The project follows a continuous **audit → remediate → verify** cycle. The latest full audit is **Audit-05: 9.3/10**, run fresh against the remediated codebase at commit `2ace7d93`, with zero critical or high findings remaining.
+The project follows a continuous **audit → remediate → verify** cycle. Zero critical or high findings remain; current score **9.4/10** after Audit-03 full remediation (PRs #25–#36) and code-verified re-evaluation.
 
-This page now shows the direct score produced by each audit cycle in the main evolution table. Remediation campaigns, deterministic re-evaluations, and post-audit corrections remain documented inside the corresponding per-audit sections below.
+```mermaid
+flowchart TB
+    subgraph "Audit-01 & Audit-02"
+        direction LR
+        A01["Audit-01\nBaseline\n**6.4**/10"]
+        A01R["Audit-01\nPost-fix\n**9.0**/10"]
+        A02["Audit-02\nStricter criteria\n**7.4**/10"]
+        A02C["Audit-02\nCorrected\n**8.0**/10"]
+    end
 
-Five audit cycles using 9-category automated analysis (security, build, architecture, quality, dependencies, dead code, observability, concurrency, lifecycle), plus 12-Factor compliance assessment and post-implementation architectural review, progressively raised the engineering baseline.
+    subgraph "Audit-03 & closure"
+        direction LR
+        A03["Audit-03\nClean-slate\n**6.7**/10"]
+        A03C["Audit-03\nRe-eval\n**9.4**/10"]
+        DONE["✅ Zero critical\nZero HIGH"]
+    end
+
+    A01 -->|"7-track\nremediation"| A01R
+    A01R -->|"Stricter\ncriteria"| A02
+    A02 -->|"Targeted\nfixes"| A02C
+    A02C -->|"Clean-slate\nre-eval"| A03
+    A03 -->|"12 PRs\n63 findings"| A03C
+    A03C -->|"Cycle\nclosed"| DONE
+
+    style A01 fill:#c0392b,color:#fff
+    style A01R fill:#27ae60,color:#fff
+    style A02 fill:#e67e22,color:#fff
+    style A02C fill:#2ecc71,color:#fff
+    style A03 fill:#e67e22,color:#fff
+    style A03C fill:#27ae60,color:#fff
+    style DONE fill:#1abc9c,color:#fff
+```
+
+Three audit cycles using 9-category automated analysis (security, build, architecture, quality, dependencies, dead code, observability, concurrency, lifecycle), plus 12-Factor compliance assessment and post-implementation architectural review. Each cycle raised the bar.
 
 ---
 
 ## Score Evolution
 
-| Category | Audit-01 | Audit-02 | Audit-03 | Audit-04 | Audit-05 |
-|---|:-:|:-:|:-:|:-:|:-:|
-| Security | 3.5 | 5.8 | 9.1 | 10.0 | **10.0** |
-| Build & CI | 7.5 | 5.6 | 8.5 | 9.4 | **9.4** |
-| Architecture & Design | 7.5 | 9.0 | 6.6 | 7.0 | **9.0** |
-| Code Quality | 5.5 | 9.0 | 2.5 | 6.5 | **9.0** |
-| Dependencies | 8.0 | 6.9 | 0.4 | 8.2 | **8.8** |
-| Dead Code | 9.0 | 7.8 | 8.1 | 9.4 | **9.3** |
-| Observability | 3.0 | 6.8 | 8.4 | 9.5 | **9.3** |
-| Concurrency | 9.5 | 8.4 | 7.9 | 7.6 | **9.6** |
-| Lifecycle | 4.5 | 7.6 | 9.1 | 9.3 | **9.6** |
-| **Overall** | **~6.4** | **7.4** | **6.7** | **8.5** | **9.3** |
+| Category | Audit-01 baseline | Audit-01 corrected | Audit-02 | Audit-02 corrected | Audit-03 | Audit-03 corrected |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| Security | 3.5 | 7.5 | 5.8 | 7.8 | 9.1 | **10.0** |
+| Build & CI | 7.5 | 9.5 | 5.6 | 5.6 | 8.5 | **8.9** |
+| Architecture & Design | 7.5 | 9.0 | 9.0 | 9.0 | 6.6 | **9.3** |
+| Code Quality | 5.5 | 8.5 | 9.0 | 9.0 | 2.5 | **8.5** |
+| Dependencies | 8.0 | 9.8 | 6.9 | 6.9 | 0.4 | **10.0** |
+| Dead Code | 9.0 | 10.0 | 7.8 | 8.3 | 8.1 | **9.4** |
+| Observability | 3.0 | 7.5 | 6.8 | 6.8 | 8.4 | **9.0** |
+| Concurrency | 9.5 | 9.5 | 8.4 | 8.4 | 7.9 | **9.4** |
+| Lifecycle | 4.5 | 9.5 | 7.6 | 8.1 | 9.1 | **10.0** |
+| **Overall** | **~6.4** | **~9.0** | **7.4** | **8.0** | **6.7** | **9.4** |
 
-> "Architecture & Design" merges the former "Code Principles" (Audit-01/02/04) and "Architecture" (Audit-03) categories — same concerns (ln-623 worker), renamed between cycles. Scores shown here are the direct audit outputs for each cycle; remediation-adjusted details remain documented in the per-audit sections below.
+> "Architecture & Design" merges the former "Code Principles" (Audit-01/02) and "Architecture" (Audit-03) categories — same concerns, renamed between cycles. Audit-02 applied stricter criteria than Audit-01; categories that appear to regress reflect expanded scope, not quality regression. Corrected column reflects code-verified re-evaluation (finding-by-finding verification against actual codebase at commit `e87fbbfa`).
 
 ---
 
@@ -39,7 +70,22 @@ The two weakest dimensions:
 - **Dependencies & Reuse: 0.4** — 5 packages multiple major versions behind (0 CVEs)
 - **Code Quality: 2.5** — 7 HIGH findings: CC>25 functions, god component, prop drilling
 
-A 12-PR remediation campaign (PRs #25–#36) then resolved 63 of 83 findings, eliminated all critical and high items, and established the baseline later verified by subsequent fresh audits.
+### Re-evaluated scores after full remediation
+
+A 12-PR remediation campaign (PRs #25–#36) followed by a code-verified re-evaluation of all 83 findings. Scores computed by deterministic penalty recalculation: `penalty = (C×2.0) + (H×1.0) + (M×0.5) + (L×0.2); score = max(0, 10 − penalty)`. Each finding verified against actual code at commit `e87fbbfa`.
+
+| Category | Audit-03 | Corrected | Resolved findings |
+|---|---:|---:|---|
+| Security | 9.1 | **10.0** | S-1(M), S-2(L), S-3(L) — all 3 resolved: `hmac.compare_digest()`, UUID path validation |
+| Build Health | 8.5 | **8.9** | B-4(L), B-6(L) resolved via dependency upgrades; B-1(M), B-2(L), B-3(L), B-5(L) remain |
+| Architecture | 6.6 | **9.3** | 9 of 11 resolved via route DI + type consolidation; A-2(M), A-5(L) remain |
+| Code Quality | 2.5 | **8.5** | Q-1..Q-7(7H) + Q-8..Q-11,Q-13,Q-15..Q-18(9M) resolved via CC refactors + WorkspaceContext + name extraction |
+| Dependencies | 0.4 | **10.0** | All 16 findings resolved — full upgrade sweep + D-16 `cn()` verified functional |
+| Dead Code | 8.1 | **9.4** | DC-1(M), DC-2..DC-5(4L) — shim + dead exports removed; DC-6..DC-8(3L) intentionally kept |
+| Observability | 8.4 | **9.0** | O-3..O-5 resolved; O-1(M) Prometheus + O-2(M) OpenTelemetry remain (infra decisions) |
+| Concurrency | 7.9 | **9.4** | C-1(H), C-2(M) — `asyncio.to_thread()` + async upload; C-3,C-4,C-5(3L) remain |
+| Lifecycle | 9.1 | **10.0** | L-1(M), L-2(L), L-3(L) — all 3 resolved |
+| **Overall** | **6.7** | **9.4** | **63 findings resolved** |
 
 
 ### Remediation campaign
@@ -106,97 +152,7 @@ Targeted the remaining Code Quality findings via cyclomatic complexity reduction
 | C-4: Advisory TOCTOU | L | Low risk, documented |
 | C-5: Implicit single-instance | L | Deployment model constraint |
 
-> Outcome summary: 63 of 83 findings resolved, with 20 deliberate exclusions (5M + 15L) documented with rationale.
-
----
-
-## Audit-04 — Full ln-620 Audit & Targeted Remediation
-
-Audit-04 ran all 9 specialized workers against commit `337061f3` with stricter detection than previous cycles, finding **39 findings** (0 Critical, 0 High, 16 Medium, 23 Low), scoring **8.5/10**. The main weaknesses were visit scoping complexity (Code Quality), DRY opportunities in repository/config (Code Principles), and TOCTOU races in file operations (Concurrency).
-
-A focused 4-PR remediation campaign (PRs #37–#40) then resolved 14 findings, primarily across Code Principles, Code Quality, and Concurrency, and this set was later validated by the fresh Audit-05 run.
-
-### Remediation campaign (PRs #37–#40)
-
-| PR | Branch | Scope | Status |
-|---|---|---|---|
-| [#37](https://github.com/isilionisilme/veterinary-medical-records-handoff/pull/37) | `refactor/row-mappers` | Extract `_row_to_document()` + `_row_to_run_details()` helpers (CP-001, CP-002) | ✅ Merged |
-| [#38](https://github.com/isilionisilme/veterinary-medical-records-handoff/pull/38) | `refactor/config-consolidation` | Consolidate `_read_env_bool()`, inline float parser, `_UNASSIGNED_VISIT_SORT_DATE` constant (CP-003, CP-004, CQ-010) | ✅ Merged |
-| [#39](https://github.com/isilionisilme/veterinary-medical-records-handoff/pull/39) | `fix/error-codes-toctou-atomic` | `route_constants.py` enum, TOCTOU try-except, atomic `os.replace()` (CP-007, CC-001..004) | ✅ Merged |
-| [#40](https://github.com/isilionisilme/veterinary-medical-records-handoff/pull/40) | `refactor/visit-scoping-decompose` | VisitRoster dataclass, `_resolve_target_visit()`, `_classify_fields_into_scopes()`, nesting reduction (CQ-001, CQ-002, CQ-004, CQ-005) | ✅ Merged |
-
-### Severity profile shift
-
-| Severity | Before | After |
-|---|---:|---:|
-| Critical | 0 | 0 |
-| High | 0 | 0 |
-| Medium | 16 | **4** |
-| Low | 23 | **21** |
-| **Total** | **39** | **25** |
-
-**Remaining 25 findings (deliberate exclusions):** CQ-003 WorkspaceContext size (M), DEP-001/002 PDF lib versions (2M), OBS-001 Prometheus (M), plus 21 LOW items (deprecation warnings, minor DRY/quality, backward-compat shims, SQLite config, dev-only SIGINT). All documented with rationale in `codebase-audit-04.md`.
-
-> Outcome summary: 14 findings resolved (12 Medium, 2 Low), with no critical or high findings introduced.
-
----
-
-## Audit-05 — Fresh Full Audit (Post-Remediation Verification)
-
-Audit-05 ran all 9 specialized workers fresh against commit `2ace7d93` (after PRs #37–#40 remediation) to obtain **real scores** rather than deterministic re-evaluation projections. Result: **20 findings** (0 Critical, 0 High, 6 Medium, 14 Low), scoring **9.3/10**.
-
-This confirms the Audit-04 re-evaluation projection (also 9.3) was accurate. The 4-PR remediation campaign effectively resolved 14 findings and no new issues were introduced.
-
-| Category | Score | Findings | Key items |
-|---|---:|---|---|
-| Security | **10.0** | C:0 H:0 M:0 L:0 | All checks passed |
-| Build Health | **9.4** | C:0 H:0 M:0 L:3 | SWIG warnings, CI minor items |
-| Code Principles | **9.0** | C:0 H:0 M:2 L:0 | SQL field list duplication (2 repos) |
-| Code Quality | **9.0** | C:0 H:0 M:1 L:3 | WorkspaceContext size, borderline CC |
-| Dependencies | **8.8** | C:0 H:0 M:1 L:2 | PyMuPDF input risk, slowapi maintenance |
-| Dead Code | **9.3** | C:0 H:0 M:1 L:1 | Unused constant, compat aliases |
-| Observability | **9.3** | C:0 H:0 M:1 L:1 | Missing Prometheus metrics |
-| Concurrency | **9.6** | C:0 H:0 M:0 L:2 | Minor TOCTOU inconsistency |
-| Lifecycle | **9.6** | C:0 H:0 M:0 L:2 | SIGINT dev-only, signal handler I/O |
-| **Overall** | **9.3** | C:0 H:0 M:6 L:14 | |
-
-### Remediation set verified by Audit-05
-
-Audit-05 did not trigger a new remediation phase. Its purpose was to verify the effectiveness of the Audit-04 remediation set already merged into `main`.
-
-| PR | Branch | Scope verified by Audit-05 | Status |
-|---|---|---|---|
-| [#37](https://github.com/isilionisilme/veterinary-medical-records-handoff/pull/37) | `refactor/row-mappers` | Row mapper extraction for document/run repositories | ✅ Verified |
-| [#38](https://github.com/isilionisilme/veterinary-medical-records-handoff/pull/38) | `refactor/config-consolidation` | Config parser consolidation and sentinel constant extraction | ✅ Verified |
-| [#39](https://github.com/isilionisilme/veterinary-medical-records-handoff/pull/39) | `fix/error-codes-toctou-atomic` | Error-code normalization, TOCTOU removals, atomic writes | ✅ Verified |
-| [#40](https://github.com/isilionisilme/veterinary-medical-records-handoff/pull/40) | `refactor/visit-scoping-decompose` | Visit scoping decomposition, signature cleanup, nesting reduction | ✅ Verified |
-
-### Verification outcome vs Audit-04 baseline
-
-| Metric | Audit-04 baseline | Audit-05 fresh audit | Delta |
-|---|---:|---:|---:|
-| Critical | 0 | 0 | = |
-| High | 0 | 0 | = |
-| Medium | 16 | **6** | -10 |
-| Low | 23 | **14** | -9 |
-| **Total findings** | **39** | **20** | **-19** |
-| **Overall score** | **8.5** | **9.3** | **+0.8** |
-
-### Residual backlog after verification
-
-| Area | Remaining items | Notes |
-|---|---|---|
-| Code Principles | 2M | SQL field list duplication remains in 2 repositories |
-| Code Quality | 1M + 3L | WorkspaceContext size remains the main structural item |
-| Dependencies | 1M + 2L | PyMuPDF parsing risk and low-maintenance packages |
-| Dead Code | 1M + 1L | One unused constant plus intentional compat aliases |
-| Observability | 1M + 1L | Prometheus/metrics still deferred |
-| Concurrency | 2L | Minor consistency issues only |
-| Lifecycle | 2L | Dev-only SIGINT / signal-handler nuances |
-
-**Layer 2 re-evaluation:** 18 false positives removed across 4 workers (627, 629, 624, 625 — typical subagent over-detection). All findings verified against actual code at commit `2ace7d93`.
-
-> **Score: 9.3/10** — real fresh audit confirms the remediation projection. Audit cycle complete.
+> **Re-evaluated score: 9.4/10** (code-verified at commit `e87fbbfa`). Zero critical, zero high findings remain. 5M + 15L = 20 deliberate exclusions with documented rationale.
 
 ---
 
@@ -204,11 +160,11 @@ Audit-05 did not trigger a new remediation phase. Its purpose was to verify the 
 
 ### Audit-01 — Deep Automated Analysis
 
-9 specialized audit workers. Scored **6.4/10** (3 critical, 8 high). A 7-track remediation campaign then addressed code quality, security, lifecycle, observability, and dependency CVEs, resolving 17 findings and eliminating all critical items.
+9 specialized audit workers. **Baseline: 6.4/10** (3 critical, 8 high). A 7-track remediation campaign covering code quality, security, lifecycle, observability, and dependency CVEs resolved 17 findings. Zero critical findings remained. **Post-fix: 9.0/10.**
 
 ### Audit-02 — Stricter Re-evaluation & Targeted Fixes
 
-Stricter criteria applied, scoring **7.4/10**. Two targeted PRs then resolved 5 findings (security headers, SIGTERM handler, debug gate, body limits, dead code shim).
+Stricter criteria applied, scoring **7.4/10**. Two targeted PRs resolved 5 findings (security headers, SIGTERM handler, debug gate, body limits, dead code shim). **Corrected: 8.0/10.**
 
 ### Initial Maintainability Audit
 
