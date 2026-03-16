@@ -1,7 +1,7 @@
 # Product Design — Executive Summary
 
 > One-page overview of what the system does, for whom, and why it matters.
-> For full detail, see [Product Design](product-design).
+> For more detail, see [Product Design](product-design).
 
 ---
 
@@ -11,7 +11,7 @@ Veterinary clinics process unstructured medical documents — invoices, lab repo
 time pressure. Today, the veterinarian reads each document, mentally extracts the relevant information, and
 decides what matters. This is repetitive, error-prone, and impossible to scale.
 
-## Solution
+## Proposed Solution
 
 An **AI-assisted document interpretation** system that presents the veterinarian with a structured medical
 record derived from the original document, together with confidence signals that guide where to focus
@@ -34,7 +34,7 @@ administrative staff.
 | **Zero-friction correction** | Corrections apply instantly, no approval workflows. The system's learning needs never slow clinical work. |
 | **Controlled learning** | Structural changes are proposed, not auto-applied. Safety over speed, clarity over automation depth. |
 
-## MVP workflow (5 steps)
+## MVP workflow
 
 1. **Upload** — veterinarian uploads a PDF; system shows processing state.
 2. **Review** — original document, extracted text, and structured record shown together.
@@ -71,7 +71,7 @@ Each stage transition is a deliberate organizational decision, not an automatic 
 
 | Topic | Where to find it |
 |-------|-----------------|
-| Full product design | [Product Design](product-design) |
+| Product design | [Product Design](product-design) |
 | Extended appendices (schema, panel semantics) | [Product Design Extended](product-design-full) |
 | UX interaction contract | [UX Design](ux-design) |
 | Visual design system | [Design System](design-system) |
