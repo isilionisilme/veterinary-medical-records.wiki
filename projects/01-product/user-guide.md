@@ -20,26 +20,26 @@ Open the frontend at **http://localhost:5173** and follow the flows below.
 
 ### 1. Upload a document
 
-1. Click **Upload** and select a PDF file, or drag & drop a PDF file on the doc viewer area. 
-2. The document appears in the list with a **Processing** status.
-3. After a few seconds, status changes to **Ready for review** — the backend has extracted structured data and computed confidence scores.
+1. Click **Upload** on the center of the document viewer (on the center of the page) and select a PDF file, or drag & drop a PDF file on the doc viewer area. 
+2. The document appears in the **list of documents**, at the left, with a **Processing** status.
+3. After a few seconds, status changes to **Ready for review** and the extracted data appears on the **review workspace**, on the right. The backend has extracted structured data and computed confidence scores.
 
 ### 2. Review the interpretation
 
-1. Open a processed document from the list on the left.
+1. Open a processed document from the **list of documents** on the left.
 2. The **review workspace** shows the source PDF alongside the extracted data.
-3. Each field displays a confidence indicator (coloured dot before the name of the field) — higher confidence means the extraction is more certain. Hover your mouse over one field to see more details. 
+3. Each field displays a **confidence indicator** (coloured dot before the name of the field) — higher confidence means the extraction is more certain. Hover your mouse over one field to see more details. 
 4. Preview or download the original PDF to compare against the extracted values.
 
 ### 3. Edit structured fields
 
-1. In the review workspace, click any extracted field to edit it.
+1. In the **review workspace**, click any extracted field to edit it.
 2. Correct values that the extraction got wrong (e.g., a misread date or diagnosis).
 3. Each correction is recorded as an explicit signal — the system tracks what was changed and why confidence was insufficient.
 
 ### 4. Mark as reviewed
 
-1. Once satisfied with all fields, toggle **Mark as reviewed**.
+1. Once satisfied with all fields, toggle **Mark as reviewed**, a button on the top right.
 2. The document status updates, confirming the veterinarian has validated the interpretation.
 3. This completes the review cycle for that document.
 4. After 3+ reviewed documents, confidence scores for new extractions adjust based on past corrections.
