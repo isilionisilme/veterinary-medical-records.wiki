@@ -1,16 +1,5 @@
----
-
-title: "ADR-in-process-async-processing: In-Process Async Processing (No External Task Queue)" type: reference status: active audience:
-all last-updated: 2026-03-09
-
----
 
 # ADR-in-process-async-processing: In-Process Async Processing (No External Task Queue)
-
-## Status
-
-- Accepted
-- Date: 2026-02-24
 
 ## Context
 

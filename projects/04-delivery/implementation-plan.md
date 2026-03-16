@@ -1,8 +1,10 @@
-# Note for readers:
 
+>### Note for readers:
 > **⚠️ Note:** In a production environment this roadmap would live in a project management tool (Jira, Linear, etc.) where it is continuously updated as priorities shift, scope is refined, and new information emerges. This static document is a snapshot maintained for the purpose of this exercise.
 
-# Purpose
+# Implementation Plan
+
+## Purpose
 This plan defines releases and backlog item ordering.
 Work is implemented sequentially following the release/item order in this document.
 
@@ -38,14 +40,14 @@ graph LR
     R5 -.-> R17
     R8 -.-> R11
 
-    style R4 stroke:#e67e22,stroke-width:3px
-    style R11 stroke:#95a5a6,stroke-dasharray: 5 5
+    style R4 stroke:#4f6df5,stroke-width:3px
+    style R11 stroke:#94a3b8,stroke-dasharray: 5 5
 ```
 
 | Phase | Releases | Strategy | Risk profile |
 |-------|----------|----------|-------------|
 | Foundation | 1–3 | Thin testable layers: upload → processing → raw text visibility | Low — no interpretation logic |
-| Core workflow | **4** | Side-by-side review with per-field confidence — the product's differentiator. Placed early because every subsequent feature depends on it. Mitigated with progressive enhancement and graceful degradation | **High (accepted)** |
+| Core workflow | **4** | Side-by-side review with per-field confidence. This is the product's differentiator. Placed early because every subsequent feature depends on it. Higher risk, mitigated with progressive enhancement and graceful degradation | **High (accepted)** |
 | Core workflow | 5–7 | Happy path editing → visit grouping → data-loss protection. Shipped in order of speed-to-value, then reinforced | Medium → Low |
 | Polish | 8–10 | Evidence navigation, extraction tuning, UX ergonomics | Low — refines what works |
 | Deferred | 11–14 | Help, additional formats, schema governance, research. Adds breadth, not depth — deferred to keep focus on the review-edit loop | N/A |

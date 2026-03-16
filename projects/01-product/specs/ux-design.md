@@ -132,11 +132,11 @@ flowchart LR
     S3 --> S4["4. Mark as<br>reviewed"]
     S4 -.->|"implicit signal"| SYS["System<br>calibration"]
 
-    style S1 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style S2 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style S3 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style S4 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style SYS fill:#161b22,stroke:#30363d,color:#8b949e
+    style S1 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style S2 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style S3 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style S4 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style SYS fill:#f8fafc,stroke:#cbd5e1,color:#475569
 ```
 
 ### Step 1 — Document & Interpretation Together

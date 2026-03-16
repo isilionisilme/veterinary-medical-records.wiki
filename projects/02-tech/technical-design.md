@@ -1,13 +1,8 @@
 # Technical Design
 
 > Key contracts and invariants that govern the system.
-> This document distils the authoritative rules from the
-> [full implementation spec](technical-design-full) used to drive
-> AI-assisted development.
->
-> **Document scope** — This summary is the starting point for team and
-> stakeholder alignment. The [full specification](technical-design-full) is the
-> single source of truth; if the two documents diverge, the full version prevails.
+> Normative appendices (state models, API contracts, schema definitions) are in
+> [technical-design-appendices](technical-design-appendices).
 
 ---
 
@@ -299,7 +294,7 @@ All errors return `{ error_code, message, details? }`. Key HTTP codes: 400 `INVA
 
 ## Related documents
 
-- [Full implementation spec](technical-design-full) -- 2,600-line authoritative spec with Appendices A-E
+- [Appendices A–E](technical-design-appendices) -- Normative contracts, state models, API maps, schema definitions
 - [Backend implementation notes](backend-implementation) -- Pre-development backend design spec
 - [Frontend implementation notes](frontend-implementation) -- Pre-development frontend design spec
 - [architecture.md](architecture) -- One-page system overview

@@ -1,9 +1,5 @@
 # ADR-complexity-gate-thresholds: Complexity Gate Thresholds for CI Enforcement
 
-## Status
-- Accepted
-- Date: 2026-03-10
-
 ## Context
 The architecture review from 2026-03-09 identified sustained re-accretion risk in backend complexity hotspots. The current backend contains functions up to CC 163 and multiple Python files above 500 LOC. Without automated enforcement, decomposition work from ARCH-01 and ARCH-02 would reduce complexity only temporarily.
 

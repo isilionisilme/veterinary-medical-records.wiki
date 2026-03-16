@@ -1,13 +1,3 @@
----
-
-# E2E Test Coverage Plan — Playwright
-
-## Objective
-
-Define all verifiable functionalities from the user's perspective, group them into use scenarios
-consistent and create repeatable Playwright tests that run on each PR.
-
----
 
 ## 1. Inventory of functionalities (user perspective)
 

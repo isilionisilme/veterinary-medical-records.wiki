@@ -271,10 +271,10 @@ flowchart LR
     VET["Veterinarian<br>corrections"] -.->|"weak signal"| CAL["Calibration<br>field_mapping_confidence"]
     CAL -.->|"updates over time"| GS
 
-    style LS fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style GS fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style VET fill:#2d333b,stroke:#30363d,color:#e6edf3
-    style CAL fill:#2d333b,stroke:#30363d,color:#e6edf3
+    style LS fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style GS fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style VET fill:#f8fafc,stroke:#94a3b8,color:#1f2937
+    style CAL fill:#f8fafc,stroke:#94a3b8,color:#1f2937
 ```
 
 ### Confidence Semantics (Stability, not Truth)

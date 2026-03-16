@@ -158,10 +158,10 @@ flowchart LR
     SNAP --> RING
     RING --> TRIAGE
 
-    style ORC fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style SNAP fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style RING fill:#161b22,stroke:#30363d,color:#e6edf3
-    style TRIAGE fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style ORC fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style SNAP fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style RING fill:#ffffff,stroke:#cbd5e1,color:#1f2937
+    style TRIAGE fill:#eef4ff,stroke:#4f6df5,color:#1f2937
 ```
 
 <!-- Sources: backend/app/application/processing/extraction_observability/ -->
