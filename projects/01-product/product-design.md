@@ -15,7 +15,6 @@
 > | **Learning & governance**   | §8       | Structural signals, non-reversibility, safety boundaries.         |
 > | **Deployment strategy**     | §9       | Shadow mode, progressive automation, zero-friction introduction.  |
 > | **Observability**           | §10      | Degradation detection, guardrails, the learning test.             |
-> | **Final rule**              | §11      | The document's authority boundary.                                |
 >
 > **Authority boundaries:**
 > - UX interaction contract (full detail) → [specs/ux-design.md](ux-design)
@@ -523,13 +522,6 @@ The system is learning if:
 
 If automation rises but guardrails degrade, the system is not learning — it is drifting. The response is always
 to retract automation scope, never to suppress the signal.
-
----
-
-## 11. Final Rule
-
-This document defines **product meaning**. It does not prescribe implementation, UI layout, or technical
-contracts.
 
 ---
 
