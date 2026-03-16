@@ -1,11 +1,6 @@
 
 # ADR-modular-monolith: Modular Monolith over Microservices
 
-## Status
-
-- Accepted
-- Date: 2026-02-24
-
 ## Context
 
 This system processes veterinary medical records for a single clinic context: upload PDFs, extract structured data, and

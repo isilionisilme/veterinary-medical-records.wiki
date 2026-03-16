@@ -1,11 +1,6 @@
 
 # ADR-in-process-async-processing: In-Process Async Processing (No External Task Queue)
 
-## Status
-
-- Accepted
-- Date: 2026-02-24
-
 ## Context
 
 PDF processing (extraction + interpretation) is the heaviest workload and must not block HTTP request handling. The

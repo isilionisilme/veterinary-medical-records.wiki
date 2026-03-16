@@ -1,11 +1,6 @@
 
 # ADR-sqlite-database: SQLite as Primary Database
 
-## Status
-
-- Accepted
-- Date: 2026-02-24
-
 ## Context
 
 The system persists document metadata, processing run state, review artifacts, and calibration aggregates for a

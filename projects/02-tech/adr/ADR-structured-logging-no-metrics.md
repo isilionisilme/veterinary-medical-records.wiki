@@ -1,10 +1,5 @@
 # ADR-structured-logging-no-metrics: Human-Readable Logging without Metrics Endpoint
 
-## Status
-
-- Accepted
-- Date: 2026-03-15
-
 ## Context
 
 The backend emits structured log entries (with `document_id`, `run_id`, `step_name`, `event_type`) via Python's standard `logging` module in human-readable format. Production-grade systems typically use JSON-formatted logs (`structlog`) and expose Prometheus `/metrics` endpoints for SLA monitoring and distributed tracing (OpenTelemetry).

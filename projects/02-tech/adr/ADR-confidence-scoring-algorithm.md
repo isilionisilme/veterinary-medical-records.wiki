@@ -1,10 +1,5 @@
 # ADR-confidence-scoring-algorithm: Confidence Scoring Algorithm Design
 
-## Status
-
-- Accepted
-- Date: 2026-03-11
-
 ## Context
 
 The review payload includes confidence signals that drive veterinarian prioritization and explainability. The system

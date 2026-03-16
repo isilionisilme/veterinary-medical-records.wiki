@@ -1,11 +1,6 @@
 
 # ADR-raw-sql-repository-pattern: Raw SQL with Repository Pattern (No ORM)
 
-## Status
-
-- Accepted
-- Date: 2026-02-24
-
 ## Context
 
 The backend requires explicit relational queries for run-state guards, append-only artifacts, and calibration upserts.
