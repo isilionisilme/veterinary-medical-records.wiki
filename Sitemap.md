@@ -14,7 +14,6 @@
     - [user-guide](user-guide)
     - **specs/**
       - [product-specs](product-specs)
-      - [product-design-full](product-design-full)
       - [ux-design](ux-design)
       - [design-system](design-system)
   - **02-tech/**
@@ -38,7 +37,7 @@
       - [ADR-ci-single-python-version](ADR-ci-single-python-version)
     - **specs/**
       - [tech-specs](tech-specs)
-      - [technical-design-full](technical-design-full)
+      - [technical-design-appendices](technical-design-appendices)
       - [backend-implementation](backend-implementation)
       - [frontend-implementation](frontend-implementation)
   - **03-ops/**
