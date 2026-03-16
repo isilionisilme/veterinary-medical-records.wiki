@@ -147,7 +147,7 @@ graph TB
     style AN fill:#ffffff,stroke:#cbd5e1,color:#1f2937
 ```
 
-Components inside the red boundary (1-5, 8) are implemented in the exercise as modules within the monolith. Components outside (6, 7, 9, 10) represent the production evolution — policy engine, RAG-assisted reasoning, feedback loop, and analytics pipelines. The modular monolith preserves module boundaries that map directly to these future services, making the transition incremental rather than a rewrite.
+Components inside the blue boundary (1-5, 8) are implemented in the exercise as modules within the monolith. Components outside (6, 7, 9, 10) represent the production evolution — policy engine, RAG-assisted reasoning, feedback loop, and analytics pipelines. The modular monolith preserves module boundaries that map directly to these future services, making the transition incremental rather than a rewrite.
 
 ## Data flow
 

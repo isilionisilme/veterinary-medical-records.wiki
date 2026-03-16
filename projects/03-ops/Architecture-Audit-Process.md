@@ -1,5 +1,3 @@
-# Architecture Audit Process
-
 This document defines when to run architecture audits, which audit depth to choose, and how to execute each audit type consistently.
 
 ## Purpose

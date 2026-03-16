@@ -1,4 +1,17 @@
 
+# E2E Test Coverage Plan
+
+This page is the **end-to-end (E2E) test plan** for the Veterinary Medical Records application. It serves two purposes:
+
+1. **Functionality inventory** (§1) — A complete catalogue of user-facing functionalities, each identified by a stable ID (e.g. `A1`, `B3`, `J12`) and linked to the `data-testid` selectors used in the codebase.
+2. **Test specifications** (§2) — Detailed Given/When/Then scenarios organized by priority tier (P0 Smoke, P1 Core, P2 Extended), specifying exactly what each E2E test validates and which functionality IDs it covers.
+
+The plan is used to track coverage gaps, guide test implementation, and ensure that every user-visible feature has at least one E2E assertion before release.
+
+**Global precondition:** the app is running on `localhost:80` with Docker Compose (`docker compose up`).
+
+---
+
 ## 1. Inventory of functionalities (user perspective)
 
 ### A — Loading the application

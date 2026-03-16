@@ -1,5 +1,3 @@
-# Implementation History
-
 > Incremental delivery timeline organized by release. Each release delivers a coherent capability to end users or development teams.
 >
 > For the full release plan with user stories and acceptance criteria, see [implementation-plan.md](implementation-plan).
