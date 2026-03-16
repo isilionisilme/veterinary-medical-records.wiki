@@ -54,6 +54,8 @@ graph LR
 | Extraction sharpening | 15–16 | Golden-loop field expansion and multi-visit detection. Sequenced after the review surface exists so accuracy gains are immediately visible | Low |
 | Engineering quality | 17–21 | Architecture, CI gates, documentation. In practice interleaved with feature work; grouped here for clarity | Low |
 
+> **Deployment stages:** Each release operates within a deployment stage (shadow → passive learning → assisted suggestions → progressive automation). Stage transitions are product decisions, not implementation milestones — see [Product Design §9 — Deployment Strategy](product-design#9-deployment-strategy) for the full model.
+
 ## Release 1 — Document upload & access
 
 ### Goal
