@@ -3,7 +3,7 @@
 - [Home](Home)
 - [Onboarding Guide](staff-engineer-guide)
 - [Sitemap](Sitemap)
-- 
+  
 ## Project Documentation
 
 **01 Product**
