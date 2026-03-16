@@ -1,27 +1,14 @@
-# Product Design — Document Interpretation & Layout Evolution
+# Product Design — Specification Detail
 
-**Breadcrumbs:** [Docs](../../../README.md) / [Projects](README) / veterinary-medical-records / 01-product
+**Breadcrumbs:** [Docs](../../../README.md) / [Projects](README) / veterinary-medical-records / 01-product / specs
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 
 **Contents**
 
-- [Product Design — Document Interpretation \& Layout Evolution](#product-design--document-interpretation--layout-evolution)
-  - [Note for readers](#note-for-readers)
-  - [High-level product approach](#high-level-product-approach)
-  - [1. Core Product Strategy](#1-core-product-strategy)
-  - [2. Human-in-the-Loop Philosophy (Product-Level)](#2-human-in-the-loop-philosophy-product-level)
-  - [2.1 Confidence Principles (Product-Level)](#21-confidence-principles-product-level)
-  - [3. Structural Signals \& Pending Review](#3-structural-signals--pending-review)
-    - [3.1 Definition](#31-definition)
-    - [3.2 Pending Review State](#32-pending-review-state)
-    - [3.3 Scope of Impact](#33-scope-of-impact)
-  - [4. Critical Concepts](#4-critical-concepts)
-    - [4.1 Semantics](#41-semantics)
-    - [4.2 Interaction with Structural Signals](#42-interaction-with-structural-signals)
-    - [4.3 Governance Boundary](#43-governance-boundary)
-    - [4.4 Critical / Non-Reversible Changes Policy](#44-critical--non-reversible-changes-policy)
-  - [Conceptual Model: Local Schema, Global Schema, and Mapping](#conceptual-model-local-schema-global-schema-and-mapping)
+- [Product Design — Specification Detail](#product-design--specification-detail)
+  - [Scope and relationship to Product Design](#scope-and-relationship-to-product-design)
+  - [Conceptual Model — Specification Detail](#conceptual-model--specification-detail)
     - [Confidence Semantics (Stability, not Truth)](#confidence-semantics-stability-not-truth)
     - [Context (Deterministic)](#context-deterministic)
     - [Learnable Unit (`mapping_id`)](#learnable-unit-mapping_id)
@@ -30,65 +17,48 @@
     - [Confidence Propagation \& Calibration](#confidence-propagation--calibration)
       - [Future Improvements](#future-improvements)
     - [Governance and Safeguards (pending\_review, critical, non-reversible)](#governance-and-safeguards-pending_review-critical-non-reversible)
-  - [Visit grouping (MVP)](#visit-grouping-mvp)
-  - [Global Schema (Canonical Field List — Medical Record MVP)](#global-schema-canonical-field-list--medical-record-mvp)
-    - [CRITICAL\_KEYS (Authoritative, closed set)](#critical_keys-authoritative-closed-set)
-  - [Medical Record MVP panel semantics (US-44)](#medical-record-mvp-panel-semantics-us-44)
-    - [Authority / cross-doc](#authority--cross-doc)
   - [Appendix: Historical Global Schema Reference (Non-normative)](#appendix-historical-global-schema-reference-non-normative)
-  - [5. Separation of Responsibilities (Product-Level)](#5-separation-of-responsibilities-product-level)
-  - [6. Learning \& Governance](#6-learning--governance)
-  - [7. Final Product Rule](#7-final-product-rule)
+  - [Final Product Rule](#final-product-rule)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-## Note for readers
+## Scope and relationship to Product Design
 
-> **How to read this page**
-> This document defines the **product meaning** — what the system does and why — without prescribing
-> implementation or UI layout.
-> | Part                      | Sections                                                     | Focus                                                                                                                         |
-> | ------------------------- | ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-> | **Strategy & philosophy** | §1 – §4                                                      | Core product strategy, human-in-the-loop philosophy, confidence principles, structural signals, and critical concepts.        |
-> | **Conceptual model**      | "Conceptual Model: Local Schema, Global Schema, and Mapping" | How interpretation data is understood at product level — schemas, mapping, confidence semantics, calibration, and governance. |
-> | **MVP field spec**        | "Global Schema", "Medical Record MVP panel semantics"        | Canonical field list and panel rendering contract for the Medical Record MVP.                                                 |
-> | **Governance**            | §5 – §7                                                      | Separation of responsibilities, learning principles, and the final product rule.                                              |
-> **Authority boundaries:**
-> - UX layout, labels, and interaction patterns → [ux-design.md](ux-design)
-> - Architecture, persistence, and API contracts → [technical-design.md](technical-design)
-> - Implementation scope and sequencing → [implementation-plan.md](implementation-plan)
+This document provides **specification-level technical detail** that extends the canonical
+[Product Design](product-design) document.
 
-This repository includes a minimal summary of the product approach for technical context only.
+For the complete product narrative — including problem framing, product goal, design premise, product principles,
+veterinarian and reviewer experience, confidence as a product signal, the conceptual model (Local Schema, Global Schema,
+Mapping, Context), learning and governance, deployment strategy, observability, Global Schema field list, and
+panel semantics — see [product-design.md](product-design).
 
-The complete product design — including problem framing, user experience, rationale, and business considerations — is
-maintained as a single source of truth in the following document:
+The complete product design — including business considerations — is also maintained in:
 
 <https://docs.google.com/document/d/1eUCXDTYX3Vw_EJ_nfiJKlRghMO7mZOfitVpMrM5kjFc>
 
-Readers interested in the full product and user experience design should refer to that document.
+**Authority boundaries:**
+
+- Product meaning, strategy, governance, Global Schema & panel semantics → [product-design.md](product-design)
+- UX layout, labels, and interaction patterns → [ux-design.md](ux-design)
+- Architecture, persistence, and API contracts → [technical-design.md](technical-design)
+- Implementation scope and sequencing → [implementation-plan.md](implementation-plan)
 
 ---
 
-## High-level product approach
+## Conceptual Model — Specification Detail
 
-The product approach focuses on improving the interpretation of unstructured veterinary medical documents in a **safe,
-incremental, and non-disruptive way**.
+This section extends the [Conceptual Model](product-design#7-conceptual-model-from-document-interpretation-to-shared-meaning)
+in product-design.md with specification-level precision for confidence mechanics, context definition, mapping
+identification, signal weighting, and calibration rules.
 
-Instead of attempting full automation, the system:
+For the high-level definitions of Field, Local Schema, Global Schema, Mapping, and Context, see
+[product-design.md §7](product-design#7-conceptual-model-from-document-interpretation-to-shared-meaning).
 
-- assists veterinarians during document review,
-- makes uncertainty and confidence explicit,
-- and passively captures corrections as signals for gradual improvement.
+For product-level rules on strategy, principles, human-in-the-loop philosophy, confidence principles, structural
+signals, critical concepts, and non-reversible changes policy, see the corresponding sections in
+[product-design.md](product-design).
 
-The key principle is to convert **inevitable human review work into cumulative system learning**, without changing how
-veterinarians work or introducing operational risk.
-
-This high-level approach informs the technical and implementation decisions described elsewhere in the repository.
-
-## 1. Core Product Strategy
-
-The system is designed to enable **incremental, human-in-the-loop automation** without disrupting existing veterinary
-workflows.
+### Confidence Semantics (Stability, not Truth)
 
 The product assumes that:
 
