@@ -23,7 +23,7 @@
 This document defines the **project-specific UX and interaction design contract** for the Veterinary Medical Records Processing system.
 
 It complements the global UX principles defined in
-[`docs/shared/01-product/ux-guidelines.md`](../../../shared/01-product/ux-guidelines.md).
+[UX Guidelines](ux-guidelines).
 
 > **How to read this page**
 > | Part               | Sections | Focus                                                           |
@@ -466,5 +466,5 @@ It does not define:
 - learning mechanisms.
 
 If a UX decision cannot be resolved using this document and
-[`docs/shared/01-product/ux-guidelines.md`](../../../shared/01-product/ux-guidelines.md), it must be escalated to
+[UX Guidelines](ux-guidelines), it must be escalated to
 Product Design.

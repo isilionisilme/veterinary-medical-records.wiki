@@ -37,7 +37,7 @@ This wiki contains curated project documentation for technical evaluation.
 
 ### 03 Ops
 
-- [Manual QA Regression Checklist](Manual-QA-Regression-Checklist) — structured manual testing protocol
+- [Manual QA Regression Checklist](manual-qa-regression-checklist) — structured manual testing protocol
 - [Plan E2E Test Coverage](plan-e2e-test-coverage) — Playwright test strategy and coverage goals
 - [Architecture Audit Process](architecture-audit-process) — systematic quality evaluation methodology
 

@@ -2,7 +2,7 @@
 
 # Technical Design — Appendices
 
-**Breadcrumbs:** [Docs](../../../../docs/README.md) / [Projects](Sitemap) / veterinary-medical-records / 02-tech
+**Breadcrumbs:** [Home](Home) / [Projects](Sitemap) / veterinary-medical-records / 02-tech
 
 These appendices contain the normative contracts, state models, API maps, schema definitions,
 and operational rules referenced by [technical-design.md](technical-design).
@@ -1873,7 +1873,7 @@ Rules:
 
 ## E3. Dependency Justification (Repository Requirement)
 
-The repository must include a short justification (e.g., in [`README.md`](../../../../README.md) or an ADR) explaining:
+The repository must include a short justification (e.g., in [`README.md`](https://github.com/isilionisilme/veterinary-medical-records-handoff/blob/main/README.md) or an ADR) explaining:
 
 - Why PyMuPDF was chosen for extraction,
 - Why langdetect was chosen for language detection.

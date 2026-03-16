@@ -74,6 +74,6 @@ Each stage transition is a deliberate organizational decision, not an automatic 
 | Product design | [Product Design](product-design) |
 | Extended appendices (schema, panel semantics) | [Product Design Extended](product-design-full) |
 | UX interaction contract | [UX Design](ux-design) |
-| Visual design system | [Design System](design-system) |
+| Visual design system | [Design System](Design-System) |
 | Architecture & API contracts | [Technical Design](technical-design) |
 | Implementation scope & sequencing | [Implementation Plan](implementation-plan) |

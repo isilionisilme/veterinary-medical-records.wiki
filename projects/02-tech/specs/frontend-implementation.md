@@ -2,7 +2,7 @@
 
 # Frontend Implementation Notes
 
-**Breadcrumbs:** [Docs](../../../../docs/README.md) / [Projects](Sitemap) / veterinary-medical-records / 02-tech
+**Breadcrumbs:** [Home](Home) / [Projects](Sitemap) / veterinary-medical-records / 02-tech
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -44,8 +44,8 @@
 > - Backend implementation → [backend-implementation.md](backend-implementation)
 
 This document describes **how the frontend should be implemented** to satisfy the UX and backend contracts defined
-elsewhere in the repository documentation. Reading order, document authority, and cross-document precedence are defined
-in [`docs/README.md`](../../../../docs/README.md). If anything here appears to conflict with other documentation, **STOP and ask**.
+elsewhere in the project wiki. Reading order, document authority, and cross-document precedence are summarized in
+[Home](Home). If anything here appears to conflict with other documentation, **STOP and ask**.
 
 It must remain **implementation-only**:
 
@@ -79,7 +79,7 @@ The frontend is implemented using:
   required to satisfy accessibility or interaction requirements, and justify any new dependency.
 
 - **Lean design system contract** Follow
-  [`docs/projects/veterinary-medical-records/01-product/design-system.md`](design-system) for tokens, primitives,
+  [Design System](Design-System) for tokens, primitives,
   wrappers, and guard rules.
 
 - **TanStack Query**  
@@ -102,7 +102,7 @@ The repository uses a single repo with explicit separation:
 
 - `/frontend` contains all React code.
 - `/backend` remains the FastAPI application.
-- `/docs` contains repository documentation (see [`docs/README.md`](../../../../docs/README.md) for structure and reading order).
+- The project wiki contains the documentation structure and reading order (see [Home](Home)).
 
 The frontend is built and served independently but lives in the same repository.
 
@@ -164,7 +164,7 @@ State rules:
 Document review is implemented using **evidence-based navigation**, not precise spatial annotation.
 
 The frontend must consume the "evidence" fields exactly as defined by backend contracts in the authoritative
-documentation (see [`docs/README.md`](../../../../docs/README.md)) (do not invent fields or semantics here).
+project wiki (see [Home](Home)) (do not invent fields or semantics here).
 
 Frontend behavior:
 
