@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Veterinary Medical Records](Home)
 - [Sitemap](Sitemap)
+- [Onboarding Guide](staff-engineer-guide)
 
 ## Project Documentation
 

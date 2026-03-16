@@ -51,3 +51,6 @@
     - [way-of-working](way-of-working)
     - [coding-standards](coding-standards)
     - [documentation-guidelines](documentation-guidelines)
+- **onboarding/**
+  - [Onboarding Index](onboarding-index)
+  - [Staff Engineer Guide](staff-engineer-guide)
