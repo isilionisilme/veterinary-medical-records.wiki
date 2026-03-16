@@ -1,4 +1,4 @@
-# Product Design — Document Interpretation & Layout Evolution
+# Document Interpretation & Layout Evolution
 
 > **How to read this page**
 >
