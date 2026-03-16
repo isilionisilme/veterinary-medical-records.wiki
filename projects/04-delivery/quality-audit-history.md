@@ -125,31 +125,6 @@ Targeted the remaining Code Quality findings via cyclomatic complexity reduction
 
 ---
 
-## Audit-05 — Fresh Full Audit (Post-Remediation Verification)
-
-Audit-05 ran all 9 specialized workers fresh against commit `2ace7d93` (after PRs #37–#40 remediation) to obtain **real scores** rather than deterministic re-evaluation projections. Result: **20 findings** (0 Critical, 0 High, 6 Medium, 14 Low), scoring **9.3/10**.
-
-This confirms the Audit-04 re-evaluation projection (also 9.3) was accurate. The 4-PR remediation campaign effectively resolved 14 findings and no new issues were introduced.
-
-| Category | Score | Findings | Key items |
-|---|---:|---|---|
-| Security | **10.0** | C:0 H:0 M:0 L:0 | All checks passed |
-| Build Health | **9.4** | C:0 H:0 M:0 L:3 | SWIG warnings, CI minor items |
-| Code Principles | **9.0** | C:0 H:0 M:2 L:0 | SQL field list duplication (2 repos) |
-| Code Quality | **9.0** | C:0 H:0 M:1 L:3 | WorkspaceContext size, borderline CC |
-| Dependencies | **8.8** | C:0 H:0 M:1 L:2 | PyMuPDF input risk, slowapi maintenance |
-| Dead Code | **9.3** | C:0 H:0 M:1 L:1 | Unused constant, compat aliases |
-| Observability | **9.3** | C:0 H:0 M:1 L:1 | Missing Prometheus metrics |
-| Concurrency | **9.6** | C:0 H:0 M:0 L:2 | Minor TOCTOU inconsistency |
-| Lifecycle | **9.6** | C:0 H:0 M:0 L:2 | SIGINT dev-only, signal handler I/O |
-| **Overall** | **9.3** | C:0 H:0 M:6 L:14 | |
-
-**Layer 2 re-evaluation:** 18 false positives removed across 4 workers (627, 629, 624, 625 — typical subagent over-detection). All findings verified against actual code at commit `2ace7d93`.
-
-> **Score: 9.3/10** — real fresh audit confirms the remediation projection. Audit cycle complete.
-
----
-
 ## Audit-04 — Full ln-620 Audit & Targeted Remediation
 
 Audit-04 ran all 9 specialized workers against commit `337061f3` with stricter detection than previous cycles, finding **39 findings** (0 Critical, 0 High, 16 Medium, 23 Low), scoring **8.5/10**. The main weaknesses were visit scoping complexity (Code Quality), DRY opportunities in repository/config (Code Principles), and TOCTOU races in file operations (Concurrency).
@@ -193,6 +168,65 @@ A 4-PR remediation campaign (PRs #37–#40) followed by code-verified re-evaluat
 **Remaining 25 findings (deliberate exclusions):** CQ-003 WorkspaceContext size (M), DEP-001/002 PDF lib versions (2M), OBS-001 Prometheus (M), plus 21 LOW items (deprecation warnings, minor DRY/quality, backward-compat shims, SQLite config, dev-only SIGINT). All documented with rationale in `codebase-audit-04.md`.
 
 > **Re-evaluated score: 9.3/10** (code-verified at commit `2ace7d93`). Zero critical, zero high. The +0.8 improvement over baseline was achieved with 4 focused PRs resolving 12 Medium and 2 Low findings across 3 categories.
+
+---
+
+## Audit-05 — Fresh Full Audit (Post-Remediation Verification)
+
+Audit-05 ran all 9 specialized workers fresh against commit `2ace7d93` (after PRs #37–#40 remediation) to obtain **real scores** rather than deterministic re-evaluation projections. Result: **20 findings** (0 Critical, 0 High, 6 Medium, 14 Low), scoring **9.3/10**.
+
+This confirms the Audit-04 re-evaluation projection (also 9.3) was accurate. The 4-PR remediation campaign effectively resolved 14 findings and no new issues were introduced.
+
+| Category | Score | Findings | Key items |
+|---|---:|---|---|
+| Security | **10.0** | C:0 H:0 M:0 L:0 | All checks passed |
+| Build Health | **9.4** | C:0 H:0 M:0 L:3 | SWIG warnings, CI minor items |
+| Code Principles | **9.0** | C:0 H:0 M:2 L:0 | SQL field list duplication (2 repos) |
+| Code Quality | **9.0** | C:0 H:0 M:1 L:3 | WorkspaceContext size, borderline CC |
+| Dependencies | **8.8** | C:0 H:0 M:1 L:2 | PyMuPDF input risk, slowapi maintenance |
+| Dead Code | **9.3** | C:0 H:0 M:1 L:1 | Unused constant, compat aliases |
+| Observability | **9.3** | C:0 H:0 M:1 L:1 | Missing Prometheus metrics |
+| Concurrency | **9.6** | C:0 H:0 M:0 L:2 | Minor TOCTOU inconsistency |
+| Lifecycle | **9.6** | C:0 H:0 M:0 L:2 | SIGINT dev-only, signal handler I/O |
+| **Overall** | **9.3** | C:0 H:0 M:6 L:14 | |
+
+### Remediation set verified by Audit-05
+
+Audit-05 did not trigger a new remediation phase. Its purpose was to verify the effectiveness of the Audit-04 remediation set already merged into `main`.
+
+| PR | Branch | Scope verified by Audit-05 | Status |
+|---|---|---|---|
+| [#37](https://github.com/isilionisilme/veterinary-medical-records-handoff/pull/37) | `refactor/row-mappers` | Row mapper extraction for document/run repositories | ✅ Verified |
+| [#38](https://github.com/isilionisilme/veterinary-medical-records-handoff/pull/38) | `refactor/config-consolidation` | Config parser consolidation and sentinel constant extraction | ✅ Verified |
+| [#39](https://github.com/isilionisilme/veterinary-medical-records-handoff/pull/39) | `fix/error-codes-toctou-atomic` | Error-code normalization, TOCTOU removals, atomic writes | ✅ Verified |
+| [#40](https://github.com/isilionisilme/veterinary-medical-records-handoff/pull/40) | `refactor/visit-scoping-decompose` | Visit scoping decomposition, signature cleanup, nesting reduction | ✅ Verified |
+
+### Verification outcome vs Audit-04 baseline
+
+| Metric | Audit-04 baseline | Audit-05 fresh audit | Delta |
+|---|---:|---:|---:|
+| Critical | 0 | 0 | = |
+| High | 0 | 0 | = |
+| Medium | 16 | **6** | -10 |
+| Low | 23 | **14** | -9 |
+| **Total findings** | **39** | **20** | **-19** |
+| **Overall score** | **8.5** | **9.3** | **+0.8** |
+
+### Residual backlog after verification
+
+| Area | Remaining items | Notes |
+|---|---|---|
+| Code Principles | 2M | SQL field list duplication remains in 2 repositories |
+| Code Quality | 1M + 3L | WorkspaceContext size remains the main structural item |
+| Dependencies | 1M + 2L | PyMuPDF parsing risk and low-maintenance packages |
+| Dead Code | 1M + 1L | One unused constant plus intentional compat aliases |
+| Observability | 1M + 1L | Prometheus/metrics still deferred |
+| Concurrency | 2L | Minor consistency issues only |
+| Lifecycle | 2L | Dev-only SIGINT / signal-handler nuances |
+
+**Layer 2 re-evaluation:** 18 false positives removed across 4 workers (627, 629, 624, 625 — typical subagent over-detection). All findings verified against actual code at commit `2ace7d93`.
+
+> **Score: 9.3/10** — real fresh audit confirms the remediation projection. Audit cycle complete.
 
 ---
 
