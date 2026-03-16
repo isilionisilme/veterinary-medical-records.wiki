@@ -35,8 +35,8 @@
 
 _Cross-project standards._
 
-- [UX Guidelines](ux-guidelines)
-- [Brand Guidelines](brand-guidelines)
 - [Way of Working](way-of-working)
 - [Coding Standards](coding-standards)
 - [Documentation Guidelines](documentation-guidelines)
+- [UX Guidelines](ux-guidelines)
+- [Brand Guidelines](brand-guidelines)

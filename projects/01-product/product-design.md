@@ -208,11 +208,19 @@ For each candidate, the reviewer inspects:
 
 The reviewer makes one of three choices:
 
-- **Approve** — the mapping or field change is applied to the Global Schema **prospectively**. Past documents are
-  never rewritten.
+- **Approve** — the change takes effect **prospectively** (past documents are never rewritten). For a
+  **mapping candidate**, the default mapping rule for that context is updated — future documents matching the
+  same context will use the approved mapping. For a **field proposal**, a new field is added to the Global
+  Schema (see Step 4).
 - **Reject** — the candidate is dismissed. The system stops accumulating evidence for that specific pattern.
 - **Adjust** — the reviewer modifies naming, placement, or classification before approving (common for field
   proposals where veterinarians created the value but not the taxonomy).
+
+> **Example:** Across many Spanish-language medical records from a clinic, veterinarians consistently reclassify
+> a value the system extracts as "symptom" into the "confirmed diagnosis" field. The system presents this as a
+> mapping candidate with clinical impact (therefore **critical**). The reviewer evaluates the evidence and
+> approves — from that point on, future documents matching the same context (Spanish-language records from that
+> clinic) will map that value to "confirmed diagnosis" by default. Past documents remain unchanged.
 
 ### Step 4 — Field proposals
 
@@ -267,9 +275,8 @@ Confidence is a **signal about interpretation stability**, not a decision or a t
 - There are two distinct confidence concepts: **extraction confidence** (how certain the system is about one
   interpretation in one run) and **mapping confidence** (how stable a mapping appears across similar situations over
   time). They serve different purposes and must not be conflated.
-- Confidence does not belong to a field in the abstract. It is assigned to a **mapping observed in context** —
-  where context may include document type, language, country, clinic, or other relevant signals. The same field
-  may carry different confidence in different contexts.
+- Confidence does not belong to a field in the abstract. It is assigned to a **mapping observed in context**
+  (see §7 definition). The same field may carry different confidence in different contexts.
 - All confidence-based effects are soft, gradual, and fully reversible. If patterns change or are invalidated,
   confidence adjusts accordingly and recommendations disappear — without rewriting past decisions.
 
@@ -280,7 +287,7 @@ Confidence is a **signal about interpretation stability**, not a decision or a t
 At product level, the goal is simple: turn one document's interpretation into something clinicians can review quickly
 and the system can understand consistently over time.
 
-- **Field:** a semantic unit of information (e.g. diagnosis, medication name, invoice total). A field may exist
+- **Field:** a semantic unit of information (e.g. diagnosis, medication name, treatment date). A field may exist
   in the Local Schema (detected in one document), in the Global Schema (standardized), or in both.
 - **Local Schema:** the structured interpretation for one document — the set of fields detected in that specific
   run, with their values, evidence, and confidence.
@@ -289,8 +296,11 @@ and the system can understand consistently over time.
   fields. Over time, accumulated evidence and governance decisions may incorporate new fields or retire existing
   ones — but every change to the Global Schema follows governance rules, never emerges automatically.
 - **Mapping:** the contextual relationship between a field detected in a document and a standardized field in the
-  shared vocabulary. The context may include language, document type, clinic, country, or other relevant signals.
-  Mapping is what allows the system to generalize safely across documents and contexts.
+  shared vocabulary. A mapping is always scoped to a **context** (see below). Mapping is what allows the system
+  to generalize safely across documents and contexts.
+- **Context:** the combination of observable conditions under which a document is processed — such as document
+  type, language, country, and clinic. Context determines which mappings and confidence values apply. The same
+  field may carry different confidence or map differently depending on context.
 
 This section explains the meaning of the model, not its storage shape, API contract, or learning mechanics.
 
@@ -456,39 +466,22 @@ but not burdened, and the system evolves safely and consistently.
 
 ### Separation of responsibilities
 
-- **Veterinarians** — resolve individual documents, correct and validate locally, never manage system behavior.
-- **Reviewers** — oversee system-level meaning, review aggregated patterns, never participate in document workflows.
-
-This separation is intentional, asymmetric, and non-negotiable. No user is responsible for both document resolution
-and system governance within the same workflow.
+See [§5b Reviewer Experience](#5b-reviewer-experience-future) for the full role definition and workflow.
+In summary: veterinarians resolve individual documents; reviewers govern system-level meaning. The two roles
+never overlap within the same workflow.
 
 ### Reviewer workflow (illustrative example)
 
-The reviewer does not inspect individual corrections. They review **aggregated candidates** — mappings or evolution
-proposals grouped by pattern and context, backed by accumulated evidence.
+The full reviewer workflow is described in [§5b](#5b-reviewer-experience-future). The following example
+illustrates how governance works in practice.
 
-Example: across a large number of Spanish-language invoices from a specific clinic, veterinarians consistently
-correct a recurring extracted value so that it maps to a standardized financial field. The system aggregates
-these corrections, calculates consistency, and presents the pattern as a candidate — including representative
-examples, consistency metrics, and an impact classification (in this case: financial, therefore **critical**).
-Because the impact is critical, the system does not auto-promote. The reviewer evaluates the evidence and decides:
-approve, reject, or adjust. That decision updates the Global Schema prospectively — past documents are never
-rewritten.
-
-### Field proposals
-
-When veterinarians consistently create values for fields that do not exist in the Global Schema, the system
-captures these as field proposals. Field proposals always require reviewer approval — the reviewer decides
-naming, placement, and classification. Approved fields are added to the Global Schema with a neutral policy
-state and begin accumulating their own confidence from that point forward.
-
-### Extraction performance visibility
-
-Beyond approving or rejecting candidates, the reviewer uses aggregated correction and confidence data to
-observe which extraction strategies perform well and which need attention. The system surfaces per-mapping
-accept/edit ratios and confidence trends. This visibility is diagnostic only — it informs human
-prioritization but never triggers automatic system changes. Extraction improvements are always deliberate
-engineering actions.
+Example: across a large number of Spanish-language medical records from a specific clinic, veterinarians
+consistently reclassify a value the system extracts as "symptom" into the standardized "confirmed diagnosis"
+field. The system aggregates these corrections, calculates consistency, and presents the pattern as a
+candidate — including representative examples, consistency metrics, and an impact classification (in this case:
+clinical, therefore **critical**). Because the impact is critical, the system does not auto-promote. The
+reviewer evaluates the evidence and decides: approve, reject, or adjust. That decision updates the Global
+Schema prospectively — past documents are never rewritten.
 
 ---
 
