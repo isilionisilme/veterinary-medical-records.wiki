@@ -4,30 +4,30 @@ The codebase has undergone multiple audit cycles throughout development — from
 
 ## Executive Summary
 
-The project follows a continuous **audit → remediate → verify** cycle. Zero critical or high findings remain; current score **9.3/10** confirmed by Audit-05 (full fresh audit against remediated codebase at commit `2ace7d93`).
+The project follows a continuous **audit → remediate → verify** cycle. The latest full audit is **Audit-05: 9.3/10**, run fresh against the remediated codebase at commit `2ace7d93`, with zero critical or high findings remaining.
 
+This page now shows the direct score produced by each audit cycle in the main evolution table. Remediation campaigns, deterministic re-evaluations, and post-audit corrections remain documented inside the corresponding per-audit sections below.
 
-
-Five audit cycles using 9-category automated analysis (security, build, architecture, quality, dependencies, dead code, observability, concurrency, lifecycle), plus 12-Factor compliance assessment and post-implementation architectural review. Each cycle raised the bar.
+Five audit cycles using 9-category automated analysis (security, build, architecture, quality, dependencies, dead code, observability, concurrency, lifecycle), plus 12-Factor compliance assessment and post-implementation architectural review, progressively raised the engineering baseline.
 
 ---
 
 ## Score Evolution
 
-| Category | Audit-01 baseline | Audit-01 corrected | Audit-02 | Audit-02 corrected | Audit-03 | Audit-03 corrected | Audit-04 | Audit-04 corrected | Audit-05 |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Security | 3.5 | 7.5 | 5.8 | 7.8 | 9.1 | 10.0 | 10.0 | 10.0 | **10.0** |
-| Build & CI | 7.5 | 9.5 | 5.6 | 5.6 | 8.5 | 8.9 | 9.4 | 9.4 | **9.4** |
-| Architecture & Design | 7.5 | 9.0 | 9.0 | 9.0 | 6.6 | 9.3 | 7.0 | 9.2 | **9.0** |
-| Code Quality | 5.5 | 8.5 | 9.0 | 9.0 | 2.5 | 8.5 | 6.5 | 8.7 | **9.0** |
-| Dependencies | 8.0 | 9.8 | 6.9 | 6.9 | 0.4 | 10.0 | 8.2 | 8.2 | **8.8** |
-| Dead Code | 9.0 | 10.0 | 7.8 | 8.3 | 8.1 | 9.4 | 9.4 | 9.4 | **9.3** |
-| Observability | 3.0 | 7.5 | 6.8 | 6.8 | 8.4 | 9.0 | 9.5 | 9.5 | **9.3** |
-| Concurrency | 9.5 | 9.5 | 8.4 | 8.4 | 7.9 | 9.4 | 7.6 | 9.6 | **9.6** |
-| Lifecycle | 4.5 | 9.5 | 7.6 | 8.1 | 9.1 | 10.0 | 9.3 | 9.3 | **9.6** |
-| **Overall** | **~6.4** | **~9.0** | **7.4** | **8.0** | **6.7** | **9.4** | **8.5** | **9.3** | **9.3** |
+| Category | Audit-01 | Audit-02 | Audit-03 | Audit-04 | Audit-05 |
+|---|:-:|:-:|:-:|:-:|:-:|
+| Security | 3.5 | 5.8 | 9.1 | 10.0 | **10.0** |
+| Build & CI | 7.5 | 5.6 | 8.5 | 9.4 | **9.4** |
+| Architecture & Design | 7.5 | 9.0 | 6.6 | 7.0 | **9.0** |
+| Code Quality | 5.5 | 9.0 | 2.5 | 6.5 | **9.0** |
+| Dependencies | 8.0 | 6.9 | 0.4 | 8.2 | **8.8** |
+| Dead Code | 9.0 | 7.8 | 8.1 | 9.4 | **9.3** |
+| Observability | 3.0 | 6.8 | 8.4 | 9.5 | **9.3** |
+| Concurrency | 9.5 | 8.4 | 7.9 | 7.6 | **9.6** |
+| Lifecycle | 4.5 | 7.6 | 9.1 | 9.3 | **9.6** |
+| **Overall** | **~6.4** | **7.4** | **6.7** | **8.5** | **9.3** |
 
-> "Architecture & Design" merges the former "Code Principles" (Audit-01/02/04) and "Architecture" (Audit-03) categories — same concerns (ln-623 worker), renamed between cycles. Each audit cycle applies stricter criteria than the previous; categories that appear to regress from corrected scores reflect expanded detection scope, not quality regression. Corrected columns reflect code-verified re-evaluation; Audit-05 column is a fresh real audit (not a re-evaluation).
+> "Architecture & Design" merges the former "Code Principles" (Audit-01/02/04) and "Architecture" (Audit-03) categories — same concerns (ln-623 worker), renamed between cycles. Scores shown here are the direct audit outputs for each cycle; remediation-adjusted details remain documented in the per-audit sections below.
 
 ---
 
