@@ -1,6 +1,6 @@
 # Staff Engineer Guide — Evaluator Edition
 
-> **Audience**: Staff/principal engineers evaluating this codebase as a technical exercise.
+> **Audience**: Staff/principal engineers evaluating this codebase.
 > **Reading time**: ~45 minutes.
 > **Repository**: [veterinary-medical-records-handoff](https://github.com/isilionisilme/veterinary-medical-records-handoff) (Python 3.11 + TypeScript)
 
@@ -45,63 +45,63 @@ This design choice — deterministic composition over ML prediction — means:
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 graph TB
     subgraph CLIENT["Browser Client"]
-        style CLIENT fill:#161b22,stroke:#30363d,color:#e6edf3
+        style CLIENT fill:#f8fafc,stroke:#cbd5e1,color:#1f2937
         FE["React SPA<br>TanStack Query"]
-        style FE fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+        style FE fill:#eef4ff,stroke:#4f6df5,color:#1f2937
     end
 
     subgraph API_LAYER["FastAPI Application"]
-        style API_LAYER fill:#161b22,stroke:#30363d,color:#e6edf3
+        style API_LAYER fill:#f8fafc,stroke:#cbd5e1,color:#1f2937
         ROUTES["Route Modules<br>6 domain modules"]
         DEPS["deps.py<br>DI Functions"]
         MW["Middleware Stack<br>CORS · Auth · Rate Limit<br>Body Limit · Correlation ID"]
-        style ROUTES fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-        style DEPS fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-        style MW fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+        style ROUTES fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+        style DEPS fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+        style MW fill:#eef4ff,stroke:#4f6df5,color:#1f2937
     end
 
     subgraph APP_LAYER["Application Services"]
-        style APP_LAYER fill:#161b22,stroke:#30363d,color:#e6edf3
+        style APP_LAYER fill:#f8fafc,stroke:#cbd5e1,color:#1f2937
         UPLOAD["Upload Service"]
         QUERY["Query Service"]
         REVIEW["Review Service"]
         EDIT["Edit Service"]
         PROC["Processing Pipeline"]
         SCHED["Async Scheduler"]
-        style UPLOAD fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-        style QUERY fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-        style REVIEW fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-        style EDIT fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-        style PROC fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-        style SCHED fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+        style UPLOAD fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+        style QUERY fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+        style REVIEW fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+        style EDIT fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+        style PROC fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+        style SCHED fill:#eef4ff,stroke:#4f6df5,color:#1f2937
     end
 
     subgraph DOMAIN["Domain Layer"]
-        style DOMAIN fill:#161b22,stroke:#30363d,color:#e6edf3
+        style DOMAIN fill:#f8fafc,stroke:#cbd5e1,color:#1f2937
         MODELS["Immutable Entities<br>Document · ProcessingRun<br>StepArtifact · ReviewStatus"]
         STATUS["Status Derivation<br>derive_document_status()"]
-        style MODELS fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-        style STATUS fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+        style MODELS fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+        style STATUS fill:#eef4ff,stroke:#4f6df5,color:#1f2937
     end
 
     subgraph PORTS["Port Interfaces"]
-        style PORTS fill:#161b22,stroke:#30363d,color:#e6edf3
+        style PORTS fill:#f8fafc,stroke:#cbd5e1,color:#1f2937
         DREPO["DocumentRepository<br>Protocol"]
         RREPO["RunRepository<br>Protocol"]
         FSPORT["FileStorage<br>Protocol"]
-        style DREPO fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-        style RREPO fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-        style FSPORT fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+        style DREPO fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+        style RREPO fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+        style FSPORT fill:#eef4ff,stroke:#4f6df5,color:#1f2937
     end
 
     subgraph INFRA["Infrastructure Adapters"]
-        style INFRA fill:#161b22,stroke:#30363d,color:#e6edf3
+        style INFRA fill:#f8fafc,stroke:#cbd5e1,color:#1f2937
         SQLITE["SQLite Repos<br>WAL mode · Raw SQL"]
         LOCALFS["LocalFileStorage<br>Atomic writes"]
         CORR["CorrelationId<br>contextvars"]
-        style SQLITE fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-        style LOCALFS fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-        style CORR fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+        style SQLITE fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+        style LOCALFS fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+        style CORR fill:#eef4ff,stroke:#4f6df5,color:#1f2937
     end
 
     FE -->|HTTP/JSON| MW
@@ -114,7 +114,7 @@ graph TB
     SCHED -->|polls QUEUED| PROC
     PROC -->|persists artifacts| INFRA
 
-    linkStyle default stroke:#8b949e
+    linkStyle default stroke:#94a3b8
 ```
 
 **Heart of the system**: The `application/` layer — specifically the processing pipeline (`orchestrator.py` → `candidate_mining.py` → `confidence_scoring.py`) and the review lifecycle (`review_service.py` → `edit_service.py` → `calibration.py`). These embody the core product insight: extraction + confidence + correction feedback loop.
@@ -454,15 +454,15 @@ flowchart TD
     E5 --> Z2["Run.state = TIMED_OUT"]
     E6 --> Z
 
-    style E1 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style E2 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style E3 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style E4 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style E5 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style E6 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style Z fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style Z2 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style I fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style E1 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style E2 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style E3 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style E4 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style E5 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style E6 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style Z fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style Z2 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style I fill:#eef4ff,stroke:#4f6df5,color:#1f2937
 ```
 
 **Recovery mechanisms**:
