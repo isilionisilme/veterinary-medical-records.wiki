@@ -97,7 +97,7 @@ required for a standard run.**
 
 Additional variables for storage paths, CORS origins, rate limits, confidence
 thresholds, and build metadata are documented in
-[`backend/app/settings.py`](../../../backend/app/settings.py) with inline
+[`backend/app/settings.py`](https://github.com/isilionisilme/veterinary-medical-records/blob/main/backend/app/settings.py) with inline
 defaults and descriptions.
 
 ## 5. Capacity & Constraints
