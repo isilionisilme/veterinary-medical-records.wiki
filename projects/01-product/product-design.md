@@ -19,7 +19,7 @@
 >
 > **Authority boundaries:**
 > - UX interaction contract (full detail) → [specs/ux-design.md](ux-design)
-> - Visual design system → [specs/design-system.md](design-system)
+> - Visual design system → [specs/Design-System.md](Design-System)
 > - Architecture, persistence, and API contracts → [technical-design.md](technical-design)
 > - Implementation scope and sequencing → [implementation-plan.md](implementation-plan)
 > - Full product specification (all detail preserved) → [specs/product-design-full.md](product-design-full)
@@ -173,7 +173,7 @@ accessible via tooltips. The rule: confidence guides _where to look first_, not 
 > sensitive changes policy) → [specs/ux-design.md](ux-design)
 >
 > **Visual design system** (CSS tokens, component primitives, accessibility rules) →
-> [specs/design-system.md](design-system)
+> [specs/Design-System.md](Design-System)
 
 ---
 
