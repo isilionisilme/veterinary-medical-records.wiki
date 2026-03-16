@@ -84,6 +84,7 @@ Run instructions live in the repository root [`README.md`](README).
 Use a modular-monolith hexagonal (ports-and-adapters) architecture:
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 graph TD
     subgraph "backend/app/"
         API["api/<br>FastAPI routers, error mapping"]
@@ -99,11 +100,11 @@ graph TD
     PRT -.->|"implements"| INF
     INF --> DOM
 
-    style API fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style APP fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style DOM fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style PRT fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style INF fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
+    style API fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style APP fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style DOM fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style PRT fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style INF fill:#eef4ff,stroke:#4f6df5,color:#1f2937
 ```
 
 - `domain`

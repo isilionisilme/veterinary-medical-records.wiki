@@ -113,6 +113,7 @@ The frontend is built and served independently but lives in the same repository.
 The frontend is implemented as a small set of explicit, testable modules.
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 graph TD
     subgraph "frontend/src/"
         LIB["lib/<br>API client, query helpers,<br>error messages"]
@@ -131,12 +132,12 @@ graph TD
     LIB --> API
     COMP --> PDFJS
 
-    style LIB fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style COMP fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style UI fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style HOOKS fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style API fill:#161b22,stroke:#30363d,color:#8b949e
-    style PDFJS fill:#161b22,stroke:#30363d,color:#8b949e
+    style LIB fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style COMP fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style UI fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style HOOKS fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style API fill:#f8fafc,stroke:#cbd5e1,color:#475569
+    style PDFJS fill:#f8fafc,stroke:#cbd5e1,color:#475569
 ```
 
 Suggested structure:

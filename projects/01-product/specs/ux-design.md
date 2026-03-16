@@ -126,17 +126,18 @@ Exact thresholds and scoring models are product decisions, not UX logic.
 ## 4. Veterinarian Review Flow
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 flowchart LR
     S1["1. View doc +<br>interpretation +<br>confidence"] --> S2["2. Attention guided<br>by confidence"]
     S2 --> S3["3. Edit/correct<br>locally"]
     S3 --> S4["4. Mark as<br>reviewed"]
     S4 -.->|"implicit signal"| SYS["System<br>calibration"]
 
-    style S1 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style S2 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style S3 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style S4 fill:#2d333b,stroke:#6d5dfc,color:#e6edf3
-    style SYS fill:#161b22,stroke:#30363d,color:#8b949e
+    style S1 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style S2 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style S3 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style S4 fill:#eef4ff,stroke:#4f6df5,color:#1f2937
+    style SYS fill:#f8fafc,stroke:#cbd5e1,color:#475569
 ```
 
 ### Step 1 — Document & Interpretation Together

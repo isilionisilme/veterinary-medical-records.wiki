@@ -2,7 +2,9 @@
 
 Design rationale and per-field guardrails for the PDF extraction pipeline.
 The extraction pipeline uses regex-based candidate mining with confidence scoring.
+
 This document captures the quality rules that govern field acceptance.
+
 
 > Confidence policy values (band thresholds, hysteresis, minimum volume) are
 > defined in [Technical Design §4 — Confidence Contract](technical-design).
@@ -31,10 +33,11 @@ This document captures the quality rules that govern field acceptance.
 
 ## 2. Field Guardrails
 
-> Schema reference: canonical field list in [product-design.md](product-design),
+> Schema reference: canonical field list in [product-design.md](product-design) Appendix A,
 > enforced at runtime by [`global_schema_contract.json`](../../../shared/global_schema_contract.json).
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eef4ff","primaryTextColor":"#1f2937","primaryBorderColor":"#4f6df5","lineColor":"#64748b","secondaryColor":"#ffffff","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1","edgeLabelBackground":"#ffffff","fontFamily":"Segoe UI, sans-serif"},"flowchart":{"curve":"linear"}}}%%
 flowchart LR
   subgraph id["Case identification"]
     vet_name --- document_date
