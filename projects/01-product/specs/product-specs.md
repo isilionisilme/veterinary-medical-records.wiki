@@ -3,7 +3,7 @@
 <table>
 	<thead>
 		<tr>
-			<th width="20%">Document</th>
+			<th width="25%">Document</th>
 			<th>Description</th>
 		</tr>
 	</thead>
