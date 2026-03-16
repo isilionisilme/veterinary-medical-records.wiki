@@ -8,7 +8,7 @@
 > | Part                        | Sections | Focus                                                              |
 > | --------------------------- | -------- | ------------------------------------------------------------------ |
 > | **Problem & goal**          | §1 – §3  | What problem we solve, for whom, and what success looks like.      |
-> | **Product principles**      | §4       | The four rules that govern every product decision.                 |
+> | **Product principles**      | §4       | The rules that govern our product decisions.                 |
 > | **Veterinarian experience** | §5       | Step-by-step review workflow from the user's perspective.          |
 > | **Confidence**              | §6       | What confidence means as a product signal.                        |
 > | **Conceptual model**        | §7       | Local/Global Schema and how meaning becomes shared.               |
