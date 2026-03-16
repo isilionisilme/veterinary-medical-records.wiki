@@ -17,6 +17,7 @@
 - [Extraction Quality](extraction-quality)
 - [Event Architecture](event-architecture)
 - [Deployment](deployment)
+- [API Reference ↗](http://localhost:8000/docs)
 - [ADRs](adr-index)
 - [Tech Specs](tech-specs)
 

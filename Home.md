@@ -28,6 +28,7 @@ This wiki contains curated project documentation for technical evaluation.
 - [Extraction Quality](extraction-quality) — quality metrics, confidence calibration, error taxonomy
 - [Event Architecture](event-architecture) — async processing, event bus, state machine
 - [Deployment](deployment) — Docker Compose, environment config, health checks
+- [API Reference ↗](http://localhost:8000/docs) — interactive Swagger UI (requires running backend)
 - [Architecture Decision Records](adr-index) — 11 ADRs covering key technical choices
 - [Tech Specifications](tech-specs) — full technical design, backend & frontend implementation
 
