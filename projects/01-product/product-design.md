@@ -331,7 +331,7 @@ flowchart LR
 - Review completion is **document-level**: **Mark as reviewed** applies to the full document including all visits.
 
 > Specification-level detail (canonical field inventory, panel semantics) is in
-> [product-design-full.md](specs/product-design-full) Appendix A and Appendix B.
+> [product-design-full.md](product-design-full) Appendix A and Appendix B.
 > Technical contracts and implementation mechanics remain in [technical-design.md](technical-design).
 
 ---
@@ -528,6 +528,6 @@ to retract automation scope, never to suppress the signal.
 
 For the canonical Global Schema field list (Appendix A), Medical Record MVP panel semantics (Appendix B),
 and historical schema reference (Appendix C), see
-[product-design-full.md](specs/product-design-full).
+[product-design-full.md](product-design-full).
 
 
